@@ -1,0 +1,98 @@
+2024-08-15 17:50:09,885 P442087 INFO Using device: cuda: 0
+2024-08-15 17:50:09,886 P442087 INFO {
+    "alpha": "0.2",
+    "batch_size": "256",
+    "benchmark_dir": "./benchmark_results",
+    "data_root": "../data/F8Slow/",
+    "dataset": "F8Slow",
+    "dataset_id": "F8Slow",
+    "device": "0",
+    "dim": "4",
+    "dropout": "0.3",
+    "entities": "['F8Slow']",
+    "eval": "{'metrics': ['f1', 'delay'], 'pot_params': {'q': 0.01, 'level': [0.99, 0.98, 0.97, 0.9, 0.8], 'dynamic': False}, 'best_params': {'target_metric': 'f1', 'target_direction': 'max'}, 'thresholding': ['best', 'pot'], 'point_adjustment': [True, False]}",
+    "exp_id": "mtad_gat_F8Slow",
+    "feat_gat_embed_dim": "None",
+    "forecast_hid_dim": "150",
+    "forecast_n_layers": "1",
+    "gamma": "1",
+    "gru_hid_dim": "150",
+    "gru_n_layers": "1",
+    "init_lr": "0.0003",
+    "kernel_size": "7",
+    "model_id": "mtad_gat",
+    "model_root": "./benchmark_exp_details/F8Slow/mtad_gat/mtad_gat_F8Slow",
+    "nb_epoch": "10",
+    "normalize": "minmax",
+    "nrows": "None",
+    "num_workers": "1",
+    "recon_hid_dim": "150",
+    "recon_n_layers": "1",
+    "shuffle": "True",
+    "stride": "1",
+    "test_label_postfix": "test_label.pkl",
+    "test_postfix": "test.pkl",
+    "time_gat_embed_dim": "None",
+    "train_postfix": "train.pkl",
+    "uptime": "20240815-175009",
+    "use_gatv2": "True",
+    "valid_ratio": "0",
+    "window_size": "1000"
+}
+2024-08-15 17:50:09,886 P442087 INFO Loading data from ../data/F8Slow/
+2024-08-15 17:50:09,935 P442087 INFO Loading 1 entities done.
+2024-08-15 17:50:09,936 P442087 INFO Train/Valid/Test: 877015/0/843016 lines.
+2024-08-15 17:50:09,936 P442087 INFO Normalizing data with minmax
+2024-08-15 17:50:09,968 P442087 INFO Generating sliding windows (size 1000).
+2024-08-15 17:50:15,198 P442087 INFO Windows for train #: (876015, 1000, 4)
+2024-08-15 17:50:21,013 P442087 INFO Windows for test #: (876015, 1000, 4)
+2024-08-15 17:50:21,013 P442087 INFO Fitting dataset: F8Slow
+2024-08-15 17:50:21,122 P442087 INFO Training model for 10 epochs..
+2024-08-15 18:11:27,215 P442087 INFO [Epoch 1] forecast_loss = 0.05711, recon_loss = 0.09432, total_loss = 0.15143 [1265.4s]
+2024-08-15 18:32:33,424 P442087 INFO [Epoch 2] forecast_loss = 0.02552, recon_loss = 0.03004, total_loss = 0.05556 [1266.2s]
+2024-08-15 18:53:39,482 P442087 INFO [Epoch 3] forecast_loss = 0.02327, recon_loss = 0.02627, total_loss = 0.04954 [1266.1s]
+2024-08-15 19:14:45,456 P442087 INFO [Epoch 4] forecast_loss = 0.02264, recon_loss = 0.02401, total_loss = 0.04665 [1266.0s]
+2024-08-15 19:35:51,678 P442087 INFO [Epoch 5] forecast_loss = 0.02231, recon_loss = 0.02208, total_loss = 0.04439 [1266.2s]
+2024-08-15 19:57:33,452 P442087 INFO [Epoch 6] forecast_loss = 0.02220, recon_loss = 0.02055, total_loss = 0.04275 [1301.8s]
+2024-08-15 20:18:39,858 P442087 INFO [Epoch 7] forecast_loss = 0.02210, recon_loss = 0.01928, total_loss = 0.04138 [1266.4s]
+2024-08-15 20:39:46,297 P442087 INFO [Epoch 8] forecast_loss = 0.02207, recon_loss = 0.01826, total_loss = 0.04033 [1266.4s]
+2024-08-15 21:00:52,479 P442087 INFO [Epoch 9] forecast_loss = 0.02199, recon_loss = 0.01744, total_loss = 0.03943 [1266.2s]
+2024-08-15 21:21:58,167 P442087 INFO [Epoch 10] forecast_loss = 0.02196, recon_loss = 0.01679, total_loss = 0.03875 [1265.7s]
+2024-08-15 21:21:58,187 P442087 INFO -- Training done in 12696s.
+2024-08-15 21:54:58,719 P442087 INFO Saving hdf5 to ./benchmark_exp_details/F8Slow/mtad_gat/mtad_gat_F8Slow/F8Slow/score_F8Slow.hdf5
+2024-08-15 21:54:58,726 P442087 INFO Saving results for F8Slow done.
+2024-08-15 21:54:58,726 P442087 INFO Loading hdf5 from ./benchmark_exp_details/F8Slow/mtad_gat/mtad_gat_F8Slow/F8Slow/score_F8Slow.hdf5
+2024-08-15 21:54:58,730 P442087 INFO Searching for the best threshod..
+2024-08-15 21:56:06,512 P442087 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-15 21:56:06,513 P442087 INFO [POT] Train score max: 0.4471628963947296, min: 0.0027988776564598083
+2024-08-15 21:56:06,513 P442087 INFO [POT] Test score max: 0.4438660144805908, min: 0.002870079129934311
+2024-08-15 21:56:06,518 P442087 INFO n_init: 876015, level: 0.99, level*n_init: 867254
+2024-08-15 21:56:06,619 P442087 INFO Hit level=0.99
+2024-08-15 21:56:06,696 P442087 INFO Searching for the best threshod..
+2024-08-15 21:57:07,575 P442087 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-15 21:57:07,576 P442087 INFO [POT] Train score max: 0.4471628963947296, min: 0.0027988776564598083
+2024-08-15 21:57:07,576 P442087 INFO [POT] Test score max: 0.4438660144805908, min: 0.002870079129934311
+2024-08-15 21:57:07,583 P442087 INFO n_init: 876015, level: 0.99, level*n_init: 867254
+2024-08-15 21:57:07,682 P442087 INFO Hit level=0.99
+2024-08-15 21:57:07,758 P442087 INFO Pred pos 8506/842016, Label pos 15000/842016
+2024-08-15 21:57:08,743 P442087 INFO Pred pos 25633/842016, Label pos 15000/842016
+2024-08-15 21:57:09,722 P442087 INFO Pred pos 17011/842016, Label pos 15000/842016
+2024-08-15 21:57:10,631 P442087 INFO Pred pos 25633/842016, Label pos 15000/842016
+2024-08-15 21:57:11,547 P442087 INFO {
+    "best": "{'length': 842016, 'f1': 0.46852644403486304, 'pc': 0.49993333333333334, 'rc': 0.44083240256304745, 'delay': 0.01242221808148286}",
+    "best_adjusted": "{'length': 842016, 'f1_adjusted': 0.8991458114790949, 'pc_adjusted': 1.0, 'rc_adjusted': 0.8167710318540703, 'delay': 0.019477771285187347}",
+    "dataset_id": "F8Slow",
+    "exp_id": "mtad_gat_F8Slow",
+    "model_id": "mtad_gat",
+    "nb_epoch": "10",
+    "nb_eval_entity": "1",
+    "nb_total_entity": "1",
+    "pot": "{'length': 842016, 'f1': 0.43481898949130016, 'pc': 0.5889333333333333, 'rc': 0.34463387040143567, 'delay': 0.012122218181482828}",
+    "pot_adjusted": "{'length': 842016, 'f1_adjusted': 0.6410393384474027, 'pc_adjusted': 1.0, 'rc_adjusted': 0.47171294694801724, 'delay': 0.012122218181482828}",
+    "test_time": "971.0830059051514",
+    "train_time": "12697.064724206924",
+    "uptime": "20240815-175009"
+}
+2024-08-15 21:57:11,547 P442087 INFO Evaluated 1/1 entities.
+2024-08-15 21:57:11,547 P442087 INFO File ./benchmark_results/F8Slow/bench_results.csv exists, loading directly.
+2024-08-15 21:57:11,552 P442087 INFO Appended exp results to ./benchmark_results/F8Slow/bench_results.csv.

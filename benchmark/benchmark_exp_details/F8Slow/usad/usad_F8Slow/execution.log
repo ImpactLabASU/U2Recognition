@@ -1,0 +1,93 @@
+2024-08-15 18:05:44,066 P442778 INFO Using device: cuda: 1
+2024-08-15 18:05:44,066 P442778 INFO {
+    "batch_size": "512",
+    "benchmark_dir": "./benchmark_results",
+    "data_root": "../data/F8Slow/",
+    "dataset": "F8Slow",
+    "dataset_id": "F8Slow",
+    "device": "1",
+    "dim": "4",
+    "entities": "['F8Slow']",
+    "eval": "{'metrics': ['f1', 'delay'], 'pot_params': {'q': 0.01, 'level': [0.99, 0.98, 0.97, 0.9, 0.8], 'dynamic': False}, 'best_params': {'target_metric': 'f1', 'target_direction': 'max'}, 'thresholding': ['best', 'pot'], 'point_adjustment': [True, False]}",
+    "exp_id": "usad_F8Slow",
+    "hidden_size": "64",
+    "lr": "0.001",
+    "model_id": "usad",
+    "model_root": "./benchmark_exp_details/F8Slow/usad/usad_F8Slow",
+    "nb_epoch": "10",
+    "normalize": "minmax",
+    "nrows": "None",
+    "num_workers": "1",
+    "stride": "1",
+    "test_label_postfix": "test_label.pkl",
+    "test_postfix": "test.pkl",
+    "train_postfix": "train.pkl",
+    "uptime": "20240815-180544",
+    "valid_ratio": "0",
+    "window_size": "1000"
+}
+2024-08-15 18:05:44,066 P442778 INFO Loading data from ../data/F8Slow/
+2024-08-15 18:05:44,117 P442778 INFO Loading 1 entities done.
+2024-08-15 18:05:44,117 P442778 INFO Train/Valid/Test: 877015/0/843016 lines.
+2024-08-15 18:05:44,117 P442778 INFO Normalizing data with minmax
+2024-08-15 18:05:44,149 P442778 INFO Generating sliding windows (size 1000).
+2024-08-15 18:05:49,522 P442778 INFO Windows for train #: (876015, 1000, 4)
+2024-08-15 18:05:55,485 P442778 INFO Windows for test #: (876015, 1000, 4)
+2024-08-15 18:05:55,486 P442778 INFO Fitting dataset: F8Slow
+2024-08-15 18:05:57,193 P442778 INFO Training epoch: 0..
+2024-08-15 18:08:36,259 P442778 INFO Training epoch: 0 done.
+2024-08-15 18:08:36,260 P442778 INFO Training epoch: 1..
+2024-08-15 18:11:20,277 P442778 INFO Training epoch: 1 done.
+2024-08-15 18:11:20,277 P442778 INFO Training epoch: 2..
+2024-08-15 18:14:01,895 P442778 INFO Training epoch: 2 done.
+2024-08-15 18:14:01,895 P442778 INFO Training epoch: 3..
+2024-08-15 18:16:43,418 P442778 INFO Training epoch: 3 done.
+2024-08-15 18:16:43,418 P442778 INFO Training epoch: 4..
+2024-08-15 18:19:24,219 P442778 INFO Training epoch: 4 done.
+2024-08-15 18:19:24,219 P442778 INFO Training epoch: 5..
+2024-08-15 18:22:04,908 P442778 INFO Training epoch: 5 done.
+2024-08-15 18:22:04,908 P442778 INFO Training epoch: 6..
+2024-08-15 18:24:46,872 P442778 INFO Training epoch: 6 done.
+2024-08-15 18:24:46,872 P442778 INFO Training epoch: 7..
+2024-08-15 18:27:29,090 P442778 INFO Training epoch: 7 done.
+2024-08-15 18:27:29,090 P442778 INFO Training epoch: 8..
+2024-08-15 18:30:10,103 P442778 INFO Training epoch: 8 done.
+2024-08-15 18:30:10,103 P442778 INFO Training epoch: 9..
+2024-08-15 18:32:50,667 P442778 INFO Training epoch: 9 done.
+2024-08-15 18:33:40,741 P442778 INFO Saving hdf5 to ./benchmark_exp_details/F8Slow/usad/usad_F8Slow/F8Slow/score_F8Slow.hdf5
+2024-08-15 18:33:40,748 P442778 INFO Saving results for F8Slow done.
+2024-08-15 18:33:40,748 P442778 INFO Loading hdf5 from ./benchmark_exp_details/F8Slow/usad/usad_F8Slow/F8Slow/score_F8Slow.hdf5
+2024-08-15 18:33:40,752 P442778 INFO Searching for the best threshod..
+2024-08-15 18:34:59,256 P442778 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-15 18:34:59,257 P442778 INFO [POT] Train score max: 0.11690326035022736, min: 0.006367309484630823
+2024-08-15 18:34:59,258 P442778 INFO [POT] Test score max: 0.11690326035022736, min: 0.008020363748073578
+2024-08-15 18:34:59,262 P442778 INFO n_init: 876015, level: 0.99, level*n_init: 867254
+2024-08-15 18:34:59,360 P442778 INFO Hit level=0.99
+2024-08-15 18:34:59,434 P442778 INFO Searching for the best threshod..
+2024-08-15 18:36:10,714 P442778 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-15 18:36:10,714 P442778 INFO [POT] Train score max: 0.11690326035022736, min: 0.006367309484630823
+2024-08-15 18:36:10,715 P442778 INFO [POT] Test score max: 0.11690326035022736, min: 0.008020363748073578
+2024-08-15 18:36:10,720 P442778 INFO n_init: 876015, level: 0.99, level*n_init: 867254
+2024-08-15 18:36:10,819 P442778 INFO Hit level=0.99
+2024-08-15 18:36:10,892 P442778 INFO Pred pos 17011/842016, Label pos 15000/842016
+2024-08-15 18:36:11,911 P442778 INFO Pred pos 58480/842016, Label pos 15000/842016
+2024-08-15 18:36:12,933 P442778 INFO Pred pos 34021/842016, Label pos 15000/842016
+2024-08-15 18:36:13,876 P442778 INFO Pred pos 58480/842016, Label pos 15000/842016
+2024-08-15 18:36:14,828 P442778 INFO {
+    "best": "{'length': 842016, 'f1': 0.2629077334203709, 'pc': 0.4296, 'rc': 0.18941242173951384, 'delay': 0.5877942485130282}",
+    "best_adjusted": "{'length': 842016, 'f1_adjusted': 0.6916107614634484, 'pc_adjusted': 1.0, 'rc_adjusted': 0.528597103287874, 'delay': 0.7160553168704499}",
+    "dataset_id": "F8Slow",
+    "exp_id": "usad_F8Slow",
+    "model_id": "usad",
+    "nb_epoch": "10",
+    "nb_eval_entity": "1",
+    "nb_total_entity": "1",
+    "pot": "{'length': 842016, 'f1': 0.2259934676102341, 'pc': 0.5535333333333333, 'rc': 0.14198016415868672, 'delay': 0.45911651362782874}",
+    "pot_adjusted": "{'length': 842016, 'f1_adjusted': 0.37417214413110994, 'pc_adjusted': 1.0, 'rc_adjusted': 0.23014253494330822, 'delay': 0.45911651362782874}",
+    "test_time": "24.74025797843933",
+    "train_time": "1614.2730588912964",
+    "uptime": "20240815-180544"
+}
+2024-08-15 18:36:14,828 P442778 INFO Evaluated 1/1 entities.
+2024-08-15 18:36:14,828 P442778 INFO File ./benchmark_results/F8Slow/bench_results.csv exists, loading directly.
+2024-08-15 18:36:14,832 P442778 INFO Appended exp results to ./benchmark_results/F8Slow/bench_results.csv.

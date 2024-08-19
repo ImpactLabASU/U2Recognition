@@ -1,0 +1,1544 @@
+2024-08-12 19:32:41,872 P238701 INFO Using device: cpu.
+2024-08-12 19:32:41,872 P238701 INFO {
+    "batch_size": "1024",
+    "benchmark_dir": "./benchmark_results",
+    "data_root": "../data/SMD/",
+    "dataset": "smd",
+    "dataset_id": "SMD",
+    "device": "-1",
+    "dim": "38",
+    "dropout": "0",
+    "entities": "['machine-1-1', 'machine-1-2', 'machine-1-3', 'machine-1-4', 'machine-1-5', 'machine-1-6', 'machine-1-7', 'machine-1-8', 'machine-2-1', 'machine-2-2', 'machine-2-3', 'machine-2-4', 'machine-2-5', 'machine-2-6', 'machine-2-7', 'machine-2-8', 'machine-2-9', 'machine-3-1', 'machine-3-2', 'machine-3-3', 'machine-3-4', 'machine-3-5', 'machine-3-6', 'machine-3-7', 'machine-3-8', 'machine-3-9', 'machine-3-10', 'machine-3-11']",
+    "eval": "{'metrics': ['f1', 'delay'], 'pot_params': {'q': 0.01, 'level': [0.99, 0.98, 0.97, 0.9, 0.8], 'dynamic': False}, 'best_params': {'target_metric': 'f1', 'target_direction': 'max'}, 'thresholding': ['best', 'pot'], 'point_adjustment': [True, False]}",
+    "exp_id": "lstm_SMD",
+    "hidden_size": "256",
+    "lr": "0.001",
+    "model_id": "lstm",
+    "model_root": "./benchmark_exp_details/SMD/lstm/lstm_SMD",
+    "nb_epoch": "10",
+    "normalize": "minmax",
+    "nrows": "None",
+    "num_layers": "2",
+    "num_workers": "4",
+    "patience": "5",
+    "prediction_dims": "[]",
+    "prediction_length": "1",
+    "stride": "1",
+    "test_label_postfix": "test_label.pkl",
+    "test_postfix": "test.pkl",
+    "train_postfix": "train.pkl",
+    "uptime": "20240812-193241",
+    "valid_ratio": "0",
+    "window_size": "100"
+}
+2024-08-12 19:32:41,872 P238701 INFO Loading data from ../data/SMD/
+2024-08-12 19:32:42,060 P238701 INFO Loading 28 entities done.
+2024-08-12 19:32:42,060 P238701 INFO Train/Valid/Test: 708405/0/708420 lines.
+2024-08-12 19:32:42,060 P238701 INFO Normalizing data with minmax
+2024-08-12 19:32:42,272 P238701 INFO Generating sliding windows (size 100).
+2024-08-12 19:32:42,345 P238701 INFO Windows for train #: (28379, 100, 38)
+2024-08-12 19:32:42,428 P238701 INFO Windows for test #: (28379, 100, 38)
+2024-08-12 19:32:42,488 P238701 INFO Windows for train #: (23594, 100, 38)
+2024-08-12 19:32:42,555 P238701 INFO Windows for test #: (23594, 100, 38)
+2024-08-12 19:32:42,616 P238701 INFO Windows for train #: (23602, 100, 38)
+2024-08-12 19:32:42,684 P238701 INFO Windows for test #: (23602, 100, 38)
+2024-08-12 19:32:42,744 P238701 INFO Windows for train #: (23606, 100, 38)
+2024-08-12 19:32:42,813 P238701 INFO Windows for test #: (23606, 100, 38)
+2024-08-12 19:32:42,874 P238701 INFO Windows for train #: (23605, 100, 38)
+2024-08-12 19:32:42,943 P238701 INFO Windows for test #: (23605, 100, 38)
+2024-08-12 19:32:43,004 P238701 INFO Windows for train #: (23588, 100, 38)
+2024-08-12 19:32:43,073 P238701 INFO Windows for test #: (23588, 100, 38)
+2024-08-12 19:32:43,134 P238701 INFO Windows for train #: (23597, 100, 38)
+2024-08-12 19:32:43,203 P238701 INFO Windows for test #: (23597, 100, 38)
+2024-08-12 19:32:43,264 P238701 INFO Windows for train #: (23598, 100, 38)
+2024-08-12 19:32:43,333 P238701 INFO Windows for test #: (23598, 100, 38)
+2024-08-12 19:32:43,393 P238701 INFO Windows for train #: (23593, 100, 38)
+2024-08-12 19:32:43,461 P238701 INFO Windows for test #: (23593, 100, 38)
+2024-08-12 19:32:43,522 P238701 INFO Windows for train #: (23599, 100, 38)
+2024-08-12 19:32:43,590 P238701 INFO Windows for test #: (23599, 100, 38)
+2024-08-12 19:32:43,652 P238701 INFO Windows for train #: (23588, 100, 38)
+2024-08-12 19:32:43,720 P238701 INFO Windows for test #: (23588, 100, 38)
+2024-08-12 19:32:43,782 P238701 INFO Windows for train #: (23589, 100, 38)
+2024-08-12 19:32:43,850 P238701 INFO Windows for test #: (23589, 100, 38)
+2024-08-12 19:32:43,912 P238701 INFO Windows for train #: (23588, 100, 38)
+2024-08-12 19:32:43,981 P238701 INFO Windows for test #: (23588, 100, 38)
+2024-08-12 19:32:44,055 P238701 INFO Windows for train #: (28643, 100, 38)
+2024-08-12 19:32:44,140 P238701 INFO Windows for test #: (28643, 100, 38)
+2024-08-12 19:32:44,202 P238701 INFO Windows for train #: (23596, 100, 38)
+2024-08-12 19:32:44,272 P238701 INFO Windows for test #: (23596, 100, 38)
+2024-08-12 19:32:44,334 P238701 INFO Windows for train #: (23602, 100, 38)
+2024-08-12 19:32:44,403 P238701 INFO Windows for test #: (23602, 100, 38)
+2024-08-12 19:32:44,476 P238701 INFO Windows for train #: (28622, 100, 38)
+2024-08-12 19:32:44,559 P238701 INFO Windows for test #: (28622, 100, 38)
+2024-08-12 19:32:44,633 P238701 INFO Windows for train #: (28600, 100, 38)
+2024-08-12 19:32:44,719 P238701 INFO Windows for test #: (28600, 100, 38)
+2024-08-12 19:32:44,781 P238701 INFO Windows for train #: (23602, 100, 38)
+2024-08-12 19:32:44,850 P238701 INFO Windows for test #: (23602, 100, 38)
+2024-08-12 19:32:44,912 P238701 INFO Windows for train #: (23603, 100, 38)
+2024-08-12 19:32:44,981 P238701 INFO Windows for test #: (23603, 100, 38)
+2024-08-12 19:32:45,043 P238701 INFO Windows for train #: (23587, 100, 38)
+2024-08-12 19:32:45,112 P238701 INFO Windows for test #: (23587, 100, 38)
+2024-08-12 19:32:45,173 P238701 INFO Windows for train #: (23590, 100, 38)
+2024-08-12 19:32:45,243 P238701 INFO Windows for test #: (23590, 100, 38)
+2024-08-12 19:32:45,317 P238701 INFO Windows for train #: (28626, 100, 38)
+2024-08-12 19:32:45,400 P238701 INFO Windows for test #: (28626, 100, 38)
+2024-08-12 19:32:45,474 P238701 INFO Windows for train #: (28605, 100, 38)
+2024-08-12 19:32:45,559 P238701 INFO Windows for test #: (28605, 100, 38)
+2024-08-12 19:32:45,632 P238701 INFO Windows for train #: (28603, 100, 38)
+2024-08-12 19:32:45,716 P238701 INFO Windows for test #: (28603, 100, 38)
+2024-08-12 19:32:45,791 P238701 INFO Windows for train #: (28613, 100, 38)
+2024-08-12 19:32:45,875 P238701 INFO Windows for test #: (28613, 100, 38)
+2024-08-12 19:32:45,937 P238701 INFO Windows for train #: (23592, 100, 38)
+2024-08-12 19:32:46,006 P238701 INFO Windows for test #: (23592, 100, 38)
+2024-08-12 19:32:46,080 P238701 INFO Windows for train #: (28595, 100, 38)
+2024-08-12 19:32:46,164 P238701 INFO Windows for test #: (28595, 100, 38)
+2024-08-12 19:32:46,164 P238701 INFO Fitting dataset: machine-1-1
+2024-08-12 19:32:46,166 P238701 INFO Compiling finished.
+2024-08-12 19:32:46,695 P238701 INFO Start training for 28 batches.
+2024-08-12 19:32:50,335 P238701 INFO Epoch: 1, loss: 1522.15958
+2024-08-12 19:32:50,336 P238701 INFO Saving model for performance: 1522.160
+2024-08-12 19:32:50,336 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:32:53,956 P238701 INFO Epoch: 2, loss: 231.08000
+2024-08-12 19:32:53,956 P238701 INFO Saving model for performance: 231.080
+2024-08-12 19:32:53,957 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:32:57,594 P238701 INFO Epoch: 3, loss: 131.43650
+2024-08-12 19:32:57,594 P238701 INFO Saving model for performance: 131.436
+2024-08-12 19:32:57,594 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:33:01,241 P238701 INFO Epoch: 4, loss: 104.01982
+2024-08-12 19:33:01,242 P238701 INFO Saving model for performance: 104.020
+2024-08-12 19:33:01,242 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:33:04,944 P238701 INFO Epoch: 5, loss: 86.24810
+2024-08-12 19:33:04,944 P238701 INFO Saving model for performance: 86.248
+2024-08-12 19:33:04,944 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:33:08,526 P238701 INFO Epoch: 6, loss: 69.72348
+2024-08-12 19:33:08,526 P238701 INFO Saving model for performance: 69.723
+2024-08-12 19:33:08,526 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:33:12,156 P238701 INFO Epoch: 7, loss: 59.28983
+2024-08-12 19:33:12,156 P238701 INFO Saving model for performance: 59.290
+2024-08-12 19:33:12,156 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:33:15,797 P238701 INFO Epoch: 8, loss: 54.19269
+2024-08-12 19:33:15,797 P238701 INFO Saving model for performance: 54.193
+2024-08-12 19:33:15,797 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:33:19,449 P238701 INFO Epoch: 9, loss: 51.13078
+2024-08-12 19:33:19,450 P238701 INFO Saving model for performance: 51.131
+2024-08-12 19:33:19,450 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:33:23,042 P238701 INFO Epoch: 10, loss: 49.09168
+2024-08-12 19:33:23,042 P238701 INFO Saving model for performance: 49.092
+2024-08-12 19:33:23,043 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:33:23,045 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:33:23,046 P238701 INFO Evaluating
+2024-08-12 19:33:23,772 P238701 INFO Evaluating
+2024-08-12 19:33:24,560 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-1-1/score_machine-1-1.hdf5
+2024-08-12 19:33:24,561 P238701 INFO Saving results for machine-1-1 done.
+2024-08-12 19:33:24,561 P238701 INFO Fitting dataset: machine-1-2
+2024-08-12 19:33:24,562 P238701 INFO Compiling finished.
+2024-08-12 19:33:24,563 P238701 INFO Start training for 24 batches.
+2024-08-12 19:33:27,664 P238701 INFO Epoch: 1, loss: 610.77326
+2024-08-12 19:33:27,665 P238701 INFO Saving model for performance: 610.773
+2024-08-12 19:33:27,665 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:33:30,722 P238701 INFO Epoch: 2, loss: 223.99261
+2024-08-12 19:33:30,722 P238701 INFO Saving model for performance: 223.993
+2024-08-12 19:33:30,723 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:33:33,841 P238701 INFO Epoch: 3, loss: 166.41392
+2024-08-12 19:33:33,841 P238701 INFO Saving model for performance: 166.414
+2024-08-12 19:33:33,841 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:33:36,922 P238701 INFO Epoch: 4, loss: 127.11038
+2024-08-12 19:33:36,922 P238701 INFO Saving model for performance: 127.110
+2024-08-12 19:33:36,922 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:33:40,043 P238701 INFO Epoch: 5, loss: 111.63698
+2024-08-12 19:33:40,044 P238701 INFO Saving model for performance: 111.637
+2024-08-12 19:33:40,044 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:33:43,095 P238701 INFO Epoch: 6, loss: 101.27243
+2024-08-12 19:33:43,095 P238701 INFO Saving model for performance: 101.272
+2024-08-12 19:33:43,095 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:33:46,139 P238701 INFO Epoch: 7, loss: 92.85522
+2024-08-12 19:33:46,139 P238701 INFO Saving model for performance: 92.855
+2024-08-12 19:33:46,139 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:33:49,207 P238701 INFO Epoch: 8, loss: 85.44943
+2024-08-12 19:33:49,208 P238701 INFO Saving model for performance: 85.449
+2024-08-12 19:33:49,208 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:33:52,253 P238701 INFO Epoch: 9, loss: 80.79188
+2024-08-12 19:33:52,253 P238701 INFO Saving model for performance: 80.792
+2024-08-12 19:33:52,253 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:33:55,360 P238701 INFO Epoch: 10, loss: 77.89620
+2024-08-12 19:33:55,360 P238701 INFO Saving model for performance: 77.896
+2024-08-12 19:33:55,360 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:33:55,361 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:33:55,362 P238701 INFO Evaluating
+2024-08-12 19:33:56,038 P238701 INFO Evaluating
+2024-08-12 19:33:56,719 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-1-2/score_machine-1-2.hdf5
+2024-08-12 19:33:56,721 P238701 INFO Saving results for machine-1-2 done.
+2024-08-12 19:33:56,721 P238701 INFO Fitting dataset: machine-1-3
+2024-08-12 19:33:56,722 P238701 INFO Compiling finished.
+2024-08-12 19:33:56,723 P238701 INFO Start training for 24 batches.
+2024-08-12 19:33:59,832 P238701 INFO Epoch: 1, loss: 1664.62361
+2024-08-12 19:33:59,832 P238701 INFO Saving model for performance: 1664.624
+2024-08-12 19:33:59,832 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:34:02,911 P238701 INFO Epoch: 2, loss: 376.79605
+2024-08-12 19:34:02,911 P238701 INFO Saving model for performance: 376.796
+2024-08-12 19:34:02,911 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:34:06,038 P238701 INFO Epoch: 3, loss: 156.12705
+2024-08-12 19:34:06,038 P238701 INFO Saving model for performance: 156.127
+2024-08-12 19:34:06,038 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:34:09,182 P238701 INFO Epoch: 4, loss: 102.90261
+2024-08-12 19:34:09,182 P238701 INFO Saving model for performance: 102.903
+2024-08-12 19:34:09,182 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:34:12,352 P238701 INFO Epoch: 5, loss: 80.74147
+2024-08-12 19:34:12,352 P238701 INFO Saving model for performance: 80.741
+2024-08-12 19:34:12,352 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:34:15,536 P238701 INFO Epoch: 6, loss: 71.26537
+2024-08-12 19:34:15,536 P238701 INFO Saving model for performance: 71.265
+2024-08-12 19:34:15,536 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:34:18,650 P238701 INFO Epoch: 7, loss: 64.80017
+2024-08-12 19:34:18,651 P238701 INFO Saving model for performance: 64.800
+2024-08-12 19:34:18,651 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:34:21,737 P238701 INFO Epoch: 8, loss: 59.61344
+2024-08-12 19:34:21,737 P238701 INFO Saving model for performance: 59.613
+2024-08-12 19:34:21,737 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:34:24,830 P238701 INFO Epoch: 9, loss: 53.51815
+2024-08-12 19:34:24,831 P238701 INFO Saving model for performance: 53.518
+2024-08-12 19:34:24,831 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:34:27,958 P238701 INFO Epoch: 10, loss: 46.29389
+2024-08-12 19:34:27,958 P238701 INFO Saving model for performance: 46.294
+2024-08-12 19:34:27,958 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:34:27,959 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:34:27,960 P238701 INFO Evaluating
+2024-08-12 19:34:28,603 P238701 INFO Evaluating
+2024-08-12 19:34:29,297 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-1-3/score_machine-1-3.hdf5
+2024-08-12 19:34:29,299 P238701 INFO Saving results for machine-1-3 done.
+2024-08-12 19:34:29,299 P238701 INFO Fitting dataset: machine-1-4
+2024-08-12 19:34:29,299 P238701 INFO Compiling finished.
+2024-08-12 19:34:29,300 P238701 INFO Start training for 24 batches.
+2024-08-12 19:34:32,469 P238701 INFO Epoch: 1, loss: 2119.14154
+2024-08-12 19:34:32,469 P238701 INFO Saving model for performance: 2119.142
+2024-08-12 19:34:32,470 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:34:35,627 P238701 INFO Epoch: 2, loss: 438.89711
+2024-08-12 19:34:35,628 P238701 INFO Saving model for performance: 438.897
+2024-08-12 19:34:35,628 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:34:38,707 P238701 INFO Epoch: 3, loss: 189.55947
+2024-08-12 19:34:38,707 P238701 INFO Saving model for performance: 189.559
+2024-08-12 19:34:38,707 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:34:41,788 P238701 INFO Epoch: 4, loss: 103.24801
+2024-08-12 19:34:41,788 P238701 INFO Saving model for performance: 103.248
+2024-08-12 19:34:41,789 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:34:44,925 P238701 INFO Epoch: 5, loss: 79.27785
+2024-08-12 19:34:44,925 P238701 INFO Saving model for performance: 79.278
+2024-08-12 19:34:44,926 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:34:48,133 P238701 INFO Epoch: 6, loss: 69.77454
+2024-08-12 19:34:48,133 P238701 INFO Saving model for performance: 69.775
+2024-08-12 19:34:48,134 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:34:51,316 P238701 INFO Epoch: 7, loss: 59.11007
+2024-08-12 19:34:51,316 P238701 INFO Saving model for performance: 59.110
+2024-08-12 19:34:51,316 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:34:54,473 P238701 INFO Epoch: 8, loss: 49.56872
+2024-08-12 19:34:54,473 P238701 INFO Saving model for performance: 49.569
+2024-08-12 19:34:54,473 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:34:57,647 P238701 INFO Epoch: 9, loss: 44.43978
+2024-08-12 19:34:57,647 P238701 INFO Saving model for performance: 44.440
+2024-08-12 19:34:57,647 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:35:00,829 P238701 INFO Epoch: 10, loss: 42.15000
+2024-08-12 19:35:00,829 P238701 INFO Saving model for performance: 42.150
+2024-08-12 19:35:00,829 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:35:00,831 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:35:00,832 P238701 INFO Evaluating
+2024-08-12 19:35:01,495 P238701 INFO Evaluating
+2024-08-12 19:35:02,152 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-1-4/score_machine-1-4.hdf5
+2024-08-12 19:35:02,156 P238701 INFO Saving results for machine-1-4 done.
+2024-08-12 19:35:02,156 P238701 INFO Fitting dataset: machine-1-5
+2024-08-12 19:35:02,157 P238701 INFO Compiling finished.
+2024-08-12 19:35:02,157 P238701 INFO Start training for 24 batches.
+2024-08-12 19:35:05,353 P238701 INFO Epoch: 1, loss: 805.21229
+2024-08-12 19:35:05,353 P238701 INFO Saving model for performance: 805.212
+2024-08-12 19:35:05,354 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:35:08,563 P238701 INFO Epoch: 2, loss: 303.84367
+2024-08-12 19:35:08,564 P238701 INFO Saving model for performance: 303.844
+2024-08-12 19:35:08,564 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:35:11,729 P238701 INFO Epoch: 3, loss: 233.36267
+2024-08-12 19:35:11,730 P238701 INFO Saving model for performance: 233.363
+2024-08-12 19:35:11,730 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:35:14,911 P238701 INFO Epoch: 4, loss: 200.96498
+2024-08-12 19:35:14,912 P238701 INFO Saving model for performance: 200.965
+2024-08-12 19:35:14,912 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:35:18,044 P238701 INFO Epoch: 5, loss: 181.09063
+2024-08-12 19:35:18,045 P238701 INFO Saving model for performance: 181.091
+2024-08-12 19:35:18,045 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:35:21,142 P238701 INFO Epoch: 6, loss: 173.03190
+2024-08-12 19:35:21,143 P238701 INFO Saving model for performance: 173.032
+2024-08-12 19:35:21,143 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:35:24,318 P238701 INFO Epoch: 7, loss: 170.05129
+2024-08-12 19:35:24,318 P238701 INFO Saving model for performance: 170.051
+2024-08-12 19:35:24,318 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:35:27,506 P238701 INFO Epoch: 8, loss: 168.26037
+2024-08-12 19:35:27,506 P238701 INFO Saving model for performance: 168.260
+2024-08-12 19:35:27,506 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:35:30,812 P238701 INFO Epoch: 9, loss: 165.68328
+2024-08-12 19:35:30,812 P238701 INFO Saving model for performance: 165.683
+2024-08-12 19:35:30,813 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:35:33,909 P238701 INFO Epoch: 10, loss: 163.11289
+2024-08-12 19:35:33,909 P238701 INFO Saving model for performance: 163.113
+2024-08-12 19:35:33,909 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:35:33,910 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:35:33,911 P238701 INFO Evaluating
+2024-08-12 19:35:34,554 P238701 INFO Evaluating
+2024-08-12 19:35:35,239 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-1-5/score_machine-1-5.hdf5
+2024-08-12 19:35:35,241 P238701 INFO Saving results for machine-1-5 done.
+2024-08-12 19:35:35,241 P238701 INFO Fitting dataset: machine-1-6
+2024-08-12 19:35:35,242 P238701 INFO Compiling finished.
+2024-08-12 19:35:35,242 P238701 INFO Start training for 24 batches.
+2024-08-12 19:35:38,400 P238701 INFO Epoch: 1, loss: 2139.91355
+2024-08-12 19:35:38,400 P238701 INFO Saving model for performance: 2139.914
+2024-08-12 19:35:38,400 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:35:41,563 P238701 INFO Epoch: 2, loss: 461.41463
+2024-08-12 19:35:41,563 P238701 INFO Saving model for performance: 461.415
+2024-08-12 19:35:41,563 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:35:44,687 P238701 INFO Epoch: 3, loss: 326.45070
+2024-08-12 19:35:44,688 P238701 INFO Saving model for performance: 326.451
+2024-08-12 19:35:44,688 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:35:47,851 P238701 INFO Epoch: 4, loss: 245.62742
+2024-08-12 19:35:47,852 P238701 INFO Saving model for performance: 245.627
+2024-08-12 19:35:47,852 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:35:50,998 P238701 INFO Epoch: 5, loss: 194.67642
+2024-08-12 19:35:50,998 P238701 INFO Saving model for performance: 194.676
+2024-08-12 19:35:50,998 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:35:54,082 P238701 INFO Epoch: 6, loss: 171.97437
+2024-08-12 19:35:54,082 P238701 INFO Saving model for performance: 171.974
+2024-08-12 19:35:54,082 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:35:57,217 P238701 INFO Epoch: 7, loss: 152.59289
+2024-08-12 19:35:57,218 P238701 INFO Saving model for performance: 152.593
+2024-08-12 19:35:57,218 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:36:00,350 P238701 INFO Epoch: 8, loss: 133.31862
+2024-08-12 19:36:00,351 P238701 INFO Saving model for performance: 133.319
+2024-08-12 19:36:00,351 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:36:03,521 P238701 INFO Epoch: 9, loss: 118.39608
+2024-08-12 19:36:03,521 P238701 INFO Saving model for performance: 118.396
+2024-08-12 19:36:03,521 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:36:06,647 P238701 INFO Epoch: 10, loss: 108.25401
+2024-08-12 19:36:06,647 P238701 INFO Saving model for performance: 108.254
+2024-08-12 19:36:06,647 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:36:06,648 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:36:06,649 P238701 INFO Evaluating
+2024-08-12 19:36:07,324 P238701 INFO Evaluating
+2024-08-12 19:36:07,980 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-1-6/score_machine-1-6.hdf5
+2024-08-12 19:36:07,982 P238701 INFO Saving results for machine-1-6 done.
+2024-08-12 19:36:07,982 P238701 INFO Fitting dataset: machine-1-7
+2024-08-12 19:36:07,982 P238701 INFO Compiling finished.
+2024-08-12 19:36:07,983 P238701 INFO Start training for 24 batches.
+2024-08-12 19:36:11,075 P238701 INFO Epoch: 1, loss: 2632.23609
+2024-08-12 19:36:11,075 P238701 INFO Saving model for performance: 2632.236
+2024-08-12 19:36:11,075 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:36:14,210 P238701 INFO Epoch: 2, loss: 409.14893
+2024-08-12 19:36:14,211 P238701 INFO Saving model for performance: 409.149
+2024-08-12 19:36:14,211 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:36:17,326 P238701 INFO Epoch: 3, loss: 236.58007
+2024-08-12 19:36:17,327 P238701 INFO Saving model for performance: 236.580
+2024-08-12 19:36:17,327 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:36:20,549 P238701 INFO Epoch: 4, loss: 117.46829
+2024-08-12 19:36:20,550 P238701 INFO Saving model for performance: 117.468
+2024-08-12 19:36:20,550 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:36:23,666 P238701 INFO Epoch: 5, loss: 85.84818
+2024-08-12 19:36:23,666 P238701 INFO Saving model for performance: 85.848
+2024-08-12 19:36:23,666 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:36:26,908 P238701 INFO Epoch: 6, loss: 81.55893
+2024-08-12 19:36:26,908 P238701 INFO Saving model for performance: 81.559
+2024-08-12 19:36:26,908 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:36:30,026 P238701 INFO Epoch: 7, loss: 77.68771
+2024-08-12 19:36:30,026 P238701 INFO Saving model for performance: 77.688
+2024-08-12 19:36:30,026 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:36:33,130 P238701 INFO Epoch: 8, loss: 71.20678
+2024-08-12 19:36:33,131 P238701 INFO Saving model for performance: 71.207
+2024-08-12 19:36:33,131 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:36:36,228 P238701 INFO Epoch: 9, loss: 64.98787
+2024-08-12 19:36:36,228 P238701 INFO Saving model for performance: 64.988
+2024-08-12 19:36:36,228 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:36:39,443 P238701 INFO Epoch: 10, loss: 60.23625
+2024-08-12 19:36:39,443 P238701 INFO Saving model for performance: 60.236
+2024-08-12 19:36:39,443 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:36:39,444 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:36:39,445 P238701 INFO Evaluating
+2024-08-12 19:36:40,089 P238701 INFO Evaluating
+2024-08-12 19:36:40,759 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-1-7/score_machine-1-7.hdf5
+2024-08-12 19:36:40,760 P238701 INFO Saving results for machine-1-7 done.
+2024-08-12 19:36:40,761 P238701 INFO Fitting dataset: machine-1-8
+2024-08-12 19:36:40,762 P238701 INFO Compiling finished.
+2024-08-12 19:36:40,762 P238701 INFO Start training for 24 batches.
+2024-08-12 19:36:43,903 P238701 INFO Epoch: 1, loss: 1418.72585
+2024-08-12 19:36:43,903 P238701 INFO Saving model for performance: 1418.726
+2024-08-12 19:36:43,903 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:36:47,135 P238701 INFO Epoch: 2, loss: 324.34251
+2024-08-12 19:36:47,135 P238701 INFO Saving model for performance: 324.343
+2024-08-12 19:36:47,135 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:36:50,258 P238701 INFO Epoch: 3, loss: 184.36659
+2024-08-12 19:36:50,258 P238701 INFO Saving model for performance: 184.367
+2024-08-12 19:36:50,258 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:36:53,393 P238701 INFO Epoch: 4, loss: 129.49093
+2024-08-12 19:36:53,394 P238701 INFO Saving model for performance: 129.491
+2024-08-12 19:36:53,394 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:36:56,528 P238701 INFO Epoch: 5, loss: 113.25325
+2024-08-12 19:36:56,529 P238701 INFO Saving model for performance: 113.253
+2024-08-12 19:36:56,529 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:36:59,825 P238701 INFO Epoch: 6, loss: 99.75858
+2024-08-12 19:36:59,826 P238701 INFO Saving model for performance: 99.759
+2024-08-12 19:36:59,826 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:37:03,035 P238701 INFO Epoch: 7, loss: 83.16388
+2024-08-12 19:37:03,036 P238701 INFO Saving model for performance: 83.164
+2024-08-12 19:37:03,036 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:37:06,183 P238701 INFO Epoch: 8, loss: 70.75161
+2024-08-12 19:37:06,184 P238701 INFO Saving model for performance: 70.752
+2024-08-12 19:37:06,184 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:37:09,319 P238701 INFO Epoch: 9, loss: 64.11857
+2024-08-12 19:37:09,319 P238701 INFO Saving model for performance: 64.119
+2024-08-12 19:37:09,319 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:37:12,415 P238701 INFO Epoch: 10, loss: 59.11488
+2024-08-12 19:37:12,416 P238701 INFO Saving model for performance: 59.115
+2024-08-12 19:37:12,416 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:37:12,419 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:37:12,419 P238701 INFO Evaluating
+2024-08-12 19:37:13,068 P238701 INFO Evaluating
+2024-08-12 19:37:13,719 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-1-8/score_machine-1-8.hdf5
+2024-08-12 19:37:13,720 P238701 INFO Saving results for machine-1-8 done.
+2024-08-12 19:37:13,720 P238701 INFO Fitting dataset: machine-2-1
+2024-08-12 19:37:13,721 P238701 INFO Compiling finished.
+2024-08-12 19:37:13,721 P238701 INFO Start training for 24 batches.
+2024-08-12 19:37:16,832 P238701 INFO Epoch: 1, loss: 1053.82676
+2024-08-12 19:37:16,833 P238701 INFO Saving model for performance: 1053.827
+2024-08-12 19:37:16,833 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:37:20,026 P238701 INFO Epoch: 2, loss: 324.75710
+2024-08-12 19:37:20,027 P238701 INFO Saving model for performance: 324.757
+2024-08-12 19:37:20,027 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:37:23,220 P238701 INFO Epoch: 3, loss: 223.84233
+2024-08-12 19:37:23,220 P238701 INFO Saving model for performance: 223.842
+2024-08-12 19:37:23,220 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:37:26,362 P238701 INFO Epoch: 4, loss: 184.26551
+2024-08-12 19:37:26,362 P238701 INFO Saving model for performance: 184.266
+2024-08-12 19:37:26,362 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:37:29,516 P238701 INFO Epoch: 5, loss: 142.69982
+2024-08-12 19:37:29,517 P238701 INFO Saving model for performance: 142.700
+2024-08-12 19:37:29,517 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:37:32,665 P238701 INFO Epoch: 6, loss: 117.89626
+2024-08-12 19:37:32,666 P238701 INFO Saving model for performance: 117.896
+2024-08-12 19:37:32,666 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:37:35,852 P238701 INFO Epoch: 7, loss: 111.31505
+2024-08-12 19:37:35,853 P238701 INFO Saving model for performance: 111.315
+2024-08-12 19:37:35,853 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:37:39,079 P238701 INFO Epoch: 8, loss: 108.01538
+2024-08-12 19:37:39,079 P238701 INFO Saving model for performance: 108.015
+2024-08-12 19:37:39,079 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:37:42,165 P238701 INFO Epoch: 9, loss: 104.80633
+2024-08-12 19:37:42,165 P238701 INFO Saving model for performance: 104.806
+2024-08-12 19:37:42,165 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:37:45,390 P238701 INFO Epoch: 10, loss: 102.05962
+2024-08-12 19:37:45,390 P238701 INFO Saving model for performance: 102.060
+2024-08-12 19:37:45,390 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:37:45,391 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:37:45,392 P238701 INFO Evaluating
+2024-08-12 19:37:46,059 P238701 INFO Evaluating
+2024-08-12 19:37:46,693 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-2-1/score_machine-2-1.hdf5
+2024-08-12 19:37:46,694 P238701 INFO Saving results for machine-2-1 done.
+2024-08-12 19:37:46,694 P238701 INFO Fitting dataset: machine-2-2
+2024-08-12 19:37:46,695 P238701 INFO Compiling finished.
+2024-08-12 19:37:46,696 P238701 INFO Start training for 24 batches.
+2024-08-12 19:37:49,872 P238701 INFO Epoch: 1, loss: 893.34759
+2024-08-12 19:37:49,873 P238701 INFO Saving model for performance: 893.348
+2024-08-12 19:37:49,873 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:37:53,039 P238701 INFO Epoch: 2, loss: 366.51720
+2024-08-12 19:37:53,039 P238701 INFO Saving model for performance: 366.517
+2024-08-12 19:37:53,040 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:37:56,243 P238701 INFO Epoch: 3, loss: 292.55519
+2024-08-12 19:37:56,244 P238701 INFO Saving model for performance: 292.555
+2024-08-12 19:37:56,244 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:37:59,366 P238701 INFO Epoch: 4, loss: 268.06618
+2024-08-12 19:37:59,366 P238701 INFO Saving model for performance: 268.066
+2024-08-12 19:37:59,366 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:38:02,476 P238701 INFO Epoch: 5, loss: 248.16832
+2024-08-12 19:38:02,477 P238701 INFO Saving model for performance: 248.168
+2024-08-12 19:38:02,477 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:38:05,618 P238701 INFO Epoch: 6, loss: 238.99531
+2024-08-12 19:38:05,618 P238701 INFO Saving model for performance: 238.995
+2024-08-12 19:38:05,618 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:38:08,805 P238701 INFO Epoch: 7, loss: 235.38890
+2024-08-12 19:38:08,806 P238701 INFO Saving model for performance: 235.389
+2024-08-12 19:38:08,806 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:38:11,963 P238701 INFO Epoch: 8, loss: 233.00906
+2024-08-12 19:38:11,963 P238701 INFO Saving model for performance: 233.009
+2024-08-12 19:38:11,964 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:38:15,048 P238701 INFO Epoch: 9, loss: 229.38148
+2024-08-12 19:38:15,048 P238701 INFO Saving model for performance: 229.381
+2024-08-12 19:38:15,048 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:38:18,162 P238701 INFO Epoch: 10, loss: 225.63972
+2024-08-12 19:38:18,163 P238701 INFO Saving model for performance: 225.640
+2024-08-12 19:38:18,163 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:38:18,164 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:38:18,164 P238701 INFO Evaluating
+2024-08-12 19:38:18,830 P238701 INFO Evaluating
+2024-08-12 19:38:19,484 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-2-2/score_machine-2-2.hdf5
+2024-08-12 19:38:19,486 P238701 INFO Saving results for machine-2-2 done.
+2024-08-12 19:38:19,486 P238701 INFO Fitting dataset: machine-2-3
+2024-08-12 19:38:19,487 P238701 INFO Compiling finished.
+2024-08-12 19:38:19,487 P238701 INFO Start training for 24 batches.
+2024-08-12 19:38:22,587 P238701 INFO Epoch: 1, loss: 851.03116
+2024-08-12 19:38:22,587 P238701 INFO Saving model for performance: 851.031
+2024-08-12 19:38:22,588 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:38:25,741 P238701 INFO Epoch: 2, loss: 94.97843
+2024-08-12 19:38:25,741 P238701 INFO Saving model for performance: 94.978
+2024-08-12 19:38:25,741 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:38:28,963 P238701 INFO Epoch: 3, loss: 69.59061
+2024-08-12 19:38:28,963 P238701 INFO Saving model for performance: 69.591
+2024-08-12 19:38:28,963 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:38:32,150 P238701 INFO Epoch: 4, loss: 65.16029
+2024-08-12 19:38:32,150 P238701 INFO Saving model for performance: 65.160
+2024-08-12 19:38:32,150 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:38:35,296 P238701 INFO Epoch: 5, loss: 61.82511
+2024-08-12 19:38:35,296 P238701 INFO Saving model for performance: 61.825
+2024-08-12 19:38:35,296 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:38:38,500 P238701 INFO Epoch: 6, loss: 55.48955
+2024-08-12 19:38:38,501 P238701 INFO Saving model for performance: 55.490
+2024-08-12 19:38:38,501 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:38:41,669 P238701 INFO Epoch: 7, loss: 46.30801
+2024-08-12 19:38:41,670 P238701 INFO Saving model for performance: 46.308
+2024-08-12 19:38:41,670 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:38:44,872 P238701 INFO Epoch: 8, loss: 41.65938
+2024-08-12 19:38:44,872 P238701 INFO Saving model for performance: 41.659
+2024-08-12 19:38:44,872 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:38:47,973 P238701 INFO Epoch: 9, loss: 40.15363
+2024-08-12 19:38:47,974 P238701 INFO Saving model for performance: 40.154
+2024-08-12 19:38:47,974 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:38:51,134 P238701 INFO Epoch: 10, loss: 38.90770
+2024-08-12 19:38:51,134 P238701 INFO Saving model for performance: 38.908
+2024-08-12 19:38:51,134 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:38:51,136 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:38:51,137 P238701 INFO Evaluating
+2024-08-12 19:38:51,778 P238701 INFO Evaluating
+2024-08-12 19:38:52,424 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-2-3/score_machine-2-3.hdf5
+2024-08-12 19:38:52,425 P238701 INFO Saving results for machine-2-3 done.
+2024-08-12 19:38:52,425 P238701 INFO Fitting dataset: machine-2-4
+2024-08-12 19:38:52,426 P238701 INFO Compiling finished.
+2024-08-12 19:38:52,427 P238701 INFO Start training for 24 batches.
+2024-08-12 19:38:55,521 P238701 INFO Epoch: 1, loss: 1430.07552
+2024-08-12 19:38:55,521 P238701 INFO Saving model for performance: 1430.076
+2024-08-12 19:38:55,522 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:38:58,677 P238701 INFO Epoch: 2, loss: 332.36683
+2024-08-12 19:38:58,678 P238701 INFO Saving model for performance: 332.367
+2024-08-12 19:38:58,678 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:39:01,815 P238701 INFO Epoch: 3, loss: 233.38068
+2024-08-12 19:39:01,815 P238701 INFO Saving model for performance: 233.381
+2024-08-12 19:39:01,815 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:39:04,942 P238701 INFO Epoch: 4, loss: 164.31619
+2024-08-12 19:39:04,942 P238701 INFO Saving model for performance: 164.316
+2024-08-12 19:39:04,942 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:39:08,103 P238701 INFO Epoch: 5, loss: 121.50179
+2024-08-12 19:39:08,103 P238701 INFO Saving model for performance: 121.502
+2024-08-12 19:39:08,103 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:39:11,276 P238701 INFO Epoch: 6, loss: 107.74685
+2024-08-12 19:39:11,276 P238701 INFO Saving model for performance: 107.747
+2024-08-12 19:39:11,276 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:39:14,419 P238701 INFO Epoch: 7, loss: 99.83042
+2024-08-12 19:39:14,419 P238701 INFO Saving model for performance: 99.830
+2024-08-12 19:39:14,419 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:39:17,642 P238701 INFO Epoch: 8, loss: 94.30678
+2024-08-12 19:39:17,643 P238701 INFO Saving model for performance: 94.307
+2024-08-12 19:39:17,643 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:39:20,851 P238701 INFO Epoch: 9, loss: 88.97480
+2024-08-12 19:39:20,851 P238701 INFO Saving model for performance: 88.975
+2024-08-12 19:39:20,851 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:39:24,006 P238701 INFO Epoch: 10, loss: 83.92853
+2024-08-12 19:39:24,006 P238701 INFO Saving model for performance: 83.929
+2024-08-12 19:39:24,007 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:39:24,008 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:39:24,009 P238701 INFO Evaluating
+2024-08-12 19:39:24,651 P238701 INFO Evaluating
+2024-08-12 19:39:25,310 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-2-4/score_machine-2-4.hdf5
+2024-08-12 19:39:25,311 P238701 INFO Saving results for machine-2-4 done.
+2024-08-12 19:39:25,311 P238701 INFO Fitting dataset: machine-2-5
+2024-08-12 19:39:25,312 P238701 INFO Compiling finished.
+2024-08-12 19:39:25,313 P238701 INFO Start training for 24 batches.
+2024-08-12 19:39:28,476 P238701 INFO Epoch: 1, loss: 1072.62697
+2024-08-12 19:39:28,477 P238701 INFO Saving model for performance: 1072.627
+2024-08-12 19:39:28,477 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:39:31,533 P238701 INFO Epoch: 2, loss: 306.28635
+2024-08-12 19:39:31,534 P238701 INFO Saving model for performance: 306.286
+2024-08-12 19:39:31,534 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:39:34,714 P238701 INFO Epoch: 3, loss: 156.79304
+2024-08-12 19:39:34,714 P238701 INFO Saving model for performance: 156.793
+2024-08-12 19:39:34,714 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:39:37,901 P238701 INFO Epoch: 4, loss: 121.48089
+2024-08-12 19:39:37,901 P238701 INFO Saving model for performance: 121.481
+2024-08-12 19:39:37,901 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:39:41,044 P238701 INFO Epoch: 5, loss: 101.53358
+2024-08-12 19:39:41,044 P238701 INFO Saving model for performance: 101.534
+2024-08-12 19:39:41,044 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:39:44,172 P238701 INFO Epoch: 6, loss: 79.22507
+2024-08-12 19:39:44,173 P238701 INFO Saving model for performance: 79.225
+2024-08-12 19:39:44,173 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:39:47,322 P238701 INFO Epoch: 7, loss: 59.58309
+2024-08-12 19:39:47,322 P238701 INFO Saving model for performance: 59.583
+2024-08-12 19:39:47,323 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:39:50,529 P238701 INFO Epoch: 8, loss: 46.05581
+2024-08-12 19:39:50,530 P238701 INFO Saving model for performance: 46.056
+2024-08-12 19:39:50,530 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:39:53,630 P238701 INFO Epoch: 9, loss: 38.92862
+2024-08-12 19:39:53,631 P238701 INFO Saving model for performance: 38.929
+2024-08-12 19:39:53,631 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:39:56,750 P238701 INFO Epoch: 10, loss: 35.06577
+2024-08-12 19:39:56,751 P238701 INFO Saving model for performance: 35.066
+2024-08-12 19:39:56,751 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:39:56,752 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:39:56,753 P238701 INFO Evaluating
+2024-08-12 19:39:57,407 P238701 INFO Evaluating
+2024-08-12 19:39:58,068 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-2-5/score_machine-2-5.hdf5
+2024-08-12 19:39:58,069 P238701 INFO Saving results for machine-2-5 done.
+2024-08-12 19:39:58,069 P238701 INFO Fitting dataset: machine-2-6
+2024-08-12 19:39:58,070 P238701 INFO Compiling finished.
+2024-08-12 19:39:58,071 P238701 INFO Start training for 28 batches.
+2024-08-12 19:40:01,804 P238701 INFO Epoch: 1, loss: 2597.73719
+2024-08-12 19:40:01,804 P238701 INFO Saving model for performance: 2597.737
+2024-08-12 19:40:01,804 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:40:05,501 P238701 INFO Epoch: 2, loss: 313.90224
+2024-08-12 19:40:05,501 P238701 INFO Saving model for performance: 313.902
+2024-08-12 19:40:05,501 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:40:09,141 P238701 INFO Epoch: 3, loss: 161.87905
+2024-08-12 19:40:09,142 P238701 INFO Saving model for performance: 161.879
+2024-08-12 19:40:09,142 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:40:12,812 P238701 INFO Epoch: 4, loss: 113.70073
+2024-08-12 19:40:12,813 P238701 INFO Saving model for performance: 113.701
+2024-08-12 19:40:12,813 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:40:16,682 P238701 INFO Epoch: 5, loss: 104.91005
+2024-08-12 19:40:16,682 P238701 INFO Saving model for performance: 104.910
+2024-08-12 19:40:16,682 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:40:20,491 P238701 INFO Epoch: 6, loss: 101.11717
+2024-08-12 19:40:20,491 P238701 INFO Saving model for performance: 101.117
+2024-08-12 19:40:20,491 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:40:24,272 P238701 INFO Epoch: 7, loss: 99.08417
+2024-08-12 19:40:24,273 P238701 INFO Saving model for performance: 99.084
+2024-08-12 19:40:24,273 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:40:28,022 P238701 INFO Epoch: 8, loss: 97.78353
+2024-08-12 19:40:28,023 P238701 INFO Saving model for performance: 97.784
+2024-08-12 19:40:28,023 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:40:31,840 P238701 INFO Epoch: 9, loss: 96.71385
+2024-08-12 19:40:31,840 P238701 INFO Saving model for performance: 96.714
+2024-08-12 19:40:31,840 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:40:35,632 P238701 INFO Epoch: 10, loss: 95.91667
+2024-08-12 19:40:35,632 P238701 INFO Saving model for performance: 95.917
+2024-08-12 19:40:35,632 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:40:35,634 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:40:35,635 P238701 INFO Evaluating
+2024-08-12 19:40:36,346 P238701 INFO Evaluating
+2024-08-12 19:40:37,095 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-2-6/score_machine-2-6.hdf5
+2024-08-12 19:40:37,097 P238701 INFO Saving results for machine-2-6 done.
+2024-08-12 19:40:37,097 P238701 INFO Fitting dataset: machine-2-7
+2024-08-12 19:40:37,098 P238701 INFO Compiling finished.
+2024-08-12 19:40:37,098 P238701 INFO Start training for 24 batches.
+2024-08-12 19:40:40,356 P238701 INFO Epoch: 1, loss: 1197.43217
+2024-08-12 19:40:40,356 P238701 INFO Saving model for performance: 1197.432
+2024-08-12 19:40:40,356 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:40:43,601 P238701 INFO Epoch: 2, loss: 357.54045
+2024-08-12 19:40:43,601 P238701 INFO Saving model for performance: 357.540
+2024-08-12 19:40:43,601 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:40:46,771 P238701 INFO Epoch: 3, loss: 190.97562
+2024-08-12 19:40:46,772 P238701 INFO Saving model for performance: 190.976
+2024-08-12 19:40:46,772 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:40:50,031 P238701 INFO Epoch: 4, loss: 123.45494
+2024-08-12 19:40:50,031 P238701 INFO Saving model for performance: 123.455
+2024-08-12 19:40:50,031 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:40:53,155 P238701 INFO Epoch: 5, loss: 106.62321
+2024-08-12 19:40:53,155 P238701 INFO Saving model for performance: 106.623
+2024-08-12 19:40:53,155 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:40:56,343 P238701 INFO Epoch: 6, loss: 86.13770
+2024-08-12 19:40:56,343 P238701 INFO Saving model for performance: 86.138
+2024-08-12 19:40:56,344 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:40:59,448 P238701 INFO Epoch: 7, loss: 57.29099
+2024-08-12 19:40:59,448 P238701 INFO Saving model for performance: 57.291
+2024-08-12 19:40:59,448 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:41:02,611 P238701 INFO Epoch: 8, loss: 43.02029
+2024-08-12 19:41:02,611 P238701 INFO Saving model for performance: 43.020
+2024-08-12 19:41:02,611 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:41:05,768 P238701 INFO Epoch: 9, loss: 37.20229
+2024-08-12 19:41:05,769 P238701 INFO Saving model for performance: 37.202
+2024-08-12 19:41:05,769 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:41:08,920 P238701 INFO Epoch: 10, loss: 34.06925
+2024-08-12 19:41:08,921 P238701 INFO Saving model for performance: 34.069
+2024-08-12 19:41:08,921 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:41:08,922 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:41:08,923 P238701 INFO Evaluating
+2024-08-12 19:41:09,562 P238701 INFO Evaluating
+2024-08-12 19:41:10,216 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-2-7/score_machine-2-7.hdf5
+2024-08-12 19:41:10,218 P238701 INFO Saving results for machine-2-7 done.
+2024-08-12 19:41:10,218 P238701 INFO Fitting dataset: machine-2-8
+2024-08-12 19:41:10,219 P238701 INFO Compiling finished.
+2024-08-12 19:41:10,219 P238701 INFO Start training for 24 batches.
+2024-08-12 19:41:13,411 P238701 INFO Epoch: 1, loss: 1582.47239
+2024-08-12 19:41:13,412 P238701 INFO Saving model for performance: 1582.472
+2024-08-12 19:41:13,412 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:41:16,533 P238701 INFO Epoch: 2, loss: 361.76202
+2024-08-12 19:41:16,534 P238701 INFO Saving model for performance: 361.762
+2024-08-12 19:41:16,534 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:41:19,648 P238701 INFO Epoch: 3, loss: 152.37153
+2024-08-12 19:41:19,648 P238701 INFO Saving model for performance: 152.372
+2024-08-12 19:41:19,648 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:41:22,754 P238701 INFO Epoch: 4, loss: 112.06678
+2024-08-12 19:41:22,754 P238701 INFO Saving model for performance: 112.067
+2024-08-12 19:41:22,755 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:41:25,866 P238701 INFO Epoch: 5, loss: 103.37747
+2024-08-12 19:41:25,866 P238701 INFO Saving model for performance: 103.377
+2024-08-12 19:41:25,866 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:41:29,125 P238701 INFO Epoch: 6, loss: 96.72658
+2024-08-12 19:41:29,126 P238701 INFO Saving model for performance: 96.727
+2024-08-12 19:41:29,126 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:41:32,333 P238701 INFO Epoch: 7, loss: 87.47245
+2024-08-12 19:41:32,334 P238701 INFO Saving model for performance: 87.472
+2024-08-12 19:41:32,334 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:41:35,559 P238701 INFO Epoch: 8, loss: 76.88657
+2024-08-12 19:41:35,560 P238701 INFO Saving model for performance: 76.887
+2024-08-12 19:41:35,560 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:41:38,851 P238701 INFO Epoch: 9, loss: 69.58096
+2024-08-12 19:41:38,851 P238701 INFO Saving model for performance: 69.581
+2024-08-12 19:41:38,851 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:41:42,044 P238701 INFO Epoch: 10, loss: 64.98987
+2024-08-12 19:41:42,044 P238701 INFO Saving model for performance: 64.990
+2024-08-12 19:41:42,044 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:41:42,046 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:41:42,047 P238701 INFO Evaluating
+2024-08-12 19:41:42,662 P238701 INFO Evaluating
+2024-08-12 19:41:43,324 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-2-8/score_machine-2-8.hdf5
+2024-08-12 19:41:43,325 P238701 INFO Saving results for machine-2-8 done.
+2024-08-12 19:41:43,325 P238701 INFO Fitting dataset: machine-2-9
+2024-08-12 19:41:43,326 P238701 INFO Compiling finished.
+2024-08-12 19:41:43,326 P238701 INFO Start training for 28 batches.
+2024-08-12 19:41:47,132 P238701 INFO Epoch: 1, loss: 1555.01573
+2024-08-12 19:41:47,132 P238701 INFO Saving model for performance: 1555.016
+2024-08-12 19:41:47,132 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:41:50,928 P238701 INFO Epoch: 2, loss: 294.54885
+2024-08-12 19:41:50,929 P238701 INFO Saving model for performance: 294.549
+2024-08-12 19:41:50,929 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:41:54,687 P238701 INFO Epoch: 3, loss: 169.88752
+2024-08-12 19:41:54,688 P238701 INFO Saving model for performance: 169.888
+2024-08-12 19:41:54,688 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:41:58,485 P238701 INFO Epoch: 4, loss: 97.18304
+2024-08-12 19:41:58,486 P238701 INFO Saving model for performance: 97.183
+2024-08-12 19:41:58,486 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:42:02,364 P238701 INFO Epoch: 5, loss: 67.38954
+2024-08-12 19:42:02,364 P238701 INFO Saving model for performance: 67.390
+2024-08-12 19:42:02,364 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:42:06,156 P238701 INFO Epoch: 6, loss: 54.78523
+2024-08-12 19:42:06,156 P238701 INFO Saving model for performance: 54.785
+2024-08-12 19:42:06,156 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:42:09,968 P238701 INFO Epoch: 7, loss: 46.17432
+2024-08-12 19:42:09,969 P238701 INFO Saving model for performance: 46.174
+2024-08-12 19:42:09,969 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:42:13,752 P238701 INFO Epoch: 8, loss: 39.16650
+2024-08-12 19:42:13,753 P238701 INFO Saving model for performance: 39.167
+2024-08-12 19:42:13,753 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:42:17,688 P238701 INFO Epoch: 9, loss: 34.13349
+2024-08-12 19:42:17,689 P238701 INFO Saving model for performance: 34.133
+2024-08-12 19:42:17,689 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:42:21,460 P238701 INFO Epoch: 10, loss: 31.01632
+2024-08-12 19:42:21,461 P238701 INFO Saving model for performance: 31.016
+2024-08-12 19:42:21,461 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:42:21,463 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:42:21,464 P238701 INFO Evaluating
+2024-08-12 19:42:22,211 P238701 INFO Evaluating
+2024-08-12 19:42:22,984 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-2-9/score_machine-2-9.hdf5
+2024-08-12 19:42:22,985 P238701 INFO Saving results for machine-2-9 done.
+2024-08-12 19:42:22,986 P238701 INFO Fitting dataset: machine-3-1
+2024-08-12 19:42:22,986 P238701 INFO Compiling finished.
+2024-08-12 19:42:22,987 P238701 INFO Start training for 28 batches.
+2024-08-12 19:42:26,746 P238701 INFO Epoch: 1, loss: 1665.88627
+2024-08-12 19:42:26,747 P238701 INFO Saving model for performance: 1665.886
+2024-08-12 19:42:26,747 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:42:30,607 P238701 INFO Epoch: 2, loss: 411.63587
+2024-08-12 19:42:30,607 P238701 INFO Saving model for performance: 411.636
+2024-08-12 19:42:30,608 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:42:34,467 P238701 INFO Epoch: 3, loss: 286.52732
+2024-08-12 19:42:34,468 P238701 INFO Saving model for performance: 286.527
+2024-08-12 19:42:34,468 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:42:38,338 P238701 INFO Epoch: 4, loss: 234.90546
+2024-08-12 19:42:38,338 P238701 INFO Saving model for performance: 234.905
+2024-08-12 19:42:38,338 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:42:42,272 P238701 INFO Epoch: 5, loss: 192.84745
+2024-08-12 19:42:42,272 P238701 INFO Saving model for performance: 192.847
+2024-08-12 19:42:42,272 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:42:46,095 P238701 INFO Epoch: 6, loss: 162.85046
+2024-08-12 19:42:46,095 P238701 INFO Saving model for performance: 162.850
+2024-08-12 19:42:46,095 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:42:49,903 P238701 INFO Epoch: 7, loss: 151.47565
+2024-08-12 19:42:49,904 P238701 INFO Saving model for performance: 151.476
+2024-08-12 19:42:49,904 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:42:53,817 P238701 INFO Epoch: 8, loss: 145.11760
+2024-08-12 19:42:53,818 P238701 INFO Saving model for performance: 145.118
+2024-08-12 19:42:53,818 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:42:57,631 P238701 INFO Epoch: 9, loss: 140.45276
+2024-08-12 19:42:57,632 P238701 INFO Saving model for performance: 140.453
+2024-08-12 19:42:57,632 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:43:01,451 P238701 INFO Epoch: 10, loss: 135.97440
+2024-08-12 19:43:01,451 P238701 INFO Saving model for performance: 135.974
+2024-08-12 19:43:01,451 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:43:01,453 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:43:01,454 P238701 INFO Evaluating
+2024-08-12 19:43:02,261 P238701 INFO Evaluating
+2024-08-12 19:43:03,041 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-3-1/score_machine-3-1.hdf5
+2024-08-12 19:43:03,042 P238701 INFO Saving results for machine-3-1 done.
+2024-08-12 19:43:03,043 P238701 INFO Fitting dataset: machine-3-2
+2024-08-12 19:43:03,043 P238701 INFO Compiling finished.
+2024-08-12 19:43:03,044 P238701 INFO Start training for 24 batches.
+2024-08-12 19:43:06,167 P238701 INFO Epoch: 1, loss: 2014.18633
+2024-08-12 19:43:06,167 P238701 INFO Saving model for performance: 2014.186
+2024-08-12 19:43:06,167 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:43:09,371 P238701 INFO Epoch: 2, loss: 315.94591
+2024-08-12 19:43:09,371 P238701 INFO Saving model for performance: 315.946
+2024-08-12 19:43:09,371 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:43:12,577 P238701 INFO Epoch: 3, loss: 246.16249
+2024-08-12 19:43:12,578 P238701 INFO Saving model for performance: 246.162
+2024-08-12 19:43:12,578 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:43:15,712 P238701 INFO Epoch: 4, loss: 220.46605
+2024-08-12 19:43:15,712 P238701 INFO Saving model for performance: 220.466
+2024-08-12 19:43:15,712 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:43:18,868 P238701 INFO Epoch: 5, loss: 173.61567
+2024-08-12 19:43:18,868 P238701 INFO Saving model for performance: 173.616
+2024-08-12 19:43:18,868 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:43:21,973 P238701 INFO Epoch: 6, loss: 118.47700
+2024-08-12 19:43:21,973 P238701 INFO Saving model for performance: 118.477
+2024-08-12 19:43:21,973 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:43:25,089 P238701 INFO Epoch: 7, loss: 96.15704
+2024-08-12 19:43:25,089 P238701 INFO Saving model for performance: 96.157
+2024-08-12 19:43:25,089 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:43:28,279 P238701 INFO Epoch: 8, loss: 88.47329
+2024-08-12 19:43:28,279 P238701 INFO Saving model for performance: 88.473
+2024-08-12 19:43:28,279 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:43:31,540 P238701 INFO Epoch: 9, loss: 84.92572
+2024-08-12 19:43:31,541 P238701 INFO Saving model for performance: 84.926
+2024-08-12 19:43:31,541 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:43:34,785 P238701 INFO Epoch: 10, loss: 82.86355
+2024-08-12 19:43:34,785 P238701 INFO Saving model for performance: 82.864
+2024-08-12 19:43:34,785 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:43:34,786 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:43:34,787 P238701 INFO Evaluating
+2024-08-12 19:43:35,419 P238701 INFO Evaluating
+2024-08-12 19:43:36,075 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-3-2/score_machine-3-2.hdf5
+2024-08-12 19:43:36,077 P238701 INFO Saving results for machine-3-2 done.
+2024-08-12 19:43:36,077 P238701 INFO Fitting dataset: machine-3-3
+2024-08-12 19:43:36,078 P238701 INFO Compiling finished.
+2024-08-12 19:43:36,078 P238701 INFO Start training for 24 batches.
+2024-08-12 19:43:39,330 P238701 INFO Epoch: 1, loss: 1723.23501
+2024-08-12 19:43:39,331 P238701 INFO Saving model for performance: 1723.235
+2024-08-12 19:43:39,331 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:43:42,494 P238701 INFO Epoch: 2, loss: 322.89715
+2024-08-12 19:43:42,494 P238701 INFO Saving model for performance: 322.897
+2024-08-12 19:43:42,494 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:43:45,730 P238701 INFO Epoch: 3, loss: 160.39890
+2024-08-12 19:43:45,730 P238701 INFO Saving model for performance: 160.399
+2024-08-12 19:43:45,730 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:43:48,964 P238701 INFO Epoch: 4, loss: 109.68284
+2024-08-12 19:43:48,965 P238701 INFO Saving model for performance: 109.683
+2024-08-12 19:43:48,965 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:43:52,152 P238701 INFO Epoch: 5, loss: 101.28422
+2024-08-12 19:43:52,153 P238701 INFO Saving model for performance: 101.284
+2024-08-12 19:43:52,153 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:43:55,413 P238701 INFO Epoch: 6, loss: 98.19854
+2024-08-12 19:43:55,414 P238701 INFO Saving model for performance: 98.199
+2024-08-12 19:43:55,414 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:43:58,599 P238701 INFO Epoch: 7, loss: 95.05290
+2024-08-12 19:43:58,600 P238701 INFO Saving model for performance: 95.053
+2024-08-12 19:43:58,600 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:44:01,749 P238701 INFO Epoch: 8, loss: 90.66012
+2024-08-12 19:44:01,749 P238701 INFO Saving model for performance: 90.660
+2024-08-12 19:44:01,750 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:44:04,971 P238701 INFO Epoch: 9, loss: 85.23671
+2024-08-12 19:44:04,972 P238701 INFO Saving model for performance: 85.237
+2024-08-12 19:44:04,972 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:44:08,119 P238701 INFO Epoch: 10, loss: 80.62691
+2024-08-12 19:44:08,119 P238701 INFO Saving model for performance: 80.627
+2024-08-12 19:44:08,119 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:44:08,120 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:44:08,120 P238701 INFO Evaluating
+2024-08-12 19:44:08,749 P238701 INFO Evaluating
+2024-08-12 19:44:09,413 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-3-3/score_machine-3-3.hdf5
+2024-08-12 19:44:09,415 P238701 INFO Saving results for machine-3-3 done.
+2024-08-12 19:44:09,415 P238701 INFO Fitting dataset: machine-3-4
+2024-08-12 19:44:09,416 P238701 INFO Compiling finished.
+2024-08-12 19:44:09,416 P238701 INFO Start training for 24 batches.
+2024-08-12 19:44:12,634 P238701 INFO Epoch: 1, loss: 849.86341
+2024-08-12 19:44:12,634 P238701 INFO Saving model for performance: 849.863
+2024-08-12 19:44:12,635 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:44:15,787 P238701 INFO Epoch: 2, loss: 244.70780
+2024-08-12 19:44:15,788 P238701 INFO Saving model for performance: 244.708
+2024-08-12 19:44:15,788 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:44:18,899 P238701 INFO Epoch: 3, loss: 185.06021
+2024-08-12 19:44:18,900 P238701 INFO Saving model for performance: 185.060
+2024-08-12 19:44:18,900 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:44:22,107 P238701 INFO Epoch: 4, loss: 168.78819
+2024-08-12 19:44:22,108 P238701 INFO Saving model for performance: 168.788
+2024-08-12 19:44:22,108 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:44:25,313 P238701 INFO Epoch: 5, loss: 165.00820
+2024-08-12 19:44:25,314 P238701 INFO Saving model for performance: 165.008
+2024-08-12 19:44:25,314 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:44:28,497 P238701 INFO Epoch: 6, loss: 161.40005
+2024-08-12 19:44:28,497 P238701 INFO Saving model for performance: 161.400
+2024-08-12 19:44:28,497 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:44:31,710 P238701 INFO Epoch: 7, loss: 155.00208
+2024-08-12 19:44:31,711 P238701 INFO Saving model for performance: 155.002
+2024-08-12 19:44:31,711 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:44:34,945 P238701 INFO Epoch: 8, loss: 143.06721
+2024-08-12 19:44:34,946 P238701 INFO Saving model for performance: 143.067
+2024-08-12 19:44:34,946 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:44:38,140 P238701 INFO Epoch: 9, loss: 133.07439
+2024-08-12 19:44:38,141 P238701 INFO Saving model for performance: 133.074
+2024-08-12 19:44:38,141 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:44:41,301 P238701 INFO Epoch: 10, loss: 124.07646
+2024-08-12 19:44:41,302 P238701 INFO Saving model for performance: 124.076
+2024-08-12 19:44:41,302 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:44:41,303 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:44:41,304 P238701 INFO Evaluating
+2024-08-12 19:44:41,929 P238701 INFO Evaluating
+2024-08-12 19:44:42,589 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-3-4/score_machine-3-4.hdf5
+2024-08-12 19:44:42,591 P238701 INFO Saving results for machine-3-4 done.
+2024-08-12 19:44:42,591 P238701 INFO Fitting dataset: machine-3-5
+2024-08-12 19:44:42,592 P238701 INFO Compiling finished.
+2024-08-12 19:44:42,593 P238701 INFO Start training for 24 batches.
+2024-08-12 19:44:45,786 P238701 INFO Epoch: 1, loss: 1438.05466
+2024-08-12 19:44:45,786 P238701 INFO Saving model for performance: 1438.055
+2024-08-12 19:44:45,786 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:44:48,988 P238701 INFO Epoch: 2, loss: 354.16943
+2024-08-12 19:44:48,989 P238701 INFO Saving model for performance: 354.169
+2024-08-12 19:44:48,989 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:44:52,156 P238701 INFO Epoch: 3, loss: 290.72678
+2024-08-12 19:44:52,156 P238701 INFO Saving model for performance: 290.727
+2024-08-12 19:44:52,156 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:44:55,334 P238701 INFO Epoch: 4, loss: 213.42859
+2024-08-12 19:44:55,335 P238701 INFO Saving model for performance: 213.429
+2024-08-12 19:44:55,335 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:44:58,614 P238701 INFO Epoch: 5, loss: 157.52452
+2024-08-12 19:44:58,615 P238701 INFO Saving model for performance: 157.525
+2024-08-12 19:44:58,615 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:45:01,811 P238701 INFO Epoch: 6, loss: 146.55755
+2024-08-12 19:45:01,812 P238701 INFO Saving model for performance: 146.558
+2024-08-12 19:45:01,812 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:45:04,956 P238701 INFO Epoch: 7, loss: 141.80796
+2024-08-12 19:45:04,956 P238701 INFO Saving model for performance: 141.808
+2024-08-12 19:45:04,956 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:45:08,099 P238701 INFO Epoch: 8, loss: 137.43846
+2024-08-12 19:45:08,099 P238701 INFO Saving model for performance: 137.438
+2024-08-12 19:45:08,100 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:45:11,253 P238701 INFO Epoch: 9, loss: 132.45131
+2024-08-12 19:45:11,253 P238701 INFO Saving model for performance: 132.451
+2024-08-12 19:45:11,253 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:45:14,433 P238701 INFO Epoch: 10, loss: 127.36763
+2024-08-12 19:45:14,434 P238701 INFO Saving model for performance: 127.368
+2024-08-12 19:45:14,434 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:45:14,435 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:45:14,436 P238701 INFO Evaluating
+2024-08-12 19:45:15,067 P238701 INFO Evaluating
+2024-08-12 19:45:15,725 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-3-5/score_machine-3-5.hdf5
+2024-08-12 19:45:15,726 P238701 INFO Saving results for machine-3-5 done.
+2024-08-12 19:45:15,726 P238701 INFO Fitting dataset: machine-3-6
+2024-08-12 19:45:15,727 P238701 INFO Compiling finished.
+2024-08-12 19:45:15,727 P238701 INFO Start training for 28 batches.
+2024-08-12 19:45:19,587 P238701 INFO Epoch: 1, loss: 2397.60741
+2024-08-12 19:45:19,588 P238701 INFO Saving model for performance: 2397.607
+2024-08-12 19:45:19,588 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:45:23,334 P238701 INFO Epoch: 2, loss: 293.91264
+2024-08-12 19:45:23,334 P238701 INFO Saving model for performance: 293.913
+2024-08-12 19:45:23,334 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:45:27,102 P238701 INFO Epoch: 3, loss: 154.45692
+2024-08-12 19:45:27,103 P238701 INFO Saving model for performance: 154.457
+2024-08-12 19:45:27,103 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:45:30,952 P238701 INFO Epoch: 4, loss: 96.58535
+2024-08-12 19:45:30,953 P238701 INFO Saving model for performance: 96.585
+2024-08-12 19:45:30,953 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:45:34,802 P238701 INFO Epoch: 5, loss: 84.40023
+2024-08-12 19:45:34,803 P238701 INFO Saving model for performance: 84.400
+2024-08-12 19:45:34,803 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:45:38,619 P238701 INFO Epoch: 6, loss: 79.91303
+2024-08-12 19:45:38,619 P238701 INFO Saving model for performance: 79.913
+2024-08-12 19:45:38,619 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:45:42,339 P238701 INFO Epoch: 7, loss: 76.81449
+2024-08-12 19:45:42,339 P238701 INFO Saving model for performance: 76.814
+2024-08-12 19:45:42,339 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:45:46,094 P238701 INFO Epoch: 8, loss: 74.27958
+2024-08-12 19:45:46,094 P238701 INFO Saving model for performance: 74.280
+2024-08-12 19:45:46,094 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:45:49,790 P238701 INFO Epoch: 9, loss: 71.97917
+2024-08-12 19:45:49,790 P238701 INFO Saving model for performance: 71.979
+2024-08-12 19:45:49,791 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:45:53,588 P238701 INFO Epoch: 10, loss: 70.09163
+2024-08-12 19:45:53,588 P238701 INFO Saving model for performance: 70.092
+2024-08-12 19:45:53,589 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:45:53,591 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:45:53,592 P238701 INFO Evaluating
+2024-08-12 19:45:54,313 P238701 INFO Evaluating
+2024-08-12 19:45:55,091 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-3-6/score_machine-3-6.hdf5
+2024-08-12 19:45:55,093 P238701 INFO Saving results for machine-3-6 done.
+2024-08-12 19:45:55,093 P238701 INFO Fitting dataset: machine-3-7
+2024-08-12 19:45:55,094 P238701 INFO Compiling finished.
+2024-08-12 19:45:55,094 P238701 INFO Start training for 28 batches.
+2024-08-12 19:45:58,950 P238701 INFO Epoch: 1, loss: 2730.29840
+2024-08-12 19:45:58,950 P238701 INFO Saving model for performance: 2730.298
+2024-08-12 19:45:58,950 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:46:02,743 P238701 INFO Epoch: 2, loss: 539.11492
+2024-08-12 19:46:02,744 P238701 INFO Saving model for performance: 539.115
+2024-08-12 19:46:02,744 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:46:06,518 P238701 INFO Epoch: 3, loss: 255.71100
+2024-08-12 19:46:06,518 P238701 INFO Saving model for performance: 255.711
+2024-08-12 19:46:06,518 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:46:10,284 P238701 INFO Epoch: 4, loss: 125.85862
+2024-08-12 19:46:10,285 P238701 INFO Saving model for performance: 125.859
+2024-08-12 19:46:10,285 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:46:14,089 P238701 INFO Epoch: 5, loss: 104.11442
+2024-08-12 19:46:14,090 P238701 INFO Saving model for performance: 104.114
+2024-08-12 19:46:14,090 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:46:17,868 P238701 INFO Epoch: 6, loss: 96.79092
+2024-08-12 19:46:17,868 P238701 INFO Saving model for performance: 96.791
+2024-08-12 19:46:17,868 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:46:21,732 P238701 INFO Epoch: 7, loss: 87.56037
+2024-08-12 19:46:21,733 P238701 INFO Saving model for performance: 87.560
+2024-08-12 19:46:21,733 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:46:25,558 P238701 INFO Epoch: 8, loss: 80.53569
+2024-08-12 19:46:25,558 P238701 INFO Saving model for performance: 80.536
+2024-08-12 19:46:25,558 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:46:29,425 P238701 INFO Epoch: 9, loss: 77.15534
+2024-08-12 19:46:29,425 P238701 INFO Saving model for performance: 77.155
+2024-08-12 19:46:29,425 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:46:33,293 P238701 INFO Epoch: 10, loss: 75.27256
+2024-08-12 19:46:33,294 P238701 INFO Saving model for performance: 75.273
+2024-08-12 19:46:33,294 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:46:33,296 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:46:33,297 P238701 INFO Evaluating
+2024-08-12 19:46:34,068 P238701 INFO Evaluating
+2024-08-12 19:46:34,861 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-3-7/score_machine-3-7.hdf5
+2024-08-12 19:46:34,862 P238701 INFO Saving results for machine-3-7 done.
+2024-08-12 19:46:34,863 P238701 INFO Fitting dataset: machine-3-8
+2024-08-12 19:46:34,863 P238701 INFO Compiling finished.
+2024-08-12 19:46:34,864 P238701 INFO Start training for 28 batches.
+2024-08-12 19:46:38,699 P238701 INFO Epoch: 1, loss: 1035.41605
+2024-08-12 19:46:38,699 P238701 INFO Saving model for performance: 1035.416
+2024-08-12 19:46:38,699 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:46:42,605 P238701 INFO Epoch: 2, loss: 294.70750
+2024-08-12 19:46:42,606 P238701 INFO Saving model for performance: 294.707
+2024-08-12 19:46:42,606 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:46:46,489 P238701 INFO Epoch: 3, loss: 205.01034
+2024-08-12 19:46:46,490 P238701 INFO Saving model for performance: 205.010
+2024-08-12 19:46:46,490 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:46:50,323 P238701 INFO Epoch: 4, loss: 149.44655
+2024-08-12 19:46:50,324 P238701 INFO Saving model for performance: 149.447
+2024-08-12 19:46:50,324 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:46:54,204 P238701 INFO Epoch: 5, loss: 122.13781
+2024-08-12 19:46:54,204 P238701 INFO Saving model for performance: 122.138
+2024-08-12 19:46:54,204 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:46:58,024 P238701 INFO Epoch: 6, loss: 102.43052
+2024-08-12 19:46:58,024 P238701 INFO Saving model for performance: 102.431
+2024-08-12 19:46:58,024 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:47:01,947 P238701 INFO Epoch: 7, loss: 90.08948
+2024-08-12 19:47:01,947 P238701 INFO Saving model for performance: 90.089
+2024-08-12 19:47:01,947 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:47:05,733 P238701 INFO Epoch: 8, loss: 83.69433
+2024-08-12 19:47:05,733 P238701 INFO Saving model for performance: 83.694
+2024-08-12 19:47:05,733 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:47:09,516 P238701 INFO Epoch: 9, loss: 79.12934
+2024-08-12 19:47:09,517 P238701 INFO Saving model for performance: 79.129
+2024-08-12 19:47:09,517 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:47:13,358 P238701 INFO Epoch: 10, loss: 75.48383
+2024-08-12 19:47:13,358 P238701 INFO Saving model for performance: 75.484
+2024-08-12 19:47:13,358 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:47:13,361 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:47:13,362 P238701 INFO Evaluating
+2024-08-12 19:47:14,130 P238701 INFO Evaluating
+2024-08-12 19:47:14,944 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-3-8/score_machine-3-8.hdf5
+2024-08-12 19:47:14,945 P238701 INFO Saving results for machine-3-8 done.
+2024-08-12 19:47:14,945 P238701 INFO Fitting dataset: machine-3-9
+2024-08-12 19:47:14,946 P238701 INFO Compiling finished.
+2024-08-12 19:47:14,947 P238701 INFO Start training for 28 batches.
+2024-08-12 19:47:18,668 P238701 INFO Epoch: 1, loss: 1901.73297
+2024-08-12 19:47:18,669 P238701 INFO Saving model for performance: 1901.733
+2024-08-12 19:47:18,669 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:47:22,443 P238701 INFO Epoch: 2, loss: 500.27333
+2024-08-12 19:47:22,444 P238701 INFO Saving model for performance: 500.273
+2024-08-12 19:47:22,444 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:47:26,244 P238701 INFO Epoch: 3, loss: 376.23339
+2024-08-12 19:47:26,244 P238701 INFO Saving model for performance: 376.233
+2024-08-12 19:47:26,244 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:47:29,921 P238701 INFO Epoch: 4, loss: 326.83770
+2024-08-12 19:47:29,921 P238701 INFO Saving model for performance: 326.838
+2024-08-12 19:47:29,921 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:47:33,780 P238701 INFO Epoch: 5, loss: 283.86387
+2024-08-12 19:47:33,781 P238701 INFO Saving model for performance: 283.864
+2024-08-12 19:47:33,781 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:47:37,517 P238701 INFO Epoch: 6, loss: 256.41551
+2024-08-12 19:47:37,517 P238701 INFO Saving model for performance: 256.416
+2024-08-12 19:47:37,517 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:47:41,353 P238701 INFO Epoch: 7, loss: 242.79080
+2024-08-12 19:47:41,353 P238701 INFO Saving model for performance: 242.791
+2024-08-12 19:47:41,353 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:47:45,107 P238701 INFO Epoch: 8, loss: 230.49540
+2024-08-12 19:47:45,107 P238701 INFO Saving model for performance: 230.495
+2024-08-12 19:47:45,107 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:47:48,823 P238701 INFO Epoch: 9, loss: 214.78341
+2024-08-12 19:47:48,823 P238701 INFO Saving model for performance: 214.783
+2024-08-12 19:47:48,823 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:47:52,763 P238701 INFO Epoch: 10, loss: 193.51581
+2024-08-12 19:47:52,763 P238701 INFO Saving model for performance: 193.516
+2024-08-12 19:47:52,763 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:47:52,766 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:47:52,767 P238701 INFO Evaluating
+2024-08-12 19:47:53,476 P238701 INFO Evaluating
+2024-08-12 19:47:54,219 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-3-9/score_machine-3-9.hdf5
+2024-08-12 19:47:54,220 P238701 INFO Saving results for machine-3-9 done.
+2024-08-12 19:47:54,220 P238701 INFO Fitting dataset: machine-3-10
+2024-08-12 19:47:54,221 P238701 INFO Compiling finished.
+2024-08-12 19:47:54,222 P238701 INFO Start training for 24 batches.
+2024-08-12 19:47:57,423 P238701 INFO Epoch: 1, loss: 1481.04504
+2024-08-12 19:47:57,423 P238701 INFO Saving model for performance: 1481.045
+2024-08-12 19:47:57,423 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:48:00,702 P238701 INFO Epoch: 2, loss: 357.55390
+2024-08-12 19:48:00,703 P238701 INFO Saving model for performance: 357.554
+2024-08-12 19:48:00,703 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:48:03,867 P238701 INFO Epoch: 3, loss: 205.94141
+2024-08-12 19:48:03,867 P238701 INFO Saving model for performance: 205.941
+2024-08-12 19:48:03,867 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:48:07,040 P238701 INFO Epoch: 4, loss: 129.17696
+2024-08-12 19:48:07,040 P238701 INFO Saving model for performance: 129.177
+2024-08-12 19:48:07,041 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:48:10,223 P238701 INFO Epoch: 5, loss: 70.89023
+2024-08-12 19:48:10,224 P238701 INFO Saving model for performance: 70.890
+2024-08-12 19:48:10,224 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:48:13,372 P238701 INFO Epoch: 6, loss: 52.75956
+2024-08-12 19:48:13,373 P238701 INFO Saving model for performance: 52.760
+2024-08-12 19:48:13,373 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:48:16,512 P238701 INFO Epoch: 7, loss: 45.81415
+2024-08-12 19:48:16,513 P238701 INFO Saving model for performance: 45.814
+2024-08-12 19:48:16,513 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:48:19,654 P238701 INFO Epoch: 8, loss: 40.32882
+2024-08-12 19:48:19,655 P238701 INFO Saving model for performance: 40.329
+2024-08-12 19:48:19,655 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:48:22,927 P238701 INFO Epoch: 9, loss: 35.67159
+2024-08-12 19:48:22,927 P238701 INFO Saving model for performance: 35.672
+2024-08-12 19:48:22,927 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:48:26,040 P238701 INFO Epoch: 10, loss: 32.16619
+2024-08-12 19:48:26,040 P238701 INFO Saving model for performance: 32.166
+2024-08-12 19:48:26,040 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:48:26,041 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:48:26,042 P238701 INFO Evaluating
+2024-08-12 19:48:26,687 P238701 INFO Evaluating
+2024-08-12 19:48:27,354 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-3-10/score_machine-3-10.hdf5
+2024-08-12 19:48:27,356 P238701 INFO Saving results for machine-3-10 done.
+2024-08-12 19:48:27,356 P238701 INFO Fitting dataset: machine-3-11
+2024-08-12 19:48:27,357 P238701 INFO Compiling finished.
+2024-08-12 19:48:27,357 P238701 INFO Start training for 28 batches.
+2024-08-12 19:48:31,194 P238701 INFO Epoch: 1, loss: 2307.76353
+2024-08-12 19:48:31,195 P238701 INFO Saving model for performance: 2307.764
+2024-08-12 19:48:31,195 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:48:35,011 P238701 INFO Epoch: 2, loss: 525.40958
+2024-08-12 19:48:35,012 P238701 INFO Saving model for performance: 525.410
+2024-08-12 19:48:35,012 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:48:38,807 P238701 INFO Epoch: 3, loss: 307.86768
+2024-08-12 19:48:38,808 P238701 INFO Saving model for performance: 307.868
+2024-08-12 19:48:38,808 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:48:42,655 P238701 INFO Epoch: 4, loss: 226.52189
+2024-08-12 19:48:42,656 P238701 INFO Saving model for performance: 226.522
+2024-08-12 19:48:42,656 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:48:46,529 P238701 INFO Epoch: 5, loss: 178.83576
+2024-08-12 19:48:46,529 P238701 INFO Saving model for performance: 178.836
+2024-08-12 19:48:46,529 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:48:50,332 P238701 INFO Epoch: 6, loss: 159.05961
+2024-08-12 19:48:50,333 P238701 INFO Saving model for performance: 159.060
+2024-08-12 19:48:50,333 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:48:54,156 P238701 INFO Epoch: 7, loss: 148.53523
+2024-08-12 19:48:54,157 P238701 INFO Saving model for performance: 148.535
+2024-08-12 19:48:54,157 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:48:58,142 P238701 INFO Epoch: 8, loss: 142.76245
+2024-08-12 19:48:58,143 P238701 INFO Saving model for performance: 142.762
+2024-08-12 19:48:58,143 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:49:02,073 P238701 INFO Epoch: 9, loss: 139.81247
+2024-08-12 19:49:02,073 P238701 INFO Saving model for performance: 139.812
+2024-08-12 19:49:02,074 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:49:05,878 P238701 INFO Epoch: 10, loss: 138.00837
+2024-08-12 19:49:05,878 P238701 INFO Saving model for performance: 138.008
+2024-08-12 19:49:05,878 P238701 INFO Saving model to ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:49:05,880 P238701 INFO Loading model from ./benchmark_exp_details/SMD/lstm/lstm_SMD/LSTM_model.ckpt
+2024-08-12 19:49:05,881 P238701 INFO Evaluating
+2024-08-12 19:49:06,659 P238701 INFO Evaluating
+2024-08-12 19:49:07,455 P238701 INFO Saving hdf5 to ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-3-11/score_machine-3-11.hdf5
+2024-08-12 19:49:07,457 P238701 INFO Saving results for machine-3-11 done.
+2024-08-12 19:49:07,457 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-1-1/score_machine-1-1.hdf5
+2024-08-12 19:49:07,458 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:09,643 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:09,643 P238701 INFO [POT] Train score max: 0.5196918249130249, min: 0.5000225305557251
+2024-08-12 19:49:09,643 P238701 INFO [POT] Test score max: 1.0, min: 0.5000249147415161
+2024-08-12 19:49:09,644 P238701 INFO n_init: 28379, level: 0.99, level*n_init: 28095
+2024-08-12 19:49:09,654 P238701 INFO Hit level=0.99
+2024-08-12 19:49:09,657 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:11,801 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:11,801 P238701 INFO [POT] Train score max: 0.5196918249130249, min: 0.5000225305557251
+2024-08-12 19:49:11,802 P238701 INFO [POT] Test score max: 1.0, min: 0.5000249147415161
+2024-08-12 19:49:11,802 P238701 INFO n_init: 28379, level: 0.99, level*n_init: 28095
+2024-08-12 19:49:11,808 P238701 INFO Hit level=0.99
+2024-08-12 19:49:11,812 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-1-2/score_machine-1-2.hdf5
+2024-08-12 19:49:11,813 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:13,554 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:13,554 P238701 INFO [POT] Train score max: 0.5400563478469849, min: 0.5000801682472229
+2024-08-12 19:49:13,554 P238701 INFO [POT] Test score max: 0.5915936827659607, min: 0.5000775456428528
+2024-08-12 19:49:13,554 P238701 INFO n_init: 23594, level: 0.99, level*n_init: 23358
+2024-08-12 19:49:13,563 P238701 INFO Hit level=0.99
+2024-08-12 19:49:13,566 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:15,345 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:15,345 P238701 INFO [POT] Train score max: 0.5400563478469849, min: 0.5000801682472229
+2024-08-12 19:49:15,345 P238701 INFO [POT] Test score max: 0.5915936827659607, min: 0.5000775456428528
+2024-08-12 19:49:15,345 P238701 INFO n_init: 23594, level: 0.99, level*n_init: 23358
+2024-08-12 19:49:15,352 P238701 INFO Hit level=0.99
+2024-08-12 19:49:15,354 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-1-3/score_machine-1-3.hdf5
+2024-08-12 19:49:15,355 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:16,838 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:16,838 P238701 INFO [POT] Train score max: 0.5488437414169312, min: 0.5000148415565491
+2024-08-12 19:49:16,838 P238701 INFO [POT] Test score max: 1.0, min: 0.5001043677330017
+2024-08-12 19:49:16,838 P238701 INFO n_init: 23602, level: 0.99, level*n_init: 23365
+2024-08-12 19:49:16,848 P238701 INFO Hit level=0.99
+2024-08-12 19:49:16,851 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:18,216 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:18,216 P238701 INFO [POT] Train score max: 0.5488437414169312, min: 0.5000148415565491
+2024-08-12 19:49:18,216 P238701 INFO [POT] Test score max: 1.0, min: 0.5001043677330017
+2024-08-12 19:49:18,216 P238701 INFO n_init: 23602, level: 0.99, level*n_init: 23365
+2024-08-12 19:49:18,225 P238701 INFO Hit level=0.99
+2024-08-12 19:49:18,228 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-1-4/score_machine-1-4.hdf5
+2024-08-12 19:49:18,229 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:19,628 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:19,628 P238701 INFO [POT] Train score max: 0.5545454025268555, min: 0.5000138878822327
+2024-08-12 19:49:19,628 P238701 INFO [POT] Test score max: 1.0, min: 0.5000905394554138
+2024-08-12 19:49:19,628 P238701 INFO n_init: 23606, level: 0.99, level*n_init: 23369
+2024-08-12 19:49:19,635 P238701 INFO Hit level=0.99
+2024-08-12 19:49:19,639 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:20,941 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:20,941 P238701 INFO [POT] Train score max: 0.5545454025268555, min: 0.5000138878822327
+2024-08-12 19:49:20,941 P238701 INFO [POT] Test score max: 1.0, min: 0.5000905394554138
+2024-08-12 19:49:20,941 P238701 INFO n_init: 23606, level: 0.99, level*n_init: 23369
+2024-08-12 19:49:20,948 P238701 INFO Hit level=0.99
+2024-08-12 19:49:20,951 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-1-5/score_machine-1-5.hdf5
+2024-08-12 19:49:20,951 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:22,789 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:22,789 P238701 INFO [POT] Train score max: 0.5213220119476318, min: 0.5000949501991272
+2024-08-12 19:49:22,789 P238701 INFO [POT] Test score max: 1.0, min: 0.5000993013381958
+2024-08-12 19:49:22,790 P238701 INFO n_init: 23605, level: 0.99, level*n_init: 23368
+2024-08-12 19:49:22,798 P238701 INFO Hit level=0.99
+2024-08-12 19:49:22,801 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:24,387 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:24,387 P238701 INFO [POT] Train score max: 0.5213220119476318, min: 0.5000949501991272
+2024-08-12 19:49:24,387 P238701 INFO [POT] Test score max: 1.0, min: 0.5000993013381958
+2024-08-12 19:49:24,387 P238701 INFO n_init: 23605, level: 0.99, level*n_init: 23368
+2024-08-12 19:49:24,394 P238701 INFO Hit level=0.99
+2024-08-12 19:49:24,396 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-1-6/score_machine-1-6.hdf5
+2024-08-12 19:49:24,397 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:26,156 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:26,156 P238701 INFO [POT] Train score max: 0.5343272089958191, min: 0.5000498294830322
+2024-08-12 19:49:26,156 P238701 INFO [POT] Test score max: 0.8637403249740601, min: 0.500130295753479
+2024-08-12 19:49:26,156 P238701 INFO n_init: 23588, level: 0.99, level*n_init: 23352
+2024-08-12 19:49:26,163 P238701 INFO Hit level=0.99
+2024-08-12 19:49:26,166 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:27,633 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:27,633 P238701 INFO [POT] Train score max: 0.5343272089958191, min: 0.5000498294830322
+2024-08-12 19:49:27,633 P238701 INFO [POT] Test score max: 0.8637403249740601, min: 0.500130295753479
+2024-08-12 19:49:27,633 P238701 INFO n_init: 23588, level: 0.99, level*n_init: 23352
+2024-08-12 19:49:27,642 P238701 INFO Hit level=0.99
+2024-08-12 19:49:27,645 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-1-7/score_machine-1-7.hdf5
+2024-08-12 19:49:27,645 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:29,250 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:29,250 P238701 INFO [POT] Train score max: 0.5355857610702515, min: 0.5000146627426147
+2024-08-12 19:49:29,250 P238701 INFO [POT] Test score max: 0.9907130599021912, min: 0.5000190138816833
+2024-08-12 19:49:29,251 P238701 INFO n_init: 23597, level: 0.99, level*n_init: 23361
+2024-08-12 19:49:29,257 P238701 INFO Hit level=0.99
+2024-08-12 19:49:29,259 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:30,527 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:30,527 P238701 INFO [POT] Train score max: 0.5355857610702515, min: 0.5000146627426147
+2024-08-12 19:49:30,527 P238701 INFO [POT] Test score max: 0.9907130599021912, min: 0.5000190138816833
+2024-08-12 19:49:30,528 P238701 INFO n_init: 23597, level: 0.99, level*n_init: 23361
+2024-08-12 19:49:30,534 P238701 INFO Hit level=0.99
+2024-08-12 19:49:30,536 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-1-8/score_machine-1-8.hdf5
+2024-08-12 19:49:30,537 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:32,067 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:32,067 P238701 INFO [POT] Train score max: 0.5133585929870605, min: 0.5000227093696594
+2024-08-12 19:49:32,067 P238701 INFO [POT] Test score max: 0.9999550580978394, min: 0.5000690221786499
+2024-08-12 19:49:32,068 P238701 INFO n_init: 23598, level: 0.99, level*n_init: 23362
+2024-08-12 19:49:32,074 P238701 INFO Hit level=0.99
+2024-08-12 19:49:32,076 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:33,378 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:33,378 P238701 INFO [POT] Train score max: 0.5133585929870605, min: 0.5000227093696594
+2024-08-12 19:49:33,378 P238701 INFO [POT] Test score max: 0.9999550580978394, min: 0.5000690221786499
+2024-08-12 19:49:33,378 P238701 INFO n_init: 23598, level: 0.99, level*n_init: 23362
+2024-08-12 19:49:33,384 P238701 INFO Hit level=0.99
+2024-08-12 19:49:33,387 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-2-1/score_machine-2-1.hdf5
+2024-08-12 19:49:33,388 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:34,987 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:34,987 P238701 INFO [POT] Train score max: 0.5304266810417175, min: 0.5000354647636414
+2024-08-12 19:49:34,987 P238701 INFO [POT] Test score max: 0.8045986294746399, min: 0.5000479817390442
+2024-08-12 19:49:34,987 P238701 INFO n_init: 23593, level: 0.99, level*n_init: 23357
+2024-08-12 19:49:34,993 P238701 INFO Hit level=0.99
+2024-08-12 19:49:34,996 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:36,413 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:36,413 P238701 INFO [POT] Train score max: 0.5304266810417175, min: 0.5000354647636414
+2024-08-12 19:49:36,413 P238701 INFO [POT] Test score max: 0.8045986294746399, min: 0.5000479817390442
+2024-08-12 19:49:36,413 P238701 INFO n_init: 23593, level: 0.99, level*n_init: 23357
+2024-08-12 19:49:36,420 P238701 INFO Hit level=0.99
+2024-08-12 19:49:36,422 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-2-2/score_machine-2-2.hdf5
+2024-08-12 19:49:36,423 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:38,021 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:38,021 P238701 INFO [POT] Train score max: 0.5200405120849609, min: 0.5000821948051453
+2024-08-12 19:49:38,021 P238701 INFO [POT] Test score max: 1.0, min: 0.5000901818275452
+2024-08-12 19:49:38,022 P238701 INFO n_init: 23599, level: 0.99, level*n_init: 23363
+2024-08-12 19:49:38,027 P238701 INFO Hit level=0.99
+2024-08-12 19:49:38,030 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:39,431 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:39,431 P238701 INFO [POT] Train score max: 0.5200405120849609, min: 0.5000821948051453
+2024-08-12 19:49:39,431 P238701 INFO [POT] Test score max: 1.0, min: 0.5000901818275452
+2024-08-12 19:49:39,431 P238701 INFO n_init: 23599, level: 0.99, level*n_init: 23363
+2024-08-12 19:49:39,437 P238701 INFO Hit level=0.99
+2024-08-12 19:49:39,440 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-2-3/score_machine-2-3.hdf5
+2024-08-12 19:49:39,440 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:40,797 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:40,797 P238701 INFO [POT] Train score max: 0.5717064738273621, min: 0.5000061988830566
+2024-08-12 19:49:40,797 P238701 INFO [POT] Test score max: 1.0, min: 0.5000066757202148
+2024-08-12 19:49:40,798 P238701 INFO n_init: 23588, level: 0.99, level*n_init: 23352
+2024-08-12 19:49:40,804 P238701 INFO Hit level=0.99
+2024-08-12 19:49:40,807 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:41,986 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:41,987 P238701 INFO [POT] Train score max: 0.5717064738273621, min: 0.5000061988830566
+2024-08-12 19:49:41,987 P238701 INFO [POT] Test score max: 1.0, min: 0.5000066757202148
+2024-08-12 19:49:41,987 P238701 INFO n_init: 23588, level: 0.99, level*n_init: 23352
+2024-08-12 19:49:41,997 P238701 INFO Hit level=0.99
+2024-08-12 19:49:42,000 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-2-4/score_machine-2-4.hdf5
+2024-08-12 19:49:42,001 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:43,449 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:43,449 P238701 INFO [POT] Train score max: 0.5222049951553345, min: 0.5000360012054443
+2024-08-12 19:49:43,449 P238701 INFO [POT] Test score max: 0.9991229176521301, min: 0.5000694394111633
+2024-08-12 19:49:43,449 P238701 INFO n_init: 23589, level: 0.99, level*n_init: 23353
+2024-08-12 19:49:43,455 P238701 INFO Hit level=0.99
+2024-08-12 19:49:43,458 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:44,664 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:44,664 P238701 INFO [POT] Train score max: 0.5222049951553345, min: 0.5000360012054443
+2024-08-12 19:49:44,664 P238701 INFO [POT] Test score max: 0.9991229176521301, min: 0.5000694394111633
+2024-08-12 19:49:44,664 P238701 INFO n_init: 23589, level: 0.99, level*n_init: 23353
+2024-08-12 19:49:44,671 P238701 INFO Hit level=0.99
+2024-08-12 19:49:44,673 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-2-5/score_machine-2-5.hdf5
+2024-08-12 19:49:44,674 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:46,141 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:46,141 P238701 INFO [POT] Train score max: 0.5221645832061768, min: 0.5000110864639282
+2024-08-12 19:49:46,141 P238701 INFO [POT] Test score max: 0.9926856756210327, min: 0.5000105500221252
+2024-08-12 19:49:46,141 P238701 INFO n_init: 23588, level: 0.99, level*n_init: 23352
+2024-08-12 19:49:46,148 P238701 INFO Hit level=0.99
+2024-08-12 19:49:46,150 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:47,435 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:47,435 P238701 INFO [POT] Train score max: 0.5221645832061768, min: 0.5000110864639282
+2024-08-12 19:49:47,436 P238701 INFO [POT] Test score max: 0.9926856756210327, min: 0.5000105500221252
+2024-08-12 19:49:47,436 P238701 INFO n_init: 23588, level: 0.99, level*n_init: 23352
+2024-08-12 19:49:47,442 P238701 INFO Hit level=0.99
+2024-08-12 19:49:47,445 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-2-6/score_machine-2-6.hdf5
+2024-08-12 19:49:47,445 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:49,319 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:49,319 P238701 INFO [POT] Train score max: 0.5166305899620056, min: 0.5000211596488953
+2024-08-12 19:49:49,319 P238701 INFO [POT] Test score max: 1.0, min: 0.5000383853912354
+2024-08-12 19:49:49,319 P238701 INFO n_init: 28643, level: 0.99, level*n_init: 28356
+2024-08-12 19:49:49,325 P238701 INFO Hit level=0.99
+2024-08-12 19:49:49,328 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:50,974 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:50,975 P238701 INFO [POT] Train score max: 0.5166305899620056, min: 0.5000211596488953
+2024-08-12 19:49:50,975 P238701 INFO [POT] Test score max: 1.0, min: 0.5000383853912354
+2024-08-12 19:49:50,975 P238701 INFO n_init: 28643, level: 0.99, level*n_init: 28356
+2024-08-12 19:49:50,981 P238701 INFO Hit level=0.99
+2024-08-12 19:49:50,984 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-2-7/score_machine-2-7.hdf5
+2024-08-12 19:49:50,984 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:52,507 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:52,507 P238701 INFO [POT] Train score max: 0.5210655331611633, min: 0.5000090003013611
+2024-08-12 19:49:52,507 P238701 INFO [POT] Test score max: 0.9890598058700562, min: 0.5000161528587341
+2024-08-12 19:49:52,508 P238701 INFO n_init: 23596, level: 0.99, level*n_init: 23360
+2024-08-12 19:49:52,519 P238701 INFO Hit level=0.99
+2024-08-12 19:49:52,522 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:53,858 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:53,859 P238701 INFO [POT] Train score max: 0.5210655331611633, min: 0.5000090003013611
+2024-08-12 19:49:53,859 P238701 INFO [POT] Test score max: 0.9890598058700562, min: 0.5000161528587341
+2024-08-12 19:49:53,859 P238701 INFO n_init: 23596, level: 0.99, level*n_init: 23360
+2024-08-12 19:49:53,865 P238701 INFO Hit level=0.99
+2024-08-12 19:49:53,867 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-2-8/score_machine-2-8.hdf5
+2024-08-12 19:49:53,868 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:55,175 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:55,175 P238701 INFO [POT] Train score max: 0.5286639332771301, min: 0.5000187754631042
+2024-08-12 19:49:55,175 P238701 INFO [POT] Test score max: 1.0, min: 0.5001132488250732
+2024-08-12 19:49:55,175 P238701 INFO n_init: 23602, level: 0.99, level*n_init: 23365
+2024-08-12 19:49:55,182 P238701 INFO Hit level=0.99
+2024-08-12 19:49:55,184 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:56,282 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:56,282 P238701 INFO [POT] Train score max: 0.5286639332771301, min: 0.5000187754631042
+2024-08-12 19:49:56,282 P238701 INFO [POT] Test score max: 1.0, min: 0.5001132488250732
+2024-08-12 19:49:56,282 P238701 INFO n_init: 23602, level: 0.99, level*n_init: 23365
+2024-08-12 19:49:56,289 P238701 INFO Hit level=0.99
+2024-08-12 19:49:56,291 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-2-9/score_machine-2-9.hdf5
+2024-08-12 19:49:56,292 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:58,004 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:58,004 P238701 INFO [POT] Train score max: 0.5264509916305542, min: 0.5000083446502686
+2024-08-12 19:49:58,004 P238701 INFO [POT] Test score max: 1.0, min: 0.5000157356262207
+2024-08-12 19:49:58,005 P238701 INFO n_init: 28622, level: 0.99, level*n_init: 28335
+2024-08-12 19:49:58,012 P238701 INFO Hit level=0.99
+2024-08-12 19:49:58,014 P238701 INFO Searching for the best threshod..
+2024-08-12 19:49:59,494 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:49:59,494 P238701 INFO [POT] Train score max: 0.5264509916305542, min: 0.5000083446502686
+2024-08-12 19:49:59,494 P238701 INFO [POT] Test score max: 1.0, min: 0.5000157356262207
+2024-08-12 19:49:59,494 P238701 INFO n_init: 28622, level: 0.99, level*n_init: 28335
+2024-08-12 19:49:59,501 P238701 INFO Hit level=0.99
+2024-08-12 19:49:59,504 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-3-1/score_machine-3-1.hdf5
+2024-08-12 19:49:59,505 P238701 INFO Searching for the best threshod..
+2024-08-12 19:50:01,131 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:50:01,131 P238701 INFO [POT] Train score max: 0.520291805267334, min: 0.500057578086853
+2024-08-12 19:50:01,131 P238701 INFO [POT] Test score max: 1.0, min: 0.5000602006912231
+2024-08-12 19:50:01,131 P238701 INFO n_init: 28600, level: 0.99, level*n_init: 28314
+2024-08-12 19:50:01,139 P238701 INFO Hit level=0.99
+2024-08-12 19:50:01,141 P238701 INFO Searching for the best threshod..
+2024-08-12 19:50:02,507 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:50:02,507 P238701 INFO [POT] Train score max: 0.520291805267334, min: 0.500057578086853
+2024-08-12 19:50:02,507 P238701 INFO [POT] Test score max: 1.0, min: 0.5000602006912231
+2024-08-12 19:50:02,507 P238701 INFO n_init: 28600, level: 0.99, level*n_init: 28314
+2024-08-12 19:50:02,514 P238701 INFO Hit level=0.99
+2024-08-12 19:50:02,517 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-3-2/score_machine-3-2.hdf5
+2024-08-12 19:50:02,518 P238701 INFO Searching for the best threshod..
+2024-08-12 19:50:03,232 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:50:03,232 P238701 INFO [POT] Train score max: 0.531944215297699, min: 0.5000143051147461
+2024-08-12 19:50:03,232 P238701 INFO [POT] Test score max: 0.5286113619804382, min: 0.5000705122947693
+2024-08-12 19:50:03,232 P238701 INFO n_init: 23602, level: 0.99, level*n_init: 23365
+2024-08-12 19:50:03,238 P238701 INFO Hit level=0.99
+2024-08-12 19:50:03,241 P238701 INFO Searching for the best threshod..
+2024-08-12 19:50:03,869 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:50:03,869 P238701 INFO [POT] Train score max: 0.531944215297699, min: 0.5000143051147461
+2024-08-12 19:50:03,869 P238701 INFO [POT] Test score max: 0.5286113619804382, min: 0.5000705122947693
+2024-08-12 19:50:03,869 P238701 INFO n_init: 23602, level: 0.99, level*n_init: 23365
+2024-08-12 19:50:03,875 P238701 INFO Hit level=0.99
+2024-08-12 19:50:03,877 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-3-3/score_machine-3-3.hdf5
+2024-08-12 19:50:03,878 P238701 INFO Searching for the best threshod..
+2024-08-12 19:50:05,368 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:50:05,368 P238701 INFO [POT] Train score max: 0.548521876335144, min: 0.5000272393226624
+2024-08-12 19:50:05,368 P238701 INFO [POT] Test score max: 0.5264203548431396, min: 0.5000161528587341
+2024-08-12 19:50:05,368 P238701 INFO n_init: 23603, level: 0.99, level*n_init: 23366
+2024-08-12 19:50:05,374 P238701 INFO Hit level=0.99
+2024-08-12 19:50:05,377 P238701 INFO Searching for the best threshod..
+2024-08-12 19:50:06,637 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:50:06,637 P238701 INFO [POT] Train score max: 0.548521876335144, min: 0.5000272393226624
+2024-08-12 19:50:06,637 P238701 INFO [POT] Test score max: 0.5264203548431396, min: 0.5000161528587341
+2024-08-12 19:50:06,638 P238701 INFO n_init: 23603, level: 0.99, level*n_init: 23366
+2024-08-12 19:50:06,644 P238701 INFO Hit level=0.99
+2024-08-12 19:50:06,646 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-3-4/score_machine-3-4.hdf5
+2024-08-12 19:50:06,647 P238701 INFO Searching for the best threshod..
+2024-08-12 19:50:07,677 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:50:07,677 P238701 INFO [POT] Train score max: 0.5507923364639282, min: 0.5000345706939697
+2024-08-12 19:50:07,677 P238701 INFO [POT] Test score max: 1.0, min: 0.500061571598053
+2024-08-12 19:50:07,678 P238701 INFO n_init: 23587, level: 0.99, level*n_init: 23351
+2024-08-12 19:50:07,684 P238701 INFO Hit level=0.99
+2024-08-12 19:50:07,687 P238701 INFO Searching for the best threshod..
+2024-08-12 19:50:08,524 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:50:08,524 P238701 INFO [POT] Train score max: 0.5507923364639282, min: 0.5000345706939697
+2024-08-12 19:50:08,524 P238701 INFO [POT] Test score max: 1.0, min: 0.500061571598053
+2024-08-12 19:50:08,525 P238701 INFO n_init: 23587, level: 0.99, level*n_init: 23351
+2024-08-12 19:50:08,531 P238701 INFO Hit level=0.99
+2024-08-12 19:50:08,534 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-3-5/score_machine-3-5.hdf5
+2024-08-12 19:50:08,535 P238701 INFO Searching for the best threshod..
+2024-08-12 19:50:09,923 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:50:09,923 P238701 INFO [POT] Train score max: 0.5213009715080261, min: 0.5000331401824951
+2024-08-12 19:50:09,923 P238701 INFO [POT] Test score max: 1.0, min: 0.5000600814819336
+2024-08-12 19:50:09,924 P238701 INFO n_init: 23590, level: 0.99, level*n_init: 23354
+2024-08-12 19:50:09,930 P238701 INFO Hit level=0.99
+2024-08-12 19:50:09,932 P238701 INFO Searching for the best threshod..
+2024-08-12 19:50:11,200 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:50:11,200 P238701 INFO [POT] Train score max: 0.5213009715080261, min: 0.5000331401824951
+2024-08-12 19:50:11,200 P238701 INFO [POT] Test score max: 1.0, min: 0.5000600814819336
+2024-08-12 19:50:11,200 P238701 INFO n_init: 23590, level: 0.99, level*n_init: 23354
+2024-08-12 19:50:11,206 P238701 INFO Hit level=0.99
+2024-08-12 19:50:11,209 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-3-6/score_machine-3-6.hdf5
+2024-08-12 19:50:11,209 P238701 INFO Searching for the best threshod..
+2024-08-12 19:50:12,975 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:50:12,975 P238701 INFO [POT] Train score max: 0.5186746120452881, min: 0.5000194907188416
+2024-08-12 19:50:12,975 P238701 INFO [POT] Test score max: 1.0, min: 0.5000285506248474
+2024-08-12 19:50:12,975 P238701 INFO n_init: 28626, level: 0.99, level*n_init: 28339
+2024-08-12 19:50:12,982 P238701 INFO Hit level=0.99
+2024-08-12 19:50:12,985 P238701 INFO Searching for the best threshod..
+2024-08-12 19:50:14,562 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:50:14,562 P238701 INFO [POT] Train score max: 0.5186746120452881, min: 0.5000194907188416
+2024-08-12 19:50:14,562 P238701 INFO [POT] Test score max: 1.0, min: 0.5000285506248474
+2024-08-12 19:50:14,562 P238701 INFO n_init: 28626, level: 0.99, level*n_init: 28339
+2024-08-12 19:50:14,569 P238701 INFO Hit level=0.99
+2024-08-12 19:50:14,572 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-3-7/score_machine-3-7.hdf5
+2024-08-12 19:50:14,572 P238701 INFO Searching for the best threshod..
+2024-08-12 19:50:16,181 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:50:16,181 P238701 INFO [POT] Train score max: 0.5197517275810242, min: 0.500023365020752
+2024-08-12 19:50:16,181 P238701 INFO [POT] Test score max: 1.0, min: 0.5000261664390564
+2024-08-12 19:50:16,181 P238701 INFO n_init: 28605, level: 0.99, level*n_init: 28318
+2024-08-12 19:50:16,188 P238701 INFO Hit level=0.99
+2024-08-12 19:50:16,191 P238701 INFO Searching for the best threshod..
+2024-08-12 19:50:17,569 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:50:17,569 P238701 INFO [POT] Train score max: 0.5197517275810242, min: 0.500023365020752
+2024-08-12 19:50:17,569 P238701 INFO [POT] Test score max: 1.0, min: 0.5000261664390564
+2024-08-12 19:50:17,570 P238701 INFO n_init: 28605, level: 0.99, level*n_init: 28318
+2024-08-12 19:50:17,577 P238701 INFO Hit level=0.99
+2024-08-12 19:50:17,579 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-3-8/score_machine-3-8.hdf5
+2024-08-12 19:50:17,580 P238701 INFO Searching for the best threshod..
+2024-08-12 19:50:19,347 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:50:19,347 P238701 INFO [POT] Train score max: 0.5312358736991882, min: 0.5000184178352356
+2024-08-12 19:50:19,347 P238701 INFO [POT] Test score max: 1.0, min: 0.5000365376472473
+2024-08-12 19:50:19,347 P238701 INFO n_init: 28603, level: 0.99, level*n_init: 28316
+2024-08-12 19:50:19,354 P238701 INFO Hit level=0.99
+2024-08-12 19:50:19,357 P238701 INFO Searching for the best threshod..
+2024-08-12 19:50:20,917 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:50:20,917 P238701 INFO [POT] Train score max: 0.5312358736991882, min: 0.5000184178352356
+2024-08-12 19:50:20,917 P238701 INFO [POT] Test score max: 1.0, min: 0.5000365376472473
+2024-08-12 19:50:20,917 P238701 INFO n_init: 28603, level: 0.99, level*n_init: 28316
+2024-08-12 19:50:20,924 P238701 INFO Hit level=0.99
+2024-08-12 19:50:20,927 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-3-9/score_machine-3-9.hdf5
+2024-08-12 19:50:20,928 P238701 INFO Searching for the best threshod..
+2024-08-12 19:50:22,626 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:50:22,626 P238701 INFO [POT] Train score max: 0.5207387804985046, min: 0.5000890493392944
+2024-08-12 19:50:22,626 P238701 INFO [POT] Test score max: 1.0, min: 0.5000937581062317
+2024-08-12 19:50:22,627 P238701 INFO n_init: 28613, level: 0.99, level*n_init: 28326
+2024-08-12 19:50:22,633 P238701 INFO Hit level=0.99
+2024-08-12 19:50:22,635 P238701 INFO Searching for the best threshod..
+2024-08-12 19:50:24,127 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:50:24,127 P238701 INFO [POT] Train score max: 0.5207387804985046, min: 0.5000890493392944
+2024-08-12 19:50:24,127 P238701 INFO [POT] Test score max: 1.0, min: 0.5000937581062317
+2024-08-12 19:50:24,127 P238701 INFO n_init: 28613, level: 0.99, level*n_init: 28326
+2024-08-12 19:50:24,133 P238701 INFO Hit level=0.99
+2024-08-12 19:50:24,135 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-3-10/score_machine-3-10.hdf5
+2024-08-12 19:50:24,136 P238701 INFO Searching for the best threshod..
+2024-08-12 19:50:25,562 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:50:25,562 P238701 INFO [POT] Train score max: 0.5469582080841064, min: 0.5000061392784119
+2024-08-12 19:50:25,562 P238701 INFO [POT] Test score max: 0.5774411559104919, min: 0.5000090003013611
+2024-08-12 19:50:25,563 P238701 INFO n_init: 23592, level: 0.99, level*n_init: 23356
+2024-08-12 19:50:25,570 P238701 INFO Hit level=0.99
+2024-08-12 19:50:25,572 P238701 INFO Searching for the best threshod..
+2024-08-12 19:50:26,824 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:50:26,824 P238701 INFO [POT] Train score max: 0.5469582080841064, min: 0.5000061392784119
+2024-08-12 19:50:26,824 P238701 INFO [POT] Test score max: 0.5774411559104919, min: 0.5000090003013611
+2024-08-12 19:50:26,824 P238701 INFO n_init: 23592, level: 0.99, level*n_init: 23356
+2024-08-12 19:50:26,831 P238701 INFO Hit level=0.99
+2024-08-12 19:50:26,833 P238701 INFO Loading hdf5 from ./benchmark_exp_details/SMD/lstm/lstm_SMD/machine-3-11/score_machine-3-11.hdf5
+2024-08-12 19:50:26,834 P238701 INFO Searching for the best threshod..
+2024-08-12 19:50:28,576 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:50:28,576 P238701 INFO [POT] Train score max: 0.5265730023384094, min: 0.5000325441360474
+2024-08-12 19:50:28,576 P238701 INFO [POT] Test score max: 1.0, min: 0.5001234412193298
+2024-08-12 19:50:28,577 P238701 INFO n_init: 28595, level: 0.99, level*n_init: 28309
+2024-08-12 19:50:28,583 P238701 INFO Hit level=0.99
+2024-08-12 19:50:28,586 P238701 INFO Searching for the best threshod..
+2024-08-12 19:50:30,122 P238701 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:50:30,122 P238701 INFO [POT] Train score max: 0.5265730023384094, min: 0.5000325441360474
+2024-08-12 19:50:30,122 P238701 INFO [POT] Test score max: 1.0, min: 0.5001234412193298
+2024-08-12 19:50:30,123 P238701 INFO n_init: 28595, level: 0.99, level*n_init: 28309
+2024-08-12 19:50:30,129 P238701 INFO Hit level=0.99
+2024-08-12 19:50:30,136 P238701 INFO Pred pos 50532/705620, Label pos 61483/705620
+2024-08-12 19:50:30,979 P238701 INFO Pred pos 143098/705620, Label pos 61483/705620
+2024-08-12 19:50:31,830 P238701 INFO Pred pos 152209/705620, Label pos 61483/705620
+2024-08-12 19:50:32,615 P238701 INFO Pred pos 143098/705620, Label pos 61483/705620
+2024-08-12 19:50:33,404 P238701 INFO {
+    "best": "{'length': 705620, 'f1': 0.28293057297418717, 'pc': 0.49168062716523264, 'rc': 0.19860849227049648, 'delay': 0.01599869219215667}",
+    "best_adjusted": "{'length': 705620, 'f1_adjusted': 0.7301710730948678, 'pc_adjusted': 0.93162337556723, 'rc_adjusted': 0.6003521680344621, 'delay': 0.042271886054285494}",
+    "dataset_id": "SMD",
+    "exp_id": "lstm_SMD",
+    "model_id": "lstm",
+    "nb_epoch": "280",
+    "nb_eval_entity": "28",
+    "nb_total_entity": "28",
+    "pot": "{'length': 705620, 'f1': 0.23569148650167904, 'pc': 0.39212465234292404, 'rc': 0.1684789444995737, 'delay': 0.02386627514688354}",
+    "pot_adjusted": "{'length': 705620, 'f1_adjusted': 0.49027940438346995, 'pc_adjusted': 0.9532391067449539, 'rc_adjusted': 0.3300055744184868, 'delay': 0.02386627514688354}",
+    "test_time": "19.519601821899414",
+    "train_time": "942.0529057979584",
+    "uptime": "20240812-193241"
+}
+2024-08-12 19:50:33,404 P238701 INFO Evaluated 28/28 entities.
+2024-08-12 19:50:33,405 P238701 INFO File ./benchmark_results/SMD/bench_results.csv exists, loading directly.
+2024-08-12 19:50:33,421 P238701 INFO Appended exp results to ./benchmark_results/SMD/bench_results.csv.

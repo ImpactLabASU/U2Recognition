@@ -1,0 +1,59 @@
+alpha_init: 0.0
+batch_norm: false
+batch_size: 512
+benchmark_dir: ./benchmark_results
+data_root: ../data/F8Slow/
+dataset: F8Slow
+dataset_id: F8Slow
+device: 0
+dim: 4
+dropout: 0.1
+entities:
+- F8Slow
+eval:
+  best_params:
+    target_direction: max
+    target_metric: f1
+  metrics:
+  - f1
+  - delay
+  point_adjustment:
+  - true
+  - false
+  pot_params:
+    dynamic: false
+    level:
+    - 0.99
+    - 0.98
+    - 0.97
+    - 0.9
+    - 0.8
+    q: 0.01
+  thresholding:
+  - best
+  - pot
+exp_id: ganf_F8Slow
+h_tol: 0.0001
+hidden_size: 32
+input_size: 1
+lambda1: 0.0
+lr: 0.002
+model_id: ganf
+model_root: ./benchmark_exp_details/F8Slow/ganf/ganf_F8Slow
+n_blocks: 1
+n_hidden: 1
+nb_epoch: 10
+normalize: minmax
+nrows: null
+num_workers: 1
+rho_init: 1.0
+rho_max: 1000000
+shuffle: true
+stride: 1
+test_label_postfix: test_label.pkl
+test_postfix: test.pkl
+train_postfix: train.pkl
+uptime: 20240815-145124
+valid_ratio: 0
+weight_decay: 0.0005
+window_size: 100

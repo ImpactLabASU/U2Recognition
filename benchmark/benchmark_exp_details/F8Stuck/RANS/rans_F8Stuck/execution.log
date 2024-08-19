@@ -1,0 +1,54 @@
+2024-08-15 05:57:14,406 P395810 INFO Using device: cuda: 0
+2024-08-15 05:57:14,407 P395810 INFO {
+    "S": "5",
+    "activation": "relu",
+    "batch_size": "512",
+    "benchmark_dir": "./benchmark_results",
+    "data_root": "../data/F8Stuck/",
+    "dataset": "F8Stuck",
+    "dataset_id": "F8Stuck",
+    "decoder_layers": "2",
+    "delta": "0.05",
+    "device": "0",
+    "dim": "4",
+    "encoder_layers": "1",
+    "entities": "['F8Stuck']",
+    "eval": "{'metrics': ['f1', 'delay'], 'pot_params': {'q': 0.01, 'level': [0.99, 0.98, 0.97, 0.9, 0.8], 'dynamic': False}, 'best_params': {'target_metric': 'f1', 'target_direction': 'max'}, 'thresholding': ['best', 'pot'], 'point_adjustment': [True, False]}",
+    "exp_id": "rans_F8Stuck",
+    "freq_warmup": "5",
+    "model_id": "RANS",
+    "model_root": "./benchmark_exp_details/F8Stuck/RANS/rans_F8Stuck",
+    "nb_epoch": "50",
+    "normalize": "minmax",
+    "nrows": "None",
+    "num_workers": "1",
+    "output_activation": "relu",
+    "sin_warmup": "50",
+    "synchronize": "True",
+    "test_label_postfix": "test_label.pkl",
+    "test_postfix": "test.pkl",
+    "train_postfix": "train.pkl",
+    "uptime": "20240815-055714",
+    "valid_ratio": "0"
+}
+2024-08-15 05:57:14,407 P395810 INFO Loading data from ../data/F8Stuck/
+2024-08-15 05:57:14,439 P395810 INFO Loading 1 entities done.
+2024-08-15 05:57:14,439 P395810 INFO Train/Valid/Test: 877015/0/237006 lines.
+2024-08-15 05:57:14,439 P395810 INFO Normalizing data with minmax
+2024-08-15 05:57:14,461 P395810 INFO Fitting dataset: F8Stuck
+2024-08-15 05:57:15,902 P395810 INFO 
+Start of frequency pre-train epoch 0
+2024-08-15 05:57:22,842 P395810 INFO pre-reconstruction_loss: 0.03606171905994415
+2024-08-15 05:57:22,842 P395810 INFO 
+Start of frequency pre-train epoch 1
+2024-08-15 05:57:28,713 P395810 INFO pre-reconstruction_loss: 0.034367553889751434
+2024-08-15 05:57:28,713 P395810 INFO 
+Start of frequency pre-train epoch 2
+2024-08-15 05:57:34,564 P395810 INFO pre-reconstruction_loss: 0.029833663254976273
+2024-08-15 05:57:34,565 P395810 INFO 
+Start of frequency pre-train epoch 3
+2024-08-15 05:57:40,379 P395810 INFO pre-reconstruction_loss: 0.03251384571194649
+2024-08-15 05:57:40,379 P395810 INFO 
+Start of frequency pre-train epoch 4
+2024-08-15 05:57:46,269 P395810 INFO pre-reconstruction_loss: 0.033801667392253876
+2024-08-15 05:57:46,618 P395810 INFO found common oscillations at period(s) = [630.0395114942529, 139.58538914531275, 114.26905537459285, 179.53224155578303, 38131.086956521736]

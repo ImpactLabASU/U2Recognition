@@ -1,0 +1,39 @@
+2024-08-15 00:19:26,507 P391130 INFO Using device: cuda: 1
+2024-08-15 00:19:26,507 P391130 INFO {
+    "batch_size": "512",
+    "benchmark_dir": "./benchmark_results",
+    "data_root": "../data/F8Stuck/",
+    "dataset": "F8Stuck",
+    "dataset_id": "F8Stuck",
+    "device": "1",
+    "dim": "4",
+    "entities": "['F8Stuck']",
+    "eval": "{'metrics': ['f1', 'delay'], 'pot_params': {'q': 0.01, 'level': [0.99, 0.98, 0.97, 0.9, 0.8], 'dynamic': False}, 'best_params': {'target_metric': 'f1', 'target_direction': 'max'}, 'thresholding': ['best', 'pot'], 'point_adjustment': [True, False]}",
+    "exp_id": "tranad_F8Stuck",
+    "hidden_size": "64",
+    "lr": "0.001",
+    "model_id": "tranad",
+    "model_root": "./benchmark_exp_details/F8Stuck/tranad/tranad_F8Stuck",
+    "nb_epoch": "10",
+    "normalize": "minmax",
+    "nrows": "None",
+    "num_workers": "1",
+    "stride": "1",
+    "test_label_postfix": "test_label.pkl",
+    "test_postfix": "test.pkl",
+    "train_postfix": "train.pkl",
+    "uptime": "20240815-001926",
+    "valid_ratio": "0",
+    "window_size": "1000"
+}
+2024-08-15 00:19:26,507 P391130 INFO Loading data from ../data/F8Stuck/
+2024-08-15 00:19:26,541 P391130 INFO Loading 1 entities done.
+2024-08-15 00:19:26,541 P391130 INFO Train/Valid/Test: 877015/0/237006 lines.
+2024-08-15 00:19:26,541 P391130 INFO Normalizing data with minmax
+2024-08-15 00:19:26,564 P391130 INFO Generating sliding windows (size 1000).
+2024-08-15 00:19:31,803 P391130 INFO Windows for train #: (876015, 1000, 4)
+2024-08-15 00:19:33,428 P391130 INFO Windows for test #: (876015, 1000, 4)
+2024-08-15 00:19:33,428 P391130 INFO Fitting dataset: F8Stuck
+2024-08-15 00:19:34,076 P391130 INFO Creating new model: TranAD
+2024-08-15 00:19:34,076 P391130 INFO Finish model initialization.
+2024-08-15 00:19:34,200 P391130 INFO Training epoch: 1

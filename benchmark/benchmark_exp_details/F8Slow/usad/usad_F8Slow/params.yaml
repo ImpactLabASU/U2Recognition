@@ -1,0 +1,47 @@
+batch_size: 512
+benchmark_dir: ./benchmark_results
+data_root: ../data/F8Slow/
+dataset: F8Slow
+dataset_id: F8Slow
+device: 1
+dim: 4
+entities:
+- F8Slow
+eval:
+  best_params:
+    target_direction: max
+    target_metric: f1
+  metrics:
+  - f1
+  - delay
+  point_adjustment:
+  - true
+  - false
+  pot_params:
+    dynamic: false
+    level:
+    - 0.99
+    - 0.98
+    - 0.97
+    - 0.9
+    - 0.8
+    q: 0.01
+  thresholding:
+  - best
+  - pot
+exp_id: usad_F8Slow
+hidden_size: 64
+lr: 0.001
+model_id: usad
+model_root: ./benchmark_exp_details/F8Slow/usad/usad_F8Slow
+nb_epoch: 10
+normalize: minmax
+nrows: null
+num_workers: 1
+stride: 1
+test_label_postfix: test_label.pkl
+test_postfix: test.pkl
+train_postfix: train.pkl
+uptime: 20240815-180544
+valid_ratio: 0
+window_size: 1000

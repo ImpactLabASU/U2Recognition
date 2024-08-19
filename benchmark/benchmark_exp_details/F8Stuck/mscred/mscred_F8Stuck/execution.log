@@ -1,0 +1,80 @@
+2024-08-15 06:04:58,321 P396821 INFO Using device: cuda: 0
+2024-08-15 06:04:58,321 P396821 INFO {
+    "batch_size": "64",
+    "benchmark_dir": "./benchmark_results",
+    "data_root": "../data/F8Stuck/",
+    "dataset": "F8Stuck",
+    "dataset_id": "F8Stuck",
+    "device": "0",
+    "dim": "4",
+    "entities": "['F8Stuck']",
+    "eval": "{'metrics': ['f1', 'delay'], 'pot_params': {'q': 0.01, 'level': [0.99, 0.98, 0.97, 0.9, 0.8], 'dynamic': False}, 'best_params': {'target_metric': 'f1', 'target_direction': 'max'}, 'thresholding': ['best', 'pot'], 'point_adjustment': [True, False]}",
+    "exp_id": "mscred_F8Stuck",
+    "gap_time": "10",
+    "lr": "0.0002",
+    "model_id": "mscred",
+    "model_root": "./benchmark_exp_details/F8Stuck/mscred/mscred_F8Stuck",
+    "nb_epoch": "3",
+    "normalize": "minmax",
+    "nrows": "None",
+    "step_max": "5",
+    "stride": "1",
+    "test_label_postfix": "test_label.pkl",
+    "test_postfix": "test.pkl",
+    "train_postfix": "train.pkl",
+    "uptime": "20240815-060458",
+    "valid_ratio": "0",
+    "window_size": "100"
+}
+2024-08-15 06:04:58,321 P396821 INFO Loading data from ../data/F8Stuck/
+2024-08-15 06:04:58,353 P396821 INFO Loading 1 entities done.
+2024-08-15 06:04:58,353 P396821 INFO Train/Valid/Test: 877015/0/237006 lines.
+2024-08-15 06:04:58,353 P396821 INFO Generating sliding windows (size 100).
+2024-08-15 06:04:59,195 P396821 INFO Windows for train #: (876915, 100, 4)
+2024-08-15 06:04:59,511 P396821 INFO Windows for test #: (876915, 100, 4)
+2024-08-15 06:04:59,512 P396821 INFO Fitting dataset: F8Stuck
+2024-08-15 06:05:00,152 P396821 INFO Creating new model: MSCRED
+2024-08-15 06:05:00,152 P396821 INFO Finish model initialization.
+2024-08-15 06:05:00,276 P396821 INFO Training epoch: 1
+2024-08-15 06:05:56,476 P396821 INFO Epoch: 1 finished.
+2024-08-15 06:05:56,477 P396821 INFO Training epoch: 2
+2024-08-15 06:06:54,243 P396821 INFO Epoch: 2 finished.
+2024-08-15 06:06:54,244 P396821 INFO Training epoch: 3
+2024-08-15 06:07:53,312 P396821 INFO Epoch: 3 finished.
+2024-08-15 06:08:24,315 P396821 INFO Saving hdf5 to ./benchmark_exp_details/F8Stuck/mscred/mscred_F8Stuck/F8Stuck/score_F8Stuck.hdf5
+2024-08-15 06:08:24,319 P396821 INFO Saving results for F8Stuck done.
+2024-08-15 06:08:24,319 P396821 INFO Loading hdf5 from ./benchmark_exp_details/F8Stuck/mscred/mscred_F8Stuck/F8Stuck/score_F8Stuck.hdf5
+2024-08-15 06:08:24,321 P396821 INFO Searching for the best threshod..
+2024-08-15 06:08:41,473 P396821 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-15 06:08:41,474 P396821 INFO [POT] Train score max: 1.181448221206665, min: 0.06133011728525162
+2024-08-15 06:08:41,474 P396821 INFO [POT] Test score max: 1.1647999286651611, min: 0.040883149951696396
+2024-08-15 06:08:41,480 P396821 INFO n_init: 876915, level: 0.99, level*n_init: 868145
+2024-08-15 06:08:41,508 P396821 INFO Hit level=0.99
+2024-08-15 06:08:41,531 P396821 INFO Searching for the best threshod..
+2024-08-15 06:08:56,653 P396821 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-15 06:08:56,653 P396821 INFO [POT] Train score max: 1.181448221206665, min: 0.06133011728525162
+2024-08-15 06:08:56,653 P396821 INFO [POT] Test score max: 1.1647999286651611, min: 0.040883149951696396
+2024-08-15 06:08:56,658 P396821 INFO n_init: 876915, level: 0.99, level*n_init: 868145
+2024-08-15 06:08:56,688 P396821 INFO Hit level=0.99
+2024-08-15 06:08:56,711 P396821 INFO Pred pos 23932/236906, Label pos 22500/236906
+2024-08-15 06:08:56,953 P396821 INFO Pred pos 2067/236906, Label pos 22500/236906
+2024-08-15 06:08:57,186 P396821 INFO Pred pos 236906/236906, Label pos 22500/236906
+2024-08-15 06:08:57,301 P396821 INFO Pred pos 2067/236906, Label pos 22500/236906
+2024-08-15 06:08:57,517 P396821 INFO {
+    "best": "{'length': 236906, 'f1': 0.17347324271605127, 'pc': 1.0, 'rc': 0.09497437802335103, 'delay': 0.0}",
+    "best_adjusted": "{'length': 236906, 'f1_adjusted': 0.4163254163254163, 'pc_adjusted': 0.5422222222222223, 'rc_adjusted': 0.3378752630995901, 'delay': 0.0015765757882886824}",
+    "dataset_id": "F8Stuck",
+    "exp_id": "mscred_F8Stuck",
+    "model_id": "mscred",
+    "nb_epoch": "3",
+    "nb_eval_entity": "1",
+    "nb_total_entity": "1",
+    "pot": "{'length': 236906, 'f1': 0.0, 'pc': 0.0, 'rc': 0.0, 'delay': 0.0}",
+    "pot_adjusted": "{'length': 236906, 'f1_adjusted': 0.0, 'pc_adjusted': 0.0, 'rc_adjusted': 0.0, 'delay': 0.0}",
+    "test_time": "6.748191833496094",
+    "train_time": "173.16005969047546",
+    "uptime": "20240815-060458"
+}
+2024-08-15 06:08:57,517 P396821 INFO Evaluated 1/1 entities.
+2024-08-15 06:08:57,518 P396821 INFO File ./benchmark_results/F8Stuck/bench_results.csv exists, loading directly.
+2024-08-15 06:08:57,522 P396821 INFO Appended exp results to ./benchmark_results/F8Stuck/bench_results.csv.

@@ -1,0 +1,68 @@
+2024-08-15 17:55:38,787 P442521 INFO Using device: cuda: 1
+2024-08-15 17:55:38,787 P442521 INFO {
+    "benchmark_dir": "./benchmark_results",
+    "data_root": "../data/F8Slow/",
+    "dataset": "F8Slow",
+    "dataset_id": "F8Slow",
+    "device": "1",
+    "dim": "4",
+    "entities": "['F8Slow']",
+    "eval": "{'metrics': ['f1', 'delay'], 'pot_params': {'q': 0.01, 'level': [0.99, 0.98, 0.97, 0.9, 0.8], 'dynamic': False}, 'best_params': {'target_metric': 'f1', 'target_direction': 'max'}, 'thresholding': ['best', 'pot'], 'point_adjustment': [True, False]}",
+    "exp_id": "iforest_F8Slow",
+    "model_id": "iforest",
+    "model_root": "./benchmark_exp_details/F8Slow/iforest/iforest_F8Slow",
+    "n_estimators": "100",
+    "normalize": "minmax",
+    "nrows": "None",
+    "test_label_postfix": "test_label.pkl",
+    "test_postfix": "test.pkl",
+    "train_postfix": "train.pkl",
+    "uptime": "20240815-175538",
+    "valid_ratio": "0"
+}
+2024-08-15 17:55:38,787 P442521 INFO Loading data from ../data/F8Slow/
+2024-08-15 17:55:38,836 P442521 INFO Loading 1 entities done.
+2024-08-15 17:55:38,836 P442521 INFO Train/Valid/Test: 877015/0/843016 lines.
+2024-08-15 17:55:38,836 P442521 INFO Normalizing data with minmax
+2024-08-15 17:55:38,867 P442521 INFO Fitting dataset: F8Slow
+2024-08-15 17:55:43,396 P442521 INFO Saving hdf5 to ./benchmark_exp_details/F8Slow/iforest/iforest_F8Slow/F8Slow/score_F8Slow.hdf5
+2024-08-15 17:55:43,403 P442521 INFO Saving results for F8Slow done.
+2024-08-15 17:55:43,403 P442521 INFO Loading hdf5 from ./benchmark_exp_details/F8Slow/iforest/iforest_F8Slow/F8Slow/score_F8Slow.hdf5
+2024-08-15 17:55:43,406 P442521 INFO Searching for the best threshod..
+2024-08-15 17:56:28,776 P442521 INFO Pred pos 8516/843016, Label pos 12003/843016
+2024-08-15 17:56:30,605 P442521 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-15 17:56:30,606 P442521 INFO [POT] Train score max: 0.16393748094593585, min: -0.1829611784171174
+2024-08-15 17:56:30,607 P442521 INFO [POT] Test score max: 0.16393748094593585, min: -0.1832135423663636
+2024-08-15 17:56:30,617 P442521 INFO n_init: 877015, level: 0.99, level*n_init: 868244
+2024-08-15 17:56:30,716 P442521 INFO Hit level=0.99
+2024-08-15 17:56:30,788 P442521 INFO Pred pos 14441/843016, Label pos 12003/843016
+2024-08-15 17:56:32,611 P442521 INFO Searching for the best threshod..
+2024-08-15 17:57:11,933 P442521 INFO Pred pos 8516/843016, Label pos 12003/843016
+2024-08-15 17:57:13,743 P442521 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-15 17:57:13,744 P442521 INFO [POT] Train score max: 0.16393748094593585, min: -0.1829611784171174
+2024-08-15 17:57:13,745 P442521 INFO [POT] Test score max: 0.16393748094593585, min: -0.1832135423663636
+2024-08-15 17:57:13,755 P442521 INFO n_init: 877015, level: 0.99, level*n_init: 868244
+2024-08-15 17:57:13,853 P442521 INFO Hit level=0.99
+2024-08-15 17:57:13,928 P442521 INFO Pred pos 14441/843016, Label pos 12003/843016
+2024-08-15 17:57:15,710 P442521 INFO Pred pos 8516/843016, Label pos 12003/843016
+2024-08-15 17:57:17,572 P442521 INFO Pred pos 14441/843016, Label pos 12003/843016
+2024-08-15 17:57:19,437 P442521 INFO Pred pos 8516/843016, Label pos 12003/843016
+2024-08-15 17:57:21,232 P442521 INFO Pred pos 14441/843016, Label pos 12003/843016
+2024-08-15 17:57:23,008 P442521 INFO {
+    "best": "{'length': 843016, 'f1': 0.09493640040937668, 'pc': 0.08114638007164876, 'rc': 0.1143729450446219, 'delay': 0.18531329456734355}",
+    "best_adjusted": "{'length': 843016, 'f1_adjusted': 0.7609357170026626, 'pc_adjusted': 1.0, 'rc_adjusted': 0.6141212586339218, 'delay': 0.18531329456734355}",
+    "dataset_id": "F8Slow",
+    "exp_id": "iforest_F8Slow",
+    "model_id": "iforest",
+    "nb_epoch": "1",
+    "nb_eval_entity": "1",
+    "nb_total_entity": "1",
+    "pot": "{'length': 843016, 'f1': 0.08879140825896234, 'pc': 0.09780888111305507, 'rc': 0.08129630911986704, 'delay': 0.137741897712842}",
+    "pot_adjusted": "{'length': 843016, 'f1_adjusted': 0.6440587020094974, 'pc_adjusted': 1.0, 'rc_adjusted': 0.4749901068460625, 'delay': 0.137741897712842}",
+    "test_time": "1.0008795261383057",
+    "train_time": "2.4779536724090576",
+    "uptime": "20240815-175538"
+}
+2024-08-15 17:57:23,009 P442521 INFO Evaluated 1/1 entities.
+2024-08-15 17:57:23,009 P442521 INFO File ./benchmark_results/F8Slow/bench_results.csv exists, loading directly.
+2024-08-15 17:57:23,012 P442521 INFO Appended exp results to ./benchmark_results/F8Slow/bench_results.csv.

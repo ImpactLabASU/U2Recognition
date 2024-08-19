@@ -1,0 +1,35 @@
+2024-08-15 00:25:17,034 P391445 INFO Using device: cuda: 0
+2024-08-15 00:25:17,034 P391445 INFO {
+    "batch_size": "512",
+    "benchmark_dir": "./benchmark_results",
+    "compression_hiddens": "[128, 64, 2]",
+    "data_root": "../data/F8Stuck/",
+    "dataset": "F8Stuck",
+    "dataset_id": "F8Stuck",
+    "device": "0",
+    "dim": "4",
+    "entities": "['F8Stuck']",
+    "estimation_dropout_ratio": "0.25",
+    "estimation_hiddens": "[100, 50]",
+    "eval": "{'metrics': ['f1', 'delay'], 'pot_params': {'q': 0.01, 'level': [0.99, 0.98, 0.97, 0.9, 0.8], 'dynamic': False}, 'best_params': {'target_metric': 'f1', 'target_direction': 'max'}, 'thresholding': ['best', 'pot'], 'point_adjustment': [True, False]}",
+    "exp_id": "dagmm_F8Stuck",
+    "lambdaone": "0.1",
+    "lambdatwo": "0.0001",
+    "lr": "0.0001",
+    "model_id": "dagmm",
+    "model_root": "./benchmark_exp_details/F8Stuck/dagmm/dagmm_F8Stuck",
+    "nb_epoch": "20",
+    "normalize": "standard",
+    "nrows": "None",
+    "reverse_score": "False",
+    "test_label_postfix": "test_label.pkl",
+    "test_postfix": "test.pkl",
+    "train_postfix": "train.pkl",
+    "uptime": "20240815-002517",
+    "valid_ratio": "0"
+}
+2024-08-15 00:25:17,034 P391445 INFO Loading data from ../data/F8Stuck/
+2024-08-15 00:25:17,067 P391445 INFO Loading 1 entities done.
+2024-08-15 00:25:17,067 P391445 INFO Train/Valid/Test: 877015/0/237006 lines.
+2024-08-15 00:25:17,067 P391445 INFO Normalizing data with standard
+2024-08-15 00:25:17,098 P391445 INFO Fitting dataset: F8Stuck

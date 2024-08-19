@@ -1,0 +1,65 @@
+2024-08-15 22:09:32,405 P448995 INFO Using device: cuda: 0
+2024-08-15 22:09:32,405 P448995 INFO {
+    "benchmark_dir": "./benchmark_results",
+    "data_root": "../data/F8Slow/",
+    "dataset": "F8Slow",
+    "dataset_id": "F8Slow",
+    "device": "0",
+    "dim": "4",
+    "entities": "['F8Slow']",
+    "eval": "{'metrics': ['f1', 'delay'], 'pot_params': {'q': 0.01, 'level': [0.99, 0.98, 0.97, 0.9, 0.8], 'dynamic': False}, 'best_params': {'target_metric': 'f1', 'target_direction': 'max'}, 'thresholding': ['best', 'pot'], 'point_adjustment': [True, False]}",
+    "exp_id": "loda_F8Slow",
+    "model_id": "LODA",
+    "model_root": "./benchmark_exp_details/F8Slow/LODA/loda_F8Slow",
+    "n_bins": "10",
+    "n_random_cuts": "100",
+    "normalize": "minmax",
+    "nrows": "None",
+    "test_label_postfix": "test_label.pkl",
+    "test_postfix": "test.pkl",
+    "train_postfix": "train.pkl",
+    "uptime": "20240815-220932",
+    "valid_ratio": "0"
+}
+2024-08-15 22:09:32,405 P448995 INFO Loading data from ../data/F8Slow/
+2024-08-15 22:09:32,455 P448995 INFO Loading 1 entities done.
+2024-08-15 22:09:32,455 P448995 INFO Train/Valid/Test: 877015/0/843016 lines.
+2024-08-15 22:09:32,455 P448995 INFO Normalizing data with minmax
+2024-08-15 22:09:32,488 P448995 INFO Fitting dataset: F8Slow
+2024-08-15 22:09:36,613 P448995 INFO Saving hdf5 to ./benchmark_exp_details/F8Slow/LODA/loda_F8Slow/F8Slow/score_F8Slow.hdf5
+2024-08-15 22:09:36,625 P448995 INFO Saving results for F8Slow done.
+2024-08-15 22:09:36,625 P448995 INFO Loading hdf5 from ./benchmark_exp_details/F8Slow/LODA/loda_F8Slow/F8Slow/score_F8Slow.hdf5
+2024-08-15 22:09:36,629 P448995 INFO Searching for the best threshod..
+2024-08-15 22:10:18,533 P448995 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-15 22:10:18,534 P448995 INFO [POT] Train score max: 0.07639425317575993, min: 0.016020968099888476
+2024-08-15 22:10:18,535 P448995 INFO [POT] Test score max: 0.07639425317575993, min: 0.016020968099888476
+2024-08-15 22:10:18,547 P448995 INFO n_init: 877015, level: 0.99, level*n_init: 868244
+2024-08-15 22:10:18,641 P448995 INFO Hit level=0.99
+2024-08-15 22:10:18,708 P448995 INFO Searching for the best threshod..
+2024-08-15 22:10:53,514 P448995 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-15 22:10:53,515 P448995 INFO [POT] Train score max: 0.07639425317575993, min: 0.016020968099888476
+2024-08-15 22:10:53,516 P448995 INFO [POT] Test score max: 0.07639425317575993, min: 0.016020968099888476
+2024-08-15 22:10:53,528 P448995 INFO n_init: 877015, level: 0.99, level*n_init: 868244
+2024-08-15 22:10:53,622 P448995 INFO Hit level=0.99
+2024-08-15 22:10:53,703 P448995 INFO Pred pos 8516/843016, Label pos 12003/843016
+2024-08-15 22:10:55,458 P448995 INFO Pred pos 53182/843016, Label pos 12003/843016
+2024-08-15 22:10:57,249 P448995 INFO Pred pos 51137/843016, Label pos 12003/843016
+2024-08-15 22:10:58,955 P448995 INFO Pred pos 53182/843016, Label pos 12003/843016
+2024-08-15 22:11:00,686 P448995 INFO {
+    "best": "{'length': 843016, 'f1': 0.22293316439657904, 'pc': 0.5863534116470882, 'rc': 0.13763028726753623, 'delay': 0.09897988610022566}",
+    "best_adjusted": "{'length': 843016, 'f1_adjusted': 0.7579326240015155, 'pc_adjusted': 1.0, 'rc_adjusted': 0.61021860701576, 'delay': 0.47920896569339066}",
+    "dataset_id": "F8Slow",
+    "exp_id": "loda_F8Slow",
+    "model_id": "LODA",
+    "nb_epoch": "1",
+    "nb_eval_entity": "1",
+    "nb_total_entity": "1",
+    "pot": "{'length': 843016, 'f1': 0.22373245378538006, 'pc': 0.6075147879696743, 'rc': 0.13711406114850888, 'delay': 0.09770804964522602}",
+    "pot_adjusted": "{'length': 843016, 'f1_adjusted': 0.3434531303651139, 'pc_adjusted': 1.0, 'rc_adjusted': 0.20733076537750678, 'delay': 0.09770804964522602}",
+    "test_time": "0.9912772178649902",
+    "train_time": "2.106353521347046",
+    "uptime": "20240815-220932"
+}
+2024-08-15 22:11:00,686 P448995 INFO Evaluated 1/1 entities.
+2024-08-15 22:11:00,686 P448995 INFO File ./benchmark_results/F8Slow/bench_results.csv exists, loading directly.
+2024-08-15 22:11:00,691 P448995 INFO Appended exp results to ./benchmark_results/F8Slow/bench_results.csv.

@@ -1,0 +1,44 @@
+Base:
+    model_id: iforest
+    normalize: "minmax"
+
+iforest_SMD:
+    dataset_id: SMD
+    n_estimators: 100
+
+iforest_MSL:
+    dataset_id: MSL
+    n_estimators: 100
+
+iforest_SMAP:
+    dataset_id: SMAP
+    n_estimators: 100
+
+iforest_SWAT:
+    dataset_id: SWAT
+    n_estimators: 100
+
+iforest_WADI:
+    dataset_id: WADI
+    n_estimators: 100
+
+iforest_ASD:
+    dataset_id: ASD
+    n_estimators: 100
+
+iforest_F8Stuck:
+    dataset_id: F8Stuck
+    n_estimators: 100
+
+iforest_F8Slow:
+    dataset_id: F8Slow
+    n_estimators: 100
+iforest_UAVEMA:
+    dataset_id: UAVEMA
+    n_estimators: 100
+iforest_UAVSimG:
+    dataset_id: UAVSimG
+    n_estimators: 100
+
+
+

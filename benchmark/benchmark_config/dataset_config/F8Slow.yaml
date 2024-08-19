@@ -1,0 +1,15 @@
+Base:
+    dataset: "F8Slow"
+    data_root: ../data/F8Slow/
+    model_root: "./benchmark_exp_details"
+    benchmark_dir: "./benchmark_results"
+    train_postfix: "train.pkl"
+    test_postfix: "test.pkl"
+    test_label_postfix: "test_label.pkl"
+    dim: 4
+    nrows: null
+    entities:
+        - F8Slow
+
+F8Slow:
+    valid_ratio: 0
