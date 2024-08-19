@@ -1,0 +1,15 @@
+Base:
+    dataset: "UAVSimG"
+    data_root: ../data/UAVSimG/
+    model_root: "./benchmark_exp_details"
+    benchmark_dir: "./benchmark_results"
+    train_postfix: "train.pkl"
+    test_postfix: "test.pkl"
+    test_label_postfix: "test_label.pkl"
+    dim: 3
+    nrows: null
+    entities:
+        - UAVSimG
+
+UAVSimG:
+    valid_ratio: 0

@@ -1,0 +1,497 @@
+2024-08-12 19:59:10,922 P328379 INFO Using device: cpu.
+2024-08-12 19:59:10,922 P328379 INFO {
+    "benchmark_dir": "./benchmark_results",
+    "data_root": "../data/SMD/",
+    "dataset": "smd",
+    "dataset_id": "SMD",
+    "device": "-1",
+    "dim": "38",
+    "entities": "['machine-1-1', 'machine-1-2', 'machine-1-3', 'machine-1-4', 'machine-1-5', 'machine-1-6', 'machine-1-7', 'machine-1-8', 'machine-2-1', 'machine-2-2', 'machine-2-3', 'machine-2-4', 'machine-2-5', 'machine-2-6', 'machine-2-7', 'machine-2-8', 'machine-2-9', 'machine-3-1', 'machine-3-2', 'machine-3-3', 'machine-3-4', 'machine-3-5', 'machine-3-6', 'machine-3-7', 'machine-3-8', 'machine-3-9', 'machine-3-10', 'machine-3-11']",
+    "eval": "{'metrics': ['f1', 'delay'], 'pot_params': {'q': 0.01, 'level': [0.99, 0.98, 0.97, 0.9, 0.8], 'dynamic': False}, 'best_params': {'target_metric': 'f1', 'target_direction': 'max'}, 'thresholding': ['best', 'pot'], 'point_adjustment': [True, False]}",
+    "exp_id": "loda_SMD",
+    "model_id": "LODA",
+    "model_root": "./benchmark_exp_details/SMD/LODA/loda_SMD",
+    "n_bins": "10",
+    "n_random_cuts": "100",
+    "normalize": "minmax",
+    "nrows": "None",
+    "test_label_postfix": "test_label.pkl",
+    "test_postfix": "test.pkl",
+    "train_postfix": "train.pkl",
+    "uptime": "20240812-195910",
+    "valid_ratio": "0"
+}
+2024-08-12 19:59:10,922 P328379 INFO Loading data from ../data/SMD/
+2024-08-12 19:59:11,107 P328379 INFO Loading 28 entities done.
+2024-08-12 19:59:11,107 P328379 INFO Train/Valid/Test: 708405/0/708420 lines.
+2024-08-12 19:59:11,107 P328379 INFO Normalizing data with minmax
+2024-08-12 19:59:11,315 P328379 INFO Fitting dataset: machine-1-1
+2024-08-12 19:59:11,764 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-1-1/score_machine-1-1.hdf5
+2024-08-12 19:59:11,765 P328379 INFO Saving results for machine-1-1 done.
+2024-08-12 19:59:11,766 P328379 INFO Fitting dataset: machine-1-2
+2024-08-12 19:59:12,134 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-1-2/score_machine-1-2.hdf5
+2024-08-12 19:59:12,136 P328379 INFO Saving results for machine-1-2 done.
+2024-08-12 19:59:12,136 P328379 INFO Fitting dataset: machine-1-3
+2024-08-12 19:59:12,500 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-1-3/score_machine-1-3.hdf5
+2024-08-12 19:59:12,501 P328379 INFO Saving results for machine-1-3 done.
+2024-08-12 19:59:12,501 P328379 INFO Fitting dataset: machine-1-4
+2024-08-12 19:59:12,870 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-1-4/score_machine-1-4.hdf5
+2024-08-12 19:59:12,871 P328379 INFO Saving results for machine-1-4 done.
+2024-08-12 19:59:12,871 P328379 INFO Fitting dataset: machine-1-5
+2024-08-12 19:59:13,249 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-1-5/score_machine-1-5.hdf5
+2024-08-12 19:59:13,250 P328379 INFO Saving results for machine-1-5 done.
+2024-08-12 19:59:13,250 P328379 INFO Fitting dataset: machine-1-6
+2024-08-12 19:59:13,629 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-1-6/score_machine-1-6.hdf5
+2024-08-12 19:59:13,630 P328379 INFO Saving results for machine-1-6 done.
+2024-08-12 19:59:13,630 P328379 INFO Fitting dataset: machine-1-7
+2024-08-12 19:59:14,001 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-1-7/score_machine-1-7.hdf5
+2024-08-12 19:59:14,002 P328379 INFO Saving results for machine-1-7 done.
+2024-08-12 19:59:14,002 P328379 INFO Fitting dataset: machine-1-8
+2024-08-12 19:59:14,379 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-1-8/score_machine-1-8.hdf5
+2024-08-12 19:59:14,380 P328379 INFO Saving results for machine-1-8 done.
+2024-08-12 19:59:14,380 P328379 INFO Fitting dataset: machine-2-1
+2024-08-12 19:59:14,761 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-2-1/score_machine-2-1.hdf5
+2024-08-12 19:59:14,762 P328379 INFO Saving results for machine-2-1 done.
+2024-08-12 19:59:14,762 P328379 INFO Fitting dataset: machine-2-2
+2024-08-12 19:59:15,148 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-2-2/score_machine-2-2.hdf5
+2024-08-12 19:59:15,149 P328379 INFO Saving results for machine-2-2 done.
+2024-08-12 19:59:15,149 P328379 INFO Fitting dataset: machine-2-3
+2024-08-12 19:59:15,512 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-2-3/score_machine-2-3.hdf5
+2024-08-12 19:59:15,513 P328379 INFO Saving results for machine-2-3 done.
+2024-08-12 19:59:15,513 P328379 INFO Fitting dataset: machine-2-4
+2024-08-12 19:59:15,892 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-2-4/score_machine-2-4.hdf5
+2024-08-12 19:59:15,893 P328379 INFO Saving results for machine-2-4 done.
+2024-08-12 19:59:15,893 P328379 INFO Fitting dataset: machine-2-5
+2024-08-12 19:59:16,263 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-2-5/score_machine-2-5.hdf5
+2024-08-12 19:59:16,264 P328379 INFO Saving results for machine-2-5 done.
+2024-08-12 19:59:16,264 P328379 INFO Fitting dataset: machine-2-6
+2024-08-12 19:59:16,718 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-2-6/score_machine-2-6.hdf5
+2024-08-12 19:59:16,719 P328379 INFO Saving results for machine-2-6 done.
+2024-08-12 19:59:16,719 P328379 INFO Fitting dataset: machine-2-7
+2024-08-12 19:59:17,089 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-2-7/score_machine-2-7.hdf5
+2024-08-12 19:59:17,091 P328379 INFO Saving results for machine-2-7 done.
+2024-08-12 19:59:17,091 P328379 INFO Fitting dataset: machine-2-8
+2024-08-12 19:59:17,466 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-2-8/score_machine-2-8.hdf5
+2024-08-12 19:59:17,467 P328379 INFO Saving results for machine-2-8 done.
+2024-08-12 19:59:17,467 P328379 INFO Fitting dataset: machine-2-9
+2024-08-12 19:59:17,905 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-2-9/score_machine-2-9.hdf5
+2024-08-12 19:59:17,906 P328379 INFO Saving results for machine-2-9 done.
+2024-08-12 19:59:17,906 P328379 INFO Fitting dataset: machine-3-1
+2024-08-12 19:59:18,353 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-3-1/score_machine-3-1.hdf5
+2024-08-12 19:59:18,354 P328379 INFO Saving results for machine-3-1 done.
+2024-08-12 19:59:18,354 P328379 INFO Fitting dataset: machine-3-2
+2024-08-12 19:59:18,728 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-3-2/score_machine-3-2.hdf5
+2024-08-12 19:59:18,729 P328379 INFO Saving results for machine-3-2 done.
+2024-08-12 19:59:18,729 P328379 INFO Fitting dataset: machine-3-3
+2024-08-12 19:59:19,104 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-3-3/score_machine-3-3.hdf5
+2024-08-12 19:59:19,105 P328379 INFO Saving results for machine-3-3 done.
+2024-08-12 19:59:19,105 P328379 INFO Fitting dataset: machine-3-4
+2024-08-12 19:59:19,497 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-3-4/score_machine-3-4.hdf5
+2024-08-12 19:59:19,499 P328379 INFO Saving results for machine-3-4 done.
+2024-08-12 19:59:19,499 P328379 INFO Fitting dataset: machine-3-5
+2024-08-12 19:59:19,883 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-3-5/score_machine-3-5.hdf5
+2024-08-12 19:59:19,884 P328379 INFO Saving results for machine-3-5 done.
+2024-08-12 19:59:19,885 P328379 INFO Fitting dataset: machine-3-6
+2024-08-12 19:59:20,336 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-3-6/score_machine-3-6.hdf5
+2024-08-12 19:59:20,337 P328379 INFO Saving results for machine-3-6 done.
+2024-08-12 19:59:20,337 P328379 INFO Fitting dataset: machine-3-7
+2024-08-12 19:59:20,774 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-3-7/score_machine-3-7.hdf5
+2024-08-12 19:59:20,775 P328379 INFO Saving results for machine-3-7 done.
+2024-08-12 19:59:20,775 P328379 INFO Fitting dataset: machine-3-8
+2024-08-12 19:59:21,214 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-3-8/score_machine-3-8.hdf5
+2024-08-12 19:59:21,215 P328379 INFO Saving results for machine-3-8 done.
+2024-08-12 19:59:21,215 P328379 INFO Fitting dataset: machine-3-9
+2024-08-12 19:59:21,668 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-3-9/score_machine-3-9.hdf5
+2024-08-12 19:59:21,670 P328379 INFO Saving results for machine-3-9 done.
+2024-08-12 19:59:21,670 P328379 INFO Fitting dataset: machine-3-10
+2024-08-12 19:59:22,031 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-3-10/score_machine-3-10.hdf5
+2024-08-12 19:59:22,032 P328379 INFO Saving results for machine-3-10 done.
+2024-08-12 19:59:22,032 P328379 INFO Fitting dataset: machine-3-11
+2024-08-12 19:59:22,485 P328379 INFO Saving hdf5 to ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-3-11/score_machine-3-11.hdf5
+2024-08-12 19:59:22,486 P328379 INFO Saving results for machine-3-11 done.
+2024-08-12 19:59:22,486 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-1-1/score_machine-1-1.hdf5
+2024-08-12 19:59:22,488 P328379 INFO Searching for the best threshod..
+2024-08-12 19:59:24,163 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:59:24,163 P328379 INFO [POT] Train score max: 0.05981701191851948, min: 0.015890360055992973
+2024-08-12 19:59:24,163 P328379 INFO [POT] Test score max: 0.08038973578302228, min: 0.016555127267906578
+2024-08-12 19:59:24,163 P328379 INFO n_init: 28479, level: 0.99, level*n_init: 28194
+2024-08-12 19:59:24,169 P328379 INFO Hit level=0.99
+2024-08-12 19:59:24,172 P328379 INFO Searching for the best threshod..
+2024-08-12 19:59:25,539 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:59:25,539 P328379 INFO [POT] Train score max: 0.05981701191851948, min: 0.015890360055992973
+2024-08-12 19:59:25,539 P328379 INFO [POT] Test score max: 0.08038973578302228, min: 0.016555127267906578
+2024-08-12 19:59:25,539 P328379 INFO n_init: 28479, level: 0.99, level*n_init: 28194
+2024-08-12 19:59:25,545 P328379 INFO Hit level=0.99
+2024-08-12 19:59:25,548 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-1-2/score_machine-1-2.hdf5
+2024-08-12 19:59:25,549 P328379 INFO Searching for the best threshod..
+2024-08-12 19:59:27,035 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:59:27,035 P328379 INFO [POT] Train score max: 0.056655416947134156, min: 0.020616861163741076
+2024-08-12 19:59:27,035 P328379 INFO [POT] Test score max: 0.06156704128710175, min: 0.01959165902068552
+2024-08-12 19:59:27,035 P328379 INFO n_init: 23694, level: 0.99, level*n_init: 23457
+2024-08-12 19:59:27,046 P328379 INFO Hit level=0.99
+2024-08-12 19:59:27,049 P328379 INFO Searching for the best threshod..
+2024-08-12 19:59:28,332 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:59:28,332 P328379 INFO [POT] Train score max: 0.056655416947134156, min: 0.020616861163741076
+2024-08-12 19:59:28,332 P328379 INFO [POT] Test score max: 0.06156704128710175, min: 0.01959165902068552
+2024-08-12 19:59:28,332 P328379 INFO n_init: 23694, level: 0.99, level*n_init: 23457
+2024-08-12 19:59:28,338 P328379 INFO Hit level=0.99
+2024-08-12 19:59:28,340 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-1-3/score_machine-1-3.hdf5
+2024-08-12 19:59:28,341 P328379 INFO Searching for the best threshod..
+2024-08-12 19:59:29,995 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:59:29,995 P328379 INFO [POT] Train score max: 0.06939516419883303, min: 0.01932820938089047
+2024-08-12 19:59:29,995 P328379 INFO [POT] Test score max: 0.07325931102527773, min: 0.01983893779229572
+2024-08-12 19:59:29,995 P328379 INFO n_init: 23702, level: 0.99, level*n_init: 23464
+2024-08-12 19:59:30,001 P328379 INFO Hit level=0.99
+2024-08-12 19:59:30,003 P328379 INFO Searching for the best threshod..
+2024-08-12 19:59:31,450 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:59:31,450 P328379 INFO [POT] Train score max: 0.06939516419883303, min: 0.01932820938089047
+2024-08-12 19:59:31,450 P328379 INFO [POT] Test score max: 0.07325931102527773, min: 0.01983893779229572
+2024-08-12 19:59:31,450 P328379 INFO n_init: 23702, level: 0.99, level*n_init: 23464
+2024-08-12 19:59:31,456 P328379 INFO Hit level=0.99
+2024-08-12 19:59:31,459 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-1-4/score_machine-1-4.hdf5
+2024-08-12 19:59:31,459 P328379 INFO Searching for the best threshod..
+2024-08-12 19:59:32,971 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:59:32,971 P328379 INFO [POT] Train score max: 0.06512477046316566, min: 0.019482652354632393
+2024-08-12 19:59:32,971 P328379 INFO [POT] Test score max: 0.07632927140672115, min: 0.019751213253719424
+2024-08-12 19:59:32,971 P328379 INFO n_init: 23706, level: 0.99, level*n_init: 23468
+2024-08-12 19:59:32,983 P328379 INFO Hit level=0.99
+2024-08-12 19:59:32,985 P328379 INFO Searching for the best threshod..
+2024-08-12 19:59:34,294 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:59:34,294 P328379 INFO [POT] Train score max: 0.06512477046316566, min: 0.019482652354632393
+2024-08-12 19:59:34,294 P328379 INFO [POT] Test score max: 0.07632927140672115, min: 0.019751213253719424
+2024-08-12 19:59:34,294 P328379 INFO n_init: 23706, level: 0.99, level*n_init: 23468
+2024-08-12 19:59:34,300 P328379 INFO Hit level=0.99
+2024-08-12 19:59:34,302 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-1-5/score_machine-1-5.hdf5
+2024-08-12 19:59:34,303 P328379 INFO Searching for the best threshod..
+2024-08-12 19:59:35,839 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:59:35,839 P328379 INFO [POT] Train score max: 0.05377475351447489, min: 0.016735756352853858
+2024-08-12 19:59:35,839 P328379 INFO [POT] Test score max: 0.06709014363740998, min: 0.017147736261833496
+2024-08-12 19:59:35,839 P328379 INFO n_init: 23705, level: 0.99, level*n_init: 23467
+2024-08-12 19:59:35,845 P328379 INFO Hit level=0.99
+2024-08-12 19:59:35,847 P328379 INFO Searching for the best threshod..
+2024-08-12 19:59:37,189 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:59:37,189 P328379 INFO [POT] Train score max: 0.05377475351447489, min: 0.016735756352853858
+2024-08-12 19:59:37,189 P328379 INFO [POT] Test score max: 0.06709014363740998, min: 0.017147736261833496
+2024-08-12 19:59:37,189 P328379 INFO n_init: 23705, level: 0.99, level*n_init: 23467
+2024-08-12 19:59:37,195 P328379 INFO Hit level=0.99
+2024-08-12 19:59:37,197 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-1-6/score_machine-1-6.hdf5
+2024-08-12 19:59:37,198 P328379 INFO Searching for the best threshod..
+2024-08-12 19:59:38,695 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:59:38,695 P328379 INFO [POT] Train score max: 0.06298131181532635, min: 0.015823863292846435
+2024-08-12 19:59:38,695 P328379 INFO [POT] Test score max: 0.07826186062581368, min: 0.01621097381788834
+2024-08-12 19:59:38,695 P328379 INFO n_init: 23688, level: 0.99, level*n_init: 23451
+2024-08-12 19:59:38,701 P328379 INFO Hit level=0.99
+2024-08-12 19:59:38,704 P328379 INFO Searching for the best threshod..
+2024-08-12 19:59:39,964 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:59:39,964 P328379 INFO [POT] Train score max: 0.06298131181532635, min: 0.015823863292846435
+2024-08-12 19:59:39,964 P328379 INFO [POT] Test score max: 0.07826186062581368, min: 0.01621097381788834
+2024-08-12 19:59:39,964 P328379 INFO n_init: 23688, level: 0.99, level*n_init: 23451
+2024-08-12 19:59:39,970 P328379 INFO Hit level=0.99
+2024-08-12 19:59:39,973 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-1-7/score_machine-1-7.hdf5
+2024-08-12 19:59:39,973 P328379 INFO Searching for the best threshod..
+2024-08-12 19:59:41,294 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:59:41,294 P328379 INFO [POT] Train score max: 0.0555177302828823, min: 0.018130778972532006
+2024-08-12 19:59:41,294 P328379 INFO [POT] Test score max: 0.05951279145853682, min: 0.018176758689014777
+2024-08-12 19:59:41,294 P328379 INFO n_init: 23697, level: 0.99, level*n_init: 23460
+2024-08-12 19:59:41,300 P328379 INFO Hit level=0.99
+2024-08-12 19:59:41,303 P328379 INFO Searching for the best threshod..
+2024-08-12 19:59:42,677 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:59:42,677 P328379 INFO [POT] Train score max: 0.0555177302828823, min: 0.018130778972532006
+2024-08-12 19:59:42,677 P328379 INFO [POT] Test score max: 0.05951279145853682, min: 0.018176758689014777
+2024-08-12 19:59:42,677 P328379 INFO n_init: 23697, level: 0.99, level*n_init: 23460
+2024-08-12 19:59:42,683 P328379 INFO Hit level=0.99
+2024-08-12 19:59:42,686 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-1-8/score_machine-1-8.hdf5
+2024-08-12 19:59:42,686 P328379 INFO Searching for the best threshod..
+2024-08-12 19:59:44,199 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:59:44,199 P328379 INFO [POT] Train score max: 0.04559277791648372, min: 0.015513682363945609
+2024-08-12 19:59:44,199 P328379 INFO [POT] Test score max: 0.06522546183786213, min: 0.01545222641146451
+2024-08-12 19:59:44,199 P328379 INFO n_init: 23698, level: 0.99, level*n_init: 23461
+2024-08-12 19:59:44,204 P328379 INFO Hit level=0.99
+2024-08-12 19:59:44,206 P328379 INFO Searching for the best threshod..
+2024-08-12 19:59:45,549 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:59:45,549 P328379 INFO [POT] Train score max: 0.04559277791648372, min: 0.015513682363945609
+2024-08-12 19:59:45,549 P328379 INFO [POT] Test score max: 0.06522546183786213, min: 0.01545222641146451
+2024-08-12 19:59:45,549 P328379 INFO n_init: 23698, level: 0.99, level*n_init: 23461
+2024-08-12 19:59:45,554 P328379 INFO Hit level=0.99
+2024-08-12 19:59:45,556 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-2-1/score_machine-2-1.hdf5
+2024-08-12 19:59:45,557 P328379 INFO Searching for the best threshod..
+2024-08-12 19:59:47,021 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:59:47,021 P328379 INFO [POT] Train score max: 0.0596757098066169, min: 0.017115596000164254
+2024-08-12 19:59:47,021 P328379 INFO [POT] Test score max: 0.06734071768421873, min: 0.01771130954873451
+2024-08-12 19:59:47,022 P328379 INFO n_init: 23693, level: 0.99, level*n_init: 23456
+2024-08-12 19:59:47,027 P328379 INFO Hit level=0.99
+2024-08-12 19:59:47,030 P328379 INFO Searching for the best threshod..
+2024-08-12 19:59:48,282 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:59:48,282 P328379 INFO [POT] Train score max: 0.0596757098066169, min: 0.017115596000164254
+2024-08-12 19:59:48,282 P328379 INFO [POT] Test score max: 0.06734071768421873, min: 0.01771130954873451
+2024-08-12 19:59:48,283 P328379 INFO n_init: 23693, level: 0.99, level*n_init: 23456
+2024-08-12 19:59:48,288 P328379 INFO Hit level=0.99
+2024-08-12 19:59:48,291 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-2-2/score_machine-2-2.hdf5
+2024-08-12 19:59:48,292 P328379 INFO Searching for the best threshod..
+2024-08-12 19:59:49,733 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:59:49,734 P328379 INFO [POT] Train score max: 0.04703052950065158, min: 0.015551647690804615
+2024-08-12 19:59:49,734 P328379 INFO [POT] Test score max: 0.07304754936461902, min: 0.01582044174448261
+2024-08-12 19:59:49,734 P328379 INFO n_init: 23699, level: 0.99, level*n_init: 23462
+2024-08-12 19:59:49,745 P328379 INFO Hit level=0.99
+2024-08-12 19:59:49,748 P328379 INFO Searching for the best threshod..
+2024-08-12 19:59:51,317 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:59:51,317 P328379 INFO [POT] Train score max: 0.04703052950065158, min: 0.015551647690804615
+2024-08-12 19:59:51,317 P328379 INFO [POT] Test score max: 0.07304754936461902, min: 0.01582044174448261
+2024-08-12 19:59:51,317 P328379 INFO n_init: 23699, level: 0.99, level*n_init: 23462
+2024-08-12 19:59:51,323 P328379 INFO Hit level=0.99
+2024-08-12 19:59:51,325 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-2-3/score_machine-2-3.hdf5
+2024-08-12 19:59:51,326 P328379 INFO Searching for the best threshod..
+2024-08-12 19:59:53,057 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:59:53,057 P328379 INFO [POT] Train score max: 0.08960004044446418, min: 0.02532913812399855
+2024-08-12 19:59:53,057 P328379 INFO [POT] Test score max: 0.08045828787866353, min: 0.02488382929826976
+2024-08-12 19:59:53,057 P328379 INFO n_init: 23688, level: 0.99, level*n_init: 23451
+2024-08-12 19:59:53,063 P328379 INFO Hit level=0.99
+2024-08-12 19:59:53,065 P328379 INFO Searching for the best threshod..
+2024-08-12 19:59:54,595 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:59:54,595 P328379 INFO [POT] Train score max: 0.08960004044446418, min: 0.02532913812399855
+2024-08-12 19:59:54,595 P328379 INFO [POT] Test score max: 0.08045828787866353, min: 0.02488382929826976
+2024-08-12 19:59:54,596 P328379 INFO n_init: 23688, level: 0.99, level*n_init: 23451
+2024-08-12 19:59:54,602 P328379 INFO Hit level=0.99
+2024-08-12 19:59:54,604 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-2-4/score_machine-2-4.hdf5
+2024-08-12 19:59:54,605 P328379 INFO Searching for the best threshod..
+2024-08-12 19:59:56,057 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:59:56,057 P328379 INFO [POT] Train score max: 0.05475135649422392, min: 0.016275815218651894
+2024-08-12 19:59:56,057 P328379 INFO [POT] Test score max: 0.07340816079862778, min: 0.016088516702475974
+2024-08-12 19:59:56,057 P328379 INFO n_init: 23689, level: 0.99, level*n_init: 23452
+2024-08-12 19:59:56,063 P328379 INFO Hit level=0.99
+2024-08-12 19:59:56,065 P328379 INFO Searching for the best threshod..
+2024-08-12 19:59:57,301 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:59:57,301 P328379 INFO [POT] Train score max: 0.05475135649422392, min: 0.016275815218651894
+2024-08-12 19:59:57,301 P328379 INFO [POT] Test score max: 0.07340816079862778, min: 0.016088516702475974
+2024-08-12 19:59:57,301 P328379 INFO n_init: 23689, level: 0.99, level*n_init: 23452
+2024-08-12 19:59:57,307 P328379 INFO Hit level=0.99
+2024-08-12 19:59:57,309 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-2-5/score_machine-2-5.hdf5
+2024-08-12 19:59:57,310 P328379 INFO Searching for the best threshod..
+2024-08-12 19:59:58,880 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:59:58,880 P328379 INFO [POT] Train score max: 0.053680163967196194, min: 0.021641491476750256
+2024-08-12 19:59:58,880 P328379 INFO [POT] Test score max: 0.07030365703330084, min: 0.022691627061476993
+2024-08-12 19:59:58,880 P328379 INFO n_init: 23688, level: 0.99, level*n_init: 23451
+2024-08-12 19:59:58,885 P328379 INFO Hit level=0.99
+2024-08-12 19:59:58,888 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:00,212 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:00,212 P328379 INFO [POT] Train score max: 0.053680163967196194, min: 0.021641491476750256
+2024-08-12 20:00:00,212 P328379 INFO [POT] Test score max: 0.07030365703330084, min: 0.022691627061476993
+2024-08-12 20:00:00,213 P328379 INFO n_init: 23688, level: 0.99, level*n_init: 23451
+2024-08-12 20:00:00,218 P328379 INFO Hit level=0.99
+2024-08-12 20:00:00,220 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-2-6/score_machine-2-6.hdf5
+2024-08-12 20:00:00,221 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:01,917 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:01,918 P328379 INFO [POT] Train score max: 0.048958161419798925, min: 0.01666876197667382
+2024-08-12 20:00:01,918 P328379 INFO [POT] Test score max: 0.06680116669076436, min: 0.017256956918347565
+2024-08-12 20:00:01,918 P328379 INFO n_init: 28743, level: 0.99, level*n_init: 28455
+2024-08-12 20:00:01,930 P328379 INFO Hit level=0.99
+2024-08-12 20:00:01,933 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:03,413 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:03,413 P328379 INFO [POT] Train score max: 0.048958161419798925, min: 0.01666876197667382
+2024-08-12 20:00:03,413 P328379 INFO [POT] Test score max: 0.06680116669076436, min: 0.017256956918347565
+2024-08-12 20:00:03,413 P328379 INFO n_init: 28743, level: 0.99, level*n_init: 28455
+2024-08-12 20:00:03,419 P328379 INFO Hit level=0.99
+2024-08-12 20:00:03,422 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-2-7/score_machine-2-7.hdf5
+2024-08-12 20:00:03,422 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:05,117 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:05,117 P328379 INFO [POT] Train score max: 0.05221139299903162, min: 0.0162853940506864
+2024-08-12 20:00:05,117 P328379 INFO [POT] Test score max: 0.07012988428752646, min: 0.01674772669895473
+2024-08-12 20:00:05,118 P328379 INFO n_init: 23696, level: 0.99, level*n_init: 23459
+2024-08-12 20:00:05,123 P328379 INFO Hit level=0.99
+2024-08-12 20:00:05,126 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:06,585 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:06,585 P328379 INFO [POT] Train score max: 0.05221139299903162, min: 0.0162853940506864
+2024-08-12 20:00:06,585 P328379 INFO [POT] Test score max: 0.07012988428752646, min: 0.01674772669895473
+2024-08-12 20:00:06,585 P328379 INFO n_init: 23696, level: 0.99, level*n_init: 23459
+2024-08-12 20:00:06,591 P328379 INFO Hit level=0.99
+2024-08-12 20:00:06,594 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-2-8/score_machine-2-8.hdf5
+2024-08-12 20:00:06,594 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:07,964 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:07,964 P328379 INFO [POT] Train score max: 0.043414341699200235, min: 0.015731632602880956
+2024-08-12 20:00:07,964 P328379 INFO [POT] Test score max: 0.07418387272211546, min: 0.01606874071245972
+2024-08-12 20:00:07,965 P328379 INFO n_init: 23702, level: 0.99, level*n_init: 23464
+2024-08-12 20:00:07,973 P328379 INFO Hit level=0.99
+2024-08-12 20:00:07,975 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:09,152 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:09,152 P328379 INFO [POT] Train score max: 0.043414341699200235, min: 0.015731632602880956
+2024-08-12 20:00:09,152 P328379 INFO [POT] Test score max: 0.07418387272211546, min: 0.01606874071245972
+2024-08-12 20:00:09,152 P328379 INFO n_init: 23702, level: 0.99, level*n_init: 23464
+2024-08-12 20:00:09,160 P328379 INFO Hit level=0.99
+2024-08-12 20:00:09,163 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-2-9/score_machine-2-9.hdf5
+2024-08-12 20:00:09,163 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:10,842 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:10,842 P328379 INFO [POT] Train score max: 0.05670167964932608, min: 0.020329384219965406
+2024-08-12 20:00:10,842 P328379 INFO [POT] Test score max: 0.08336343720571156, min: 0.02100422380712181
+2024-08-12 20:00:10,842 P328379 INFO n_init: 28722, level: 0.99, level*n_init: 28434
+2024-08-12 20:00:10,847 P328379 INFO Hit level=0.99
+2024-08-12 20:00:10,850 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:12,315 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:12,315 P328379 INFO [POT] Train score max: 0.05670167964932608, min: 0.020329384219965406
+2024-08-12 20:00:12,315 P328379 INFO [POT] Test score max: 0.08336343720571156, min: 0.02100422380712181
+2024-08-12 20:00:12,316 P328379 INFO n_init: 28722, level: 0.99, level*n_init: 28434
+2024-08-12 20:00:12,320 P328379 INFO Hit level=0.99
+2024-08-12 20:00:12,323 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-3-1/score_machine-3-1.hdf5
+2024-08-12 20:00:12,324 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:13,880 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:13,880 P328379 INFO [POT] Train score max: 0.044976134815749476, min: 0.01687158621775635
+2024-08-12 20:00:13,880 P328379 INFO [POT] Test score max: 0.07355919309588865, min: 0.01687902505725212
+2024-08-12 20:00:13,880 P328379 INFO n_init: 28700, level: 0.99, level*n_init: 28413
+2024-08-12 20:00:13,887 P328379 INFO Hit level=0.99
+2024-08-12 20:00:13,889 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:15,187 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:15,187 P328379 INFO [POT] Train score max: 0.044976134815749476, min: 0.01687158621775635
+2024-08-12 20:00:15,187 P328379 INFO [POT] Test score max: 0.07355919309588865, min: 0.01687902505725212
+2024-08-12 20:00:15,187 P328379 INFO n_init: 28700, level: 0.99, level*n_init: 28413
+2024-08-12 20:00:15,193 P328379 INFO Hit level=0.99
+2024-08-12 20:00:15,196 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-3-2/score_machine-3-2.hdf5
+2024-08-12 20:00:15,197 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:16,729 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:16,729 P328379 INFO [POT] Train score max: 0.05187909498955297, min: 0.019377368970388772
+2024-08-12 20:00:16,729 P328379 INFO [POT] Test score max: 0.05351686739824858, min: 0.019753226877281663
+2024-08-12 20:00:16,729 P328379 INFO n_init: 23702, level: 0.99, level*n_init: 23464
+2024-08-12 20:00:16,735 P328379 INFO Hit level=0.99
+2024-08-12 20:00:16,737 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:18,092 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:18,092 P328379 INFO [POT] Train score max: 0.05187909498955297, min: 0.019377368970388772
+2024-08-12 20:00:18,092 P328379 INFO [POT] Test score max: 0.05351686739824858, min: 0.019753226877281663
+2024-08-12 20:00:18,092 P328379 INFO n_init: 23702, level: 0.99, level*n_init: 23464
+2024-08-12 20:00:18,103 P328379 INFO Hit level=0.99
+2024-08-12 20:00:18,106 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-3-3/score_machine-3-3.hdf5
+2024-08-12 20:00:18,106 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:19,713 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:19,713 P328379 INFO [POT] Train score max: 0.07080243507401887, min: 0.017320293961272947
+2024-08-12 20:00:19,713 P328379 INFO [POT] Test score max: 0.07133998305975217, min: 0.016945364363417717
+2024-08-12 20:00:19,713 P328379 INFO n_init: 23703, level: 0.99, level*n_init: 23465
+2024-08-12 20:00:19,719 P328379 INFO Hit level=0.99
+2024-08-12 20:00:19,721 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:21,128 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:21,128 P328379 INFO [POT] Train score max: 0.07080243507401887, min: 0.017320293961272947
+2024-08-12 20:00:21,128 P328379 INFO [POT] Test score max: 0.07133998305975217, min: 0.016945364363417717
+2024-08-12 20:00:21,128 P328379 INFO n_init: 23703, level: 0.99, level*n_init: 23465
+2024-08-12 20:00:21,134 P328379 INFO Hit level=0.99
+2024-08-12 20:00:21,136 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-3-4/score_machine-3-4.hdf5
+2024-08-12 20:00:21,137 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:22,606 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:22,606 P328379 INFO [POT] Train score max: 0.058933992172528614, min: 0.016740479824118
+2024-08-12 20:00:22,606 P328379 INFO [POT] Test score max: 0.07223177607761797, min: 0.01637808569349398
+2024-08-12 20:00:22,606 P328379 INFO n_init: 23687, level: 0.99, level*n_init: 23450
+2024-08-12 20:00:22,612 P328379 INFO Hit level=0.99
+2024-08-12 20:00:22,615 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:23,872 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:23,872 P328379 INFO [POT] Train score max: 0.058933992172528614, min: 0.016740479824118
+2024-08-12 20:00:23,872 P328379 INFO [POT] Test score max: 0.07223177607761797, min: 0.01637808569349398
+2024-08-12 20:00:23,873 P328379 INFO n_init: 23687, level: 0.99, level*n_init: 23450
+2024-08-12 20:00:23,887 P328379 INFO Hit level=0.99
+2024-08-12 20:00:23,889 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-3-5/score_machine-3-5.hdf5
+2024-08-12 20:00:23,890 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:25,433 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:25,433 P328379 INFO [POT] Train score max: 0.050204749246050964, min: 0.017344643547311706
+2024-08-12 20:00:25,433 P328379 INFO [POT] Test score max: 0.07817235284744042, min: 0.017739427707621762
+2024-08-12 20:00:25,433 P328379 INFO n_init: 23690, level: 0.99, level*n_init: 23453
+2024-08-12 20:00:25,437 P328379 INFO Hit level=0.99
+2024-08-12 20:00:25,440 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:26,791 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:26,791 P328379 INFO [POT] Train score max: 0.050204749246050964, min: 0.017344643547311706
+2024-08-12 20:00:26,791 P328379 INFO [POT] Test score max: 0.07817235284744042, min: 0.017739427707621762
+2024-08-12 20:00:26,792 P328379 INFO n_init: 23690, level: 0.99, level*n_init: 23453
+2024-08-12 20:00:26,796 P328379 INFO Hit level=0.99
+2024-08-12 20:00:26,798 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-3-6/score_machine-3-6.hdf5
+2024-08-12 20:00:26,799 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:28,416 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:28,416 P328379 INFO [POT] Train score max: 0.05430249225407626, min: 0.0179210694406752
+2024-08-12 20:00:28,416 P328379 INFO [POT] Test score max: 0.07525934656025479, min: 0.018445933449048223
+2024-08-12 20:00:28,416 P328379 INFO n_init: 28726, level: 0.99, level*n_init: 28438
+2024-08-12 20:00:28,422 P328379 INFO Hit level=0.99
+2024-08-12 20:00:28,425 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:29,808 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:29,809 P328379 INFO [POT] Train score max: 0.05430249225407626, min: 0.0179210694406752
+2024-08-12 20:00:29,809 P328379 INFO [POT] Test score max: 0.07525934656025479, min: 0.018445933449048223
+2024-08-12 20:00:29,809 P328379 INFO n_init: 28726, level: 0.99, level*n_init: 28438
+2024-08-12 20:00:29,815 P328379 INFO Hit level=0.99
+2024-08-12 20:00:29,818 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-3-7/score_machine-3-7.hdf5
+2024-08-12 20:00:29,818 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:31,546 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:31,546 P328379 INFO [POT] Train score max: 0.05160776414810784, min: 0.017529737655560554
+2024-08-12 20:00:31,546 P328379 INFO [POT] Test score max: 0.0752574955213355, min: 0.017833056597884797
+2024-08-12 20:00:31,546 P328379 INFO n_init: 28705, level: 0.99, level*n_init: 28417
+2024-08-12 20:00:31,552 P328379 INFO Hit level=0.99
+2024-08-12 20:00:31,555 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:33,026 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:33,026 P328379 INFO [POT] Train score max: 0.05160776414810784, min: 0.017529737655560554
+2024-08-12 20:00:33,026 P328379 INFO [POT] Test score max: 0.0752574955213355, min: 0.017833056597884797
+2024-08-12 20:00:33,026 P328379 INFO n_init: 28705, level: 0.99, level*n_init: 28417
+2024-08-12 20:00:33,033 P328379 INFO Hit level=0.99
+2024-08-12 20:00:33,035 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-3-8/score_machine-3-8.hdf5
+2024-08-12 20:00:33,036 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:34,771 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:34,771 P328379 INFO [POT] Train score max: 0.06054220843001155, min: 0.01956334524302048
+2024-08-12 20:00:34,771 P328379 INFO [POT] Test score max: 0.07734976285562911, min: 0.020547753839195267
+2024-08-12 20:00:34,772 P328379 INFO n_init: 28703, level: 0.99, level*n_init: 28415
+2024-08-12 20:00:34,777 P328379 INFO Hit level=0.99
+2024-08-12 20:00:34,780 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:36,450 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:36,450 P328379 INFO [POT] Train score max: 0.06054220843001155, min: 0.01956334524302048
+2024-08-12 20:00:36,450 P328379 INFO [POT] Test score max: 0.07734976285562911, min: 0.020547753839195267
+2024-08-12 20:00:36,451 P328379 INFO n_init: 28703, level: 0.99, level*n_init: 28415
+2024-08-12 20:00:36,457 P328379 INFO Hit level=0.99
+2024-08-12 20:00:36,459 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-3-9/score_machine-3-9.hdf5
+2024-08-12 20:00:36,460 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:38,089 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:38,090 P328379 INFO [POT] Train score max: 0.05640531989410112, min: 0.017333933289832803
+2024-08-12 20:00:38,090 P328379 INFO [POT] Test score max: 0.07440379744895434, min: 0.017863927884161662
+2024-08-12 20:00:38,090 P328379 INFO n_init: 28713, level: 0.99, level*n_init: 28425
+2024-08-12 20:00:38,096 P328379 INFO Hit level=0.99
+2024-08-12 20:00:38,099 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:39,481 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:39,481 P328379 INFO [POT] Train score max: 0.05640531989410112, min: 0.017333933289832803
+2024-08-12 20:00:39,481 P328379 INFO [POT] Test score max: 0.07440379744895434, min: 0.017863927884161662
+2024-08-12 20:00:39,481 P328379 INFO n_init: 28713, level: 0.99, level*n_init: 28425
+2024-08-12 20:00:39,487 P328379 INFO Hit level=0.99
+2024-08-12 20:00:39,490 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-3-10/score_machine-3-10.hdf5
+2024-08-12 20:00:39,491 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:40,875 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:40,875 P328379 INFO [POT] Train score max: 0.07661971993565685, min: 0.023082755223679863
+2024-08-12 20:00:40,875 P328379 INFO [POT] Test score max: 0.06403688393240278, min: 0.02447733416937408
+2024-08-12 20:00:40,875 P328379 INFO n_init: 23692, level: 0.99, level*n_init: 23455
+2024-08-12 20:00:40,882 P328379 INFO Hit level=0.99
+2024-08-12 20:00:40,884 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:42,045 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:42,045 P328379 INFO [POT] Train score max: 0.07661971993565685, min: 0.023082755223679863
+2024-08-12 20:00:42,045 P328379 INFO [POT] Test score max: 0.06403688393240278, min: 0.02447733416937408
+2024-08-12 20:00:42,046 P328379 INFO n_init: 23692, level: 0.99, level*n_init: 23455
+2024-08-12 20:00:42,058 P328379 INFO Hit level=0.99
+2024-08-12 20:00:42,060 P328379 INFO Loading hdf5 from ./benchmark_exp_details/SMD/LODA/loda_SMD/machine-3-11/score_machine-3-11.hdf5
+2024-08-12 20:00:42,061 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:43,690 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:43,690 P328379 INFO [POT] Train score max: 0.047596561936686224, min: 0.016612535334278488
+2024-08-12 20:00:43,690 P328379 INFO [POT] Test score max: 0.06836688321244216, min: 0.018114800655284514
+2024-08-12 20:00:43,690 P328379 INFO n_init: 28695, level: 0.99, level*n_init: 28408
+2024-08-12 20:00:43,697 P328379 INFO Hit level=0.99
+2024-08-12 20:00:43,699 P328379 INFO Searching for the best threshod..
+2024-08-12 20:00:45,116 P328379 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 20:00:45,116 P328379 INFO [POT] Train score max: 0.047596561936686224, min: 0.016612535334278488
+2024-08-12 20:00:45,116 P328379 INFO [POT] Test score max: 0.06836688321244216, min: 0.018114800655284514
+2024-08-12 20:00:45,116 P328379 INFO n_init: 28695, level: 0.99, level*n_init: 28408
+2024-08-12 20:00:45,122 P328379 INFO Hit level=0.99
+2024-08-12 20:00:45,127 P328379 INFO Pred pos 9855/708420, Label pos 29444.0/708420
+2024-08-12 20:00:46,998 P328379 INFO Pred pos 100824/708420, Label pos 29444.0/708420
+2024-08-12 20:00:48,875 P328379 INFO Pred pos 86251/708420, Label pos 29444.0/708420
+2024-08-12 20:00:50,674 P328379 INFO Pred pos 100824/708420, Label pos 29444.0/708420
+2024-08-12 20:00:52,470 P328379 INFO {
+    "best": "{'length': 708420, 'f1': 0.29444660529841393, 'pc': 0.578487977177014, 'rc': 0.19748176832732375, 'delay': 0.1105239563989832}",
+    "best_adjusted": "{'length': 708420, 'f1_adjusted': 0.8616717947065741, 'pc_adjusted': 0.9083344654258932, 'rc_adjusted': 0.8195691477951766, 'delay': 0.17960771693498676}",
+    "dataset_id": "SMD",
+    "exp_id": "loda_SMD",
+    "model_id": "LODA",
+    "nb_epoch": "28",
+    "nb_eval_entity": "28",
+    "nb_total_entity": "28",
+    "pot": "{'length': 708420, 'f1': 0.18750575736174654, 'pc': 0.4147873930172531, 'rc': 0.12113187336348488, 'delay': 0.10802617591966274}",
+    "pot_adjusted": "{'length': 708420, 'f1_adjusted': 0.3663486220758464, 'pc_adjusted': 0.8991305529140062, 'rc_adjusted': 0.23003866707216405, 'delay': 0.10802617591966274}",
+    "test_time": "3.2835533618927",
+    "train_time": "4.4895713329315186",
+    "uptime": "20240812-195910"
+}
+2024-08-12 20:00:52,470 P328379 INFO Evaluated 28/28 entities.
+2024-08-12 20:00:52,470 P328379 INFO File ./benchmark_results/SMD/bench_results.csv exists, loading directly.
+2024-08-12 20:00:52,474 P328379 INFO Appended exp results to ./benchmark_results/SMD/bench_results.csv.

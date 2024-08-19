@@ -1,0 +1,787 @@
+2024-08-14 22:13:12,380 P386173 INFO Using device: cuda: 0
+2024-08-14 22:13:12,380 P386173 INFO {
+    "batch_size": "128",
+    "benchmark_dir": "./benchmark_results",
+    "data_root": "../data/F8Stuck/",
+    "dataset": "F8Stuck",
+    "dataset_id": "F8Stuck",
+    "device": "0",
+    "dim": "4",
+    "entities": "['F8Stuck']",
+    "eval": "{'metrics': ['f1', 'delay'], 'pot_params': {'q': 0.01, 'level': [0.99, 0.98, 0.97, 0.9, 0.8], 'dynamic': False}, 'best_params': {'target_metric': 'f1', 'target_direction': 'max'}, 'thresholding': ['best', 'pot'], 'point_adjustment': [True, False]}",
+    "exp_id": "anomaly_transformer_F8Stuck",
+    "k": "3",
+    "l2_regularizer": "0.1",
+    "lr": "0.0001",
+    "model_id": "anomaly_transformer",
+    "model_root": "./benchmark_exp_details/F8Stuck/anomaly_transformer/anomaly_transformer_F8Stuck",
+    "nb_epoch": "10",
+    "normalize": "minmax",
+    "nrows": "None",
+    "num_workers": "1",
+    "stride": "1",
+    "test_label_postfix": "test_label.pkl",
+    "test_postfix": "test.pkl",
+    "train_postfix": "train.pkl",
+    "uptime": "20240814-221312",
+    "valid_ratio": "0",
+    "window_size": "100"
+}
+2024-08-14 22:13:12,380 P386173 INFO Loading data from ../data/F8Stuck/
+2024-08-14 22:13:12,411 P386173 INFO Loading 1 entities done.
+2024-08-14 22:13:12,411 P386173 INFO Train/Valid/Test: 877015/0/237006 lines.
+2024-08-14 22:13:12,411 P386173 INFO Normalizing data with minmax
+2024-08-14 22:13:12,433 P386173 INFO Generating sliding windows (size 100).
+2024-08-14 22:13:13,295 P386173 INFO Windows for train #: (876915, 100, 4)
+2024-08-14 22:13:13,606 P386173 INFO Windows for test #: (876915, 100, 4)
+2024-08-14 22:13:13,606 P386173 INFO Fitting dataset: F8Stuck
+2024-08-14 22:13:14,603 P386173 INFO ======================TRAIN MODE======================
+2024-08-14 22:13:23,181 P386173 INFO 	speed: 0.0858s/iter; left time: 5868.1521s
+2024-08-14 22:13:31,877 P386173 INFO 	speed: 0.0870s/iter; left time: 5940.1510s
+2024-08-14 22:13:40,616 P386173 INFO 	speed: 0.0874s/iter; left time: 5960.6936s
+2024-08-14 22:13:49,319 P386173 INFO 	speed: 0.0870s/iter; left time: 5928.0174s
+2024-08-14 22:13:58,139 P386173 INFO 	speed: 0.0882s/iter; left time: 5998.2608s
+2024-08-14 22:14:06,954 P386173 INFO 	speed: 0.0881s/iter; left time: 5986.1636s
+2024-08-14 22:14:15,790 P386173 INFO 	speed: 0.0884s/iter; left time: 5992.0163s
+2024-08-14 22:14:24,641 P386173 INFO 	speed: 0.0885s/iter; left time: 5992.5048s
+2024-08-14 22:14:33,484 P386173 INFO 	speed: 0.0884s/iter; left time: 5979.0062s
+2024-08-14 22:14:42,335 P386173 INFO 	speed: 0.0885s/iter; left time: 5975.2557s
+2024-08-14 22:14:51,181 P386173 INFO 	speed: 0.0885s/iter; left time: 5963.1799s
+2024-08-14 22:15:00,033 P386173 INFO 	speed: 0.0885s/iter; left time: 5958.0961s
+2024-08-14 22:15:08,878 P386173 INFO 	speed: 0.0885s/iter; left time: 5945.0625s
+2024-08-14 22:15:17,761 P386173 INFO 	speed: 0.0888s/iter; left time: 5961.0236s
+2024-08-14 22:15:26,614 P386173 INFO 	speed: 0.0885s/iter; left time: 5932.3015s
+2024-08-14 22:15:35,289 P386173 INFO 	speed: 0.0868s/iter; left time: 5804.5402s
+2024-08-14 22:15:44,190 P386173 INFO 	speed: 0.0890s/iter; left time: 5946.7251s
+2024-08-14 22:15:52,738 P386173 INFO 	speed: 0.0855s/iter; left time: 5702.4759s
+2024-08-14 22:16:01,589 P386173 INFO 	speed: 0.0885s/iter; left time: 5895.3907s
+2024-08-14 22:16:10,459 P386173 INFO 	speed: 0.0887s/iter; left time: 5899.4788s
+2024-08-14 22:16:19,321 P386173 INFO 	speed: 0.0886s/iter; left time: 5885.1503s
+2024-08-14 22:16:27,986 P386173 INFO 	speed: 0.0867s/iter; left time: 5746.3381s
+2024-08-14 22:16:36,631 P386173 INFO 	speed: 0.0864s/iter; left time: 5723.3414s
+2024-08-14 22:16:45,263 P386173 INFO 	speed: 0.0863s/iter; left time: 5706.5507s
+2024-08-14 22:16:53,980 P386173 INFO 	speed: 0.0872s/iter; left time: 5754.6565s
+2024-08-14 22:17:02,572 P386173 INFO 	speed: 0.0859s/iter; left time: 5662.4546s
+2024-08-14 22:17:11,017 P386173 INFO 	speed: 0.0845s/iter; left time: 5557.7580s
+2024-08-14 22:17:19,625 P386173 INFO 	speed: 0.0861s/iter; left time: 5656.6512s
+2024-08-14 22:17:28,521 P386173 INFO 	speed: 0.0890s/iter; left time: 5836.2434s
+2024-08-14 22:17:37,428 P386173 INFO 	speed: 0.0891s/iter; left time: 5834.9975s
+2024-08-14 22:17:46,293 P386173 INFO 	speed: 0.0887s/iter; left time: 5798.8748s
+2024-08-14 22:17:55,150 P386173 INFO 	speed: 0.0886s/iter; left time: 5784.5860s
+2024-08-14 22:18:04,035 P386173 INFO 	speed: 0.0888s/iter; left time: 5793.9338s
+2024-08-14 22:18:12,866 P386173 INFO 	speed: 0.0883s/iter; left time: 5749.5437s
+2024-08-14 22:18:21,713 P386173 INFO 	speed: 0.0885s/iter; left time: 5751.3205s
+2024-08-14 22:18:30,452 P386173 INFO 	speed: 0.0874s/iter; left time: 5672.5053s
+2024-08-14 22:18:38,960 P386173 INFO 	speed: 0.0851s/iter; left time: 5514.2882s
+2024-08-14 22:18:47,815 P386173 INFO 	speed: 0.0885s/iter; left time: 5729.5527s
+2024-08-14 22:18:56,656 P386173 INFO 	speed: 0.0884s/iter; left time: 5712.3599s
+2024-08-14 22:19:05,478 P386173 INFO 	speed: 0.0882s/iter; left time: 5691.4516s
+2024-08-14 22:19:14,316 P386173 INFO 	speed: 0.0884s/iter; left time: 5692.1041s
+2024-08-14 22:19:23,166 P386173 INFO 	speed: 0.0885s/iter; left time: 5691.4753s
+2024-08-14 22:19:32,021 P386173 INFO 	speed: 0.0886s/iter; left time: 5685.9102s
+2024-08-14 22:19:40,873 P386173 INFO 	speed: 0.0885s/iter; left time: 5675.0400s
+2024-08-14 22:19:49,713 P386173 INFO 	speed: 0.0884s/iter; left time: 5658.2526s
+2024-08-14 22:19:58,538 P386173 INFO 	speed: 0.0882s/iter; left time: 5640.0349s
+2024-08-14 22:20:07,361 P386173 INFO 	speed: 0.0882s/iter; left time: 5630.2738s
+2024-08-14 22:20:16,100 P386173 INFO 	speed: 0.0874s/iter; left time: 5567.1803s
+2024-08-14 22:20:24,869 P386173 INFO 	speed: 0.0877s/iter; left time: 5578.3460s
+2024-08-14 22:20:33,705 P386173 INFO 	speed: 0.0884s/iter; left time: 5611.8509s
+2024-08-14 22:20:42,543 P386173 INFO 	speed: 0.0884s/iter; left time: 5603.6481s
+2024-08-14 22:20:51,349 P386173 INFO 	speed: 0.0881s/iter; left time: 5575.6098s
+2024-08-14 22:21:00,170 P386173 INFO 	speed: 0.0882s/iter; left time: 5575.6403s
+2024-08-14 22:21:08,992 P386173 INFO 	speed: 0.0882s/iter; left time: 5567.3164s
+2024-08-14 22:21:17,816 P386173 INFO 	speed: 0.0882s/iter; left time: 5560.3631s
+2024-08-14 22:21:26,622 P386173 INFO 	speed: 0.0881s/iter; left time: 5539.4351s
+2024-08-14 22:21:35,437 P386173 INFO 	speed: 0.0882s/iter; left time: 5536.9308s
+2024-08-14 22:21:44,265 P386173 INFO 	speed: 0.0883s/iter; left time: 5536.1911s
+2024-08-14 22:21:53,084 P386173 INFO 	speed: 0.0882s/iter; left time: 5521.5547s
+2024-08-14 22:22:01,918 P386173 INFO 	speed: 0.0883s/iter; left time: 5522.0215s
+2024-08-14 22:22:10,727 P386173 INFO 	speed: 0.0881s/iter; left time: 5497.5895s
+2024-08-14 22:22:19,550 P386173 INFO 	speed: 0.0882s/iter; left time: 5497.3798s
+2024-08-14 22:22:28,380 P386173 INFO 	speed: 0.0883s/iter; left time: 5493.0881s
+2024-08-14 22:22:37,212 P386173 INFO 	speed: 0.0883s/iter; left time: 5485.9246s
+2024-08-14 22:22:46,035 P386173 INFO 	speed: 0.0882s/iter; left time: 5470.7308s
+2024-08-14 22:22:55,009 P386173 INFO 	speed: 0.0897s/iter; left time: 5556.2812s
+2024-08-14 22:23:03,891 P386173 INFO 	speed: 0.0888s/iter; left time: 5489.8256s
+2024-08-14 22:23:12,768 P386173 INFO 	speed: 0.0888s/iter; left time: 5477.9303s
+2024-08-14 22:23:17,420 P386173 INFO Epoch: 1 cost time: 602.8172945976257
+2024-08-14 22:23:17,454 P386173 INFO Epoch: 1, Steps: 6851 | Train Loss: -47.9114756 Vali Loss: 0.0000000 
+2024-08-14 22:23:17,455 P386173 INFO Updating learning rate to 0.0001
+2024-08-14 22:23:26,176 P386173 INFO 	speed: 0.1341s/iter; left time: 8253.9390s
+2024-08-14 22:23:35,109 P386173 INFO 	speed: 0.0893s/iter; left time: 5490.0459s
+2024-08-14 22:23:43,989 P386173 INFO 	speed: 0.0888s/iter; left time: 5448.5407s
+2024-08-14 22:23:52,868 P386173 INFO 	speed: 0.0888s/iter; left time: 5439.4880s
+2024-08-14 22:24:01,743 P386173 INFO 	speed: 0.0887s/iter; left time: 5427.6646s
+2024-08-14 22:24:10,636 P386173 INFO 	speed: 0.0889s/iter; left time: 5429.8599s
+2024-08-14 22:24:19,535 P386173 INFO 	speed: 0.0890s/iter; left time: 5424.7362s
+2024-08-14 22:24:28,458 P386173 INFO 	speed: 0.0892s/iter; left time: 5430.4000s
+2024-08-14 22:24:37,341 P386173 INFO 	speed: 0.0888s/iter; left time: 5397.3161s
+2024-08-14 22:24:46,212 P386173 INFO 	speed: 0.0887s/iter; left time: 5381.2824s
+2024-08-14 22:24:54,970 P386173 INFO 	speed: 0.0876s/iter; left time: 5303.8198s
+2024-08-14 22:25:03,799 P386173 INFO 	speed: 0.0883s/iter; left time: 5337.5070s
+2024-08-14 22:25:12,639 P386173 INFO 	speed: 0.0884s/iter; left time: 5336.1624s
+2024-08-14 22:25:21,478 P386173 INFO 	speed: 0.0884s/iter; left time: 5325.9159s
+2024-08-14 22:25:30,317 P386173 INFO 	speed: 0.0884s/iter; left time: 5317.5120s
+2024-08-14 22:25:39,236 P386173 INFO 	speed: 0.0892s/iter; left time: 5356.7737s
+2024-08-14 22:25:48,136 P386173 INFO 	speed: 0.0890s/iter; left time: 5336.2023s
+2024-08-14 22:25:56,826 P386173 INFO 	speed: 0.0869s/iter; left time: 5201.5976s
+2024-08-14 22:26:05,338 P386173 INFO 	speed: 0.0851s/iter; left time: 5086.6731s
+2024-08-14 22:26:13,964 P386173 INFO 	speed: 0.0863s/iter; left time: 5146.6893s
+2024-08-14 22:26:22,828 P386173 INFO 	speed: 0.0886s/iter; left time: 5278.8855s
+2024-08-14 22:26:31,705 P386173 INFO 	speed: 0.0888s/iter; left time: 5278.2621s
+2024-08-14 22:26:40,551 P386173 INFO 	speed: 0.0885s/iter; left time: 5251.0166s
+2024-08-14 22:26:49,320 P386173 INFO 	speed: 0.0877s/iter; left time: 5196.1848s
+2024-08-14 22:26:58,126 P386173 INFO 	speed: 0.0881s/iter; left time: 5209.9345s
+2024-08-14 22:27:06,827 P386173 INFO 	speed: 0.0870s/iter; left time: 5138.3138s
+2024-08-14 22:27:15,316 P386173 INFO 	speed: 0.0849s/iter; left time: 5005.2235s
+2024-08-14 22:27:23,812 P386173 INFO 	speed: 0.0850s/iter; left time: 5000.6283s
+2024-08-14 22:27:32,688 P386173 INFO 	speed: 0.0888s/iter; left time: 5215.7585s
+2024-08-14 22:27:41,558 P386173 INFO 	speed: 0.0887s/iter; left time: 5203.1106s
+2024-08-14 22:27:50,289 P386173 INFO 	speed: 0.0873s/iter; left time: 5112.2803s
+2024-08-14 22:27:59,214 P386173 INFO 	speed: 0.0893s/iter; left time: 5217.9409s
+2024-08-14 22:28:08,140 P386173 INFO 	speed: 0.0893s/iter; left time: 5208.9769s
+2024-08-14 22:28:16,871 P386173 INFO 	speed: 0.0873s/iter; left time: 5086.2268s
+2024-08-14 22:28:25,761 P386173 INFO 	speed: 0.0889s/iter; left time: 5170.6502s
+2024-08-14 22:28:34,582 P386173 INFO 	speed: 0.0882s/iter; left time: 5121.5158s
+2024-08-14 22:28:43,490 P386173 INFO 	speed: 0.0891s/iter; left time: 5162.7635s
+2024-08-14 22:28:52,380 P386173 INFO 	speed: 0.0889s/iter; left time: 5143.7543s
+2024-08-14 22:29:01,282 P386173 INFO 	speed: 0.0890s/iter; left time: 5141.7792s
+2024-08-14 22:29:09,956 P386173 INFO 	speed: 0.0867s/iter; left time: 5001.4108s
+2024-08-14 22:29:18,995 P386173 INFO 	speed: 0.0904s/iter; left time: 5202.5943s
+2024-08-14 22:29:27,863 P386173 INFO 	speed: 0.0887s/iter; left time: 5095.5475s
+2024-08-14 22:29:36,758 P386173 INFO 	speed: 0.0889s/iter; left time: 5102.0274s
+2024-08-14 22:29:45,650 P386173 INFO 	speed: 0.0889s/iter; left time: 5091.4308s
+2024-08-14 22:29:54,571 P386173 INFO 	speed: 0.0892s/iter; left time: 5098.9356s
+2024-08-14 22:30:03,470 P386173 INFO 	speed: 0.0890s/iter; left time: 5077.9610s
+2024-08-14 22:30:12,330 P386173 INFO 	speed: 0.0886s/iter; left time: 5046.3949s
+2024-08-14 22:30:21,234 P386173 INFO 	speed: 0.0890s/iter; left time: 5062.8379s
+2024-08-14 22:30:30,125 P386173 INFO 	speed: 0.0889s/iter; left time: 5046.4178s
+2024-08-14 22:30:38,841 P386173 INFO 	speed: 0.0872s/iter; left time: 4938.1713s
+2024-08-14 22:30:47,558 P386173 INFO 	speed: 0.0872s/iter; left time: 4930.3221s
+2024-08-14 22:30:56,379 P386173 INFO 	speed: 0.0882s/iter; left time: 4980.6771s
+2024-08-14 22:31:05,037 P386173 INFO 	speed: 0.0866s/iter; left time: 4879.4228s
+2024-08-14 22:31:13,504 P386173 INFO 	speed: 0.0847s/iter; left time: 4763.3981s
+2024-08-14 22:31:21,961 P386173 INFO 	speed: 0.0846s/iter; left time: 4749.5407s
+2024-08-14 22:31:30,424 P386173 INFO 	speed: 0.0846s/iter; left time: 4744.1020s
+2024-08-14 22:31:39,010 P386173 INFO 	speed: 0.0859s/iter; left time: 4804.6258s
+2024-08-14 22:31:47,892 P386173 INFO 	speed: 0.0888s/iter; left time: 4961.4572s
+2024-08-14 22:31:56,698 P386173 INFO 	speed: 0.0881s/iter; left time: 4910.0657s
+2024-08-14 22:32:05,567 P386173 INFO 	speed: 0.0887s/iter; left time: 4936.2147s
+2024-08-14 22:32:14,437 P386173 INFO 	speed: 0.0887s/iter; left time: 4927.9740s
+2024-08-14 22:32:23,303 P386173 INFO 	speed: 0.0887s/iter; left time: 4917.0366s
+2024-08-14 22:32:32,170 P386173 INFO 	speed: 0.0887s/iter; left time: 4908.8491s
+2024-08-14 22:32:40,794 P386173 INFO 	speed: 0.0862s/iter; left time: 4765.8151s
+2024-08-14 22:32:49,720 P386173 INFO 	speed: 0.0892s/iter; left time: 4923.0268s
+2024-08-14 22:32:58,573 P386173 INFO 	speed: 0.0885s/iter; left time: 4874.3704s
+2024-08-14 22:33:07,380 P386173 INFO 	speed: 0.0881s/iter; left time: 4840.4879s
+2024-08-14 22:33:16,232 P386173 INFO 	speed: 0.0885s/iter; left time: 4855.9625s
+2024-08-14 22:33:20,894 P386173 INFO Epoch: 2 cost time: 603.4388616085052
+2024-08-14 22:33:20,927 P386173 INFO Epoch: 2, Steps: 6851 | Train Loss: -48.1523403 Vali Loss: 0.0000000 
+2024-08-14 22:33:20,927 P386173 INFO Updating learning rate to 5e-05
+2024-08-14 22:33:29,466 P386173 INFO 	speed: 0.1323s/iter; left time: 7240.5275s
+2024-08-14 22:33:38,272 P386173 INFO 	speed: 0.0881s/iter; left time: 4808.6454s
+2024-08-14 22:33:46,822 P386173 INFO 	speed: 0.0855s/iter; left time: 4660.4765s
+2024-08-14 22:33:55,267 P386173 INFO 	speed: 0.0844s/iter; left time: 4594.6386s
+2024-08-14 22:34:03,718 P386173 INFO 	speed: 0.0845s/iter; left time: 4589.3529s
+2024-08-14 22:34:12,497 P386173 INFO 	speed: 0.0878s/iter; left time: 4758.8351s
+2024-08-14 22:34:21,335 P386173 INFO 	speed: 0.0884s/iter; left time: 4782.2461s
+2024-08-14 22:34:30,165 P386173 INFO 	speed: 0.0883s/iter; left time: 4769.0261s
+2024-08-14 22:34:39,016 P386173 INFO 	speed: 0.0885s/iter; left time: 4771.1502s
+2024-08-14 22:34:47,856 P386173 INFO 	speed: 0.0884s/iter; left time: 4756.6288s
+2024-08-14 22:34:56,680 P386173 INFO 	speed: 0.0882s/iter; left time: 4739.4007s
+2024-08-14 22:35:05,515 P386173 INFO 	speed: 0.0884s/iter; left time: 4736.3843s
+2024-08-14 22:35:14,370 P386173 INFO 	speed: 0.0885s/iter; left time: 4737.9421s
+2024-08-14 22:35:23,200 P386173 INFO 	speed: 0.0883s/iter; left time: 4715.8203s
+2024-08-14 22:35:32,032 P386173 INFO 	speed: 0.0883s/iter; left time: 4708.4647s
+2024-08-14 22:35:40,996 P386173 INFO 	speed: 0.0896s/iter; left time: 4769.7139s
+2024-08-14 22:35:49,787 P386173 INFO 	speed: 0.0879s/iter; left time: 4668.2882s
+2024-08-14 22:35:58,442 P386173 INFO 	speed: 0.0866s/iter; left time: 4588.2347s
+2024-08-14 22:36:07,279 P386173 INFO 	speed: 0.0884s/iter; left time: 4675.2844s
+2024-08-14 22:36:16,123 P386173 INFO 	speed: 0.0884s/iter; left time: 4670.3010s
+2024-08-14 22:36:24,972 P386173 INFO 	speed: 0.0885s/iter; left time: 4664.2005s
+2024-08-14 22:36:33,812 P386173 INFO 	speed: 0.0884s/iter; left time: 4650.7619s
+2024-08-14 22:36:42,669 P386173 INFO 	speed: 0.0886s/iter; left time: 4650.4554s
+2024-08-14 22:36:51,542 P386173 INFO 	speed: 0.0887s/iter; left time: 4650.1369s
+2024-08-14 22:37:00,385 P386173 INFO 	speed: 0.0884s/iter; left time: 4625.7136s
+2024-08-14 22:37:09,258 P386173 INFO 	speed: 0.0887s/iter; left time: 4632.2085s
+2024-08-14 22:37:18,116 P386173 INFO 	speed: 0.0886s/iter; left time: 4615.7325s
+2024-08-14 22:37:26,987 P386173 INFO 	speed: 0.0887s/iter; left time: 4614.0883s
+2024-08-14 22:37:35,736 P386173 INFO 	speed: 0.0875s/iter; left time: 4541.4149s
+2024-08-14 22:37:44,590 P386173 INFO 	speed: 0.0885s/iter; left time: 4587.0933s
+2024-08-14 22:37:53,454 P386173 INFO 	speed: 0.0886s/iter; left time: 4583.0317s
+2024-08-14 22:38:02,325 P386173 INFO 	speed: 0.0887s/iter; left time: 4578.1469s
+2024-08-14 22:38:11,181 P386173 INFO 	speed: 0.0886s/iter; left time: 4561.7215s
+2024-08-14 22:38:20,052 P386173 INFO 	speed: 0.0887s/iter; left time: 4560.3815s
+2024-08-14 22:38:28,921 P386173 INFO 	speed: 0.0887s/iter; left time: 4550.5515s
+2024-08-14 22:38:37,808 P386173 INFO 	speed: 0.0889s/iter; left time: 4551.0486s
+2024-08-14 22:38:46,669 P386173 INFO 	speed: 0.0886s/iter; left time: 4528.7113s
+2024-08-14 22:38:55,536 P386173 INFO 	speed: 0.0887s/iter; left time: 4522.6869s
+2024-08-14 22:39:04,394 P386173 INFO 	speed: 0.0886s/iter; left time: 4509.2938s
+2024-08-14 22:39:13,292 P386173 INFO 	speed: 0.0890s/iter; left time: 4521.2272s
+2024-08-14 22:39:22,148 P386173 INFO 	speed: 0.0886s/iter; left time: 4490.7166s
+2024-08-14 22:39:30,994 P386173 INFO 	speed: 0.0885s/iter; left time: 4476.4236s
+2024-08-14 22:39:39,863 P386173 INFO 	speed: 0.0887s/iter; left time: 4480.0230s
+2024-08-14 22:39:48,715 P386173 INFO 	speed: 0.0885s/iter; left time: 4462.0587s
+2024-08-14 22:39:57,585 P386173 INFO 	speed: 0.0887s/iter; left time: 4462.0791s
+2024-08-14 22:40:06,443 P386173 INFO 	speed: 0.0886s/iter; left time: 4447.4511s
+2024-08-14 22:40:15,296 P386173 INFO 	speed: 0.0885s/iter; left time: 4436.1818s
+2024-08-14 22:40:24,164 P386173 INFO 	speed: 0.0887s/iter; left time: 4434.6140s
+2024-08-14 22:40:32,997 P386173 INFO 	speed: 0.0883s/iter; left time: 4408.2750s
+2024-08-14 22:40:41,844 P386173 INFO 	speed: 0.0885s/iter; left time: 4406.6538s
+2024-08-14 22:40:50,585 P386173 INFO 	speed: 0.0874s/iter; left time: 4345.0045s
+2024-08-14 22:40:59,125 P386173 INFO 	speed: 0.0854s/iter; left time: 4236.3626s
+2024-08-14 22:41:07,933 P386173 INFO 	speed: 0.0881s/iter; left time: 4360.6917s
+2024-08-14 22:41:16,621 P386173 INFO 	speed: 0.0869s/iter; left time: 4292.5588s
+2024-08-14 22:41:25,362 P386173 INFO 	speed: 0.0874s/iter; left time: 4310.4503s
+2024-08-14 22:41:34,181 P386173 INFO 	speed: 0.0882s/iter; left time: 4339.4024s
+2024-08-14 22:41:42,999 P386173 INFO 	speed: 0.0882s/iter; left time: 4330.5222s
+2024-08-14 22:41:51,810 P386173 INFO 	speed: 0.0881s/iter; left time: 4318.0731s
+2024-08-14 22:42:00,764 P386173 INFO 	speed: 0.0895s/iter; left time: 4379.3346s
+2024-08-14 22:42:09,563 P386173 INFO 	speed: 0.0880s/iter; left time: 4294.5950s
+2024-08-14 22:42:18,358 P386173 INFO 	speed: 0.0879s/iter; left time: 4283.6042s
+2024-08-14 22:42:27,173 P386173 INFO 	speed: 0.0882s/iter; left time: 4284.9480s
+2024-08-14 22:42:35,974 P386173 INFO 	speed: 0.0880s/iter; left time: 4269.2406s
+2024-08-14 22:42:44,770 P386173 INFO 	speed: 0.0880s/iter; left time: 4258.0521s
+2024-08-14 22:42:53,583 P386173 INFO 	speed: 0.0881s/iter; left time: 4257.2320s
+2024-08-14 22:43:02,400 P386173 INFO 	speed: 0.0882s/iter; left time: 4250.7061s
+2024-08-14 22:43:11,040 P386173 INFO 	speed: 0.0864s/iter; left time: 4156.3966s
+2024-08-14 22:43:19,899 P386173 INFO 	speed: 0.0886s/iter; left time: 4252.8971s
+2024-08-14 22:43:24,505 P386173 INFO Epoch: 3 cost time: 603.5775046348572
+2024-08-14 22:43:24,537 P386173 INFO Epoch: 3, Steps: 6851 | Train Loss: -48.2736642 Vali Loss: 0.0000000 
+2024-08-14 22:43:24,538 P386173 INFO Updating learning rate to 2.5e-05
+2024-08-14 22:43:33,351 P386173 INFO 	speed: 0.1345s/iter; left time: 6437.8485s
+2024-08-14 22:43:42,251 P386173 INFO 	speed: 0.0890s/iter; left time: 4250.3888s
+2024-08-14 22:43:51,093 P386173 INFO 	speed: 0.0884s/iter; left time: 4214.0502s
+2024-08-14 22:43:59,925 P386173 INFO 	speed: 0.0883s/iter; left time: 4200.1909s
+2024-08-14 22:44:08,792 P386173 INFO 	speed: 0.0887s/iter; left time: 4208.0274s
+2024-08-14 22:44:17,631 P386173 INFO 	speed: 0.0884s/iter; left time: 4185.9071s
+2024-08-14 22:44:26,478 P386173 INFO 	speed: 0.0885s/iter; left time: 4180.6704s
+2024-08-14 22:44:35,644 P386173 INFO 	speed: 0.0917s/iter; left time: 4322.3402s
+2024-08-14 22:44:44,489 P386173 INFO 	speed: 0.0884s/iter; left time: 4162.1173s
+2024-08-14 22:44:53,334 P386173 INFO 	speed: 0.0885s/iter; left time: 4153.7884s
+2024-08-14 22:45:02,434 P386173 INFO 	speed: 0.0910s/iter; left time: 4263.9297s
+2024-08-14 22:45:11,802 P386173 INFO 	speed: 0.0937s/iter; left time: 4379.9644s
+2024-08-14 22:45:21,162 P386173 INFO 	speed: 0.0936s/iter; left time: 4367.2602s
+2024-08-14 22:45:30,437 P386173 INFO 	speed: 0.0927s/iter; left time: 4317.9319s
+2024-08-14 22:45:39,797 P386173 INFO 	speed: 0.0936s/iter; left time: 4348.3415s
+2024-08-14 22:45:49,186 P386173 INFO 	speed: 0.0939s/iter; left time: 4352.5050s
+2024-08-14 22:45:58,584 P386173 INFO 	speed: 0.0940s/iter; left time: 4347.4349s
+2024-08-14 22:46:07,952 P386173 INFO 	speed: 0.0937s/iter; left time: 4323.7319s
+2024-08-14 22:46:17,341 P386173 INFO 	speed: 0.0939s/iter; left time: 4324.1667s
+2024-08-14 22:46:26,555 P386173 INFO 	speed: 0.0921s/iter; left time: 4234.6225s
+2024-08-14 22:46:34,968 P386173 INFO 	speed: 0.0841s/iter; left time: 3857.7899s
+2024-08-14 22:46:43,779 P386173 INFO 	speed: 0.0881s/iter; left time: 4031.6604s
+2024-08-14 22:46:52,635 P386173 INFO 	speed: 0.0886s/iter; left time: 4043.5750s
+2024-08-14 22:47:01,491 P386173 INFO 	speed: 0.0886s/iter; left time: 4034.6404s
+2024-08-14 22:47:10,181 P386173 INFO 	speed: 0.0869s/iter; left time: 3950.3105s
+2024-08-14 22:47:19,075 P386173 INFO 	speed: 0.0889s/iter; left time: 4033.9176s
+2024-08-14 22:47:27,946 P386173 INFO 	speed: 0.0887s/iter; left time: 4014.7855s
+2024-08-14 22:47:36,821 P386173 INFO 	speed: 0.0887s/iter; left time: 4007.6475s
+2024-08-14 22:47:45,663 P386173 INFO 	speed: 0.0884s/iter; left time: 3983.9744s
+2024-08-14 22:47:54,511 P386173 INFO 	speed: 0.0885s/iter; left time: 3977.5744s
+2024-08-14 22:48:03,409 P386173 INFO 	speed: 0.0890s/iter; left time: 3991.5105s
+2024-08-14 22:48:12,262 P386173 INFO 	speed: 0.0885s/iter; left time: 3962.4791s
+2024-08-14 22:48:21,128 P386173 INFO 	speed: 0.0887s/iter; left time: 3959.2246s
+2024-08-14 22:48:30,164 P386173 INFO 	speed: 0.0904s/iter; left time: 4026.2966s
+2024-08-14 22:48:38,928 P386173 INFO 	speed: 0.0876s/iter; left time: 3896.1174s
+2024-08-14 22:48:47,418 P386173 INFO 	speed: 0.0849s/iter; left time: 3766.1958s
+2024-08-14 22:48:56,292 P386173 INFO 	speed: 0.0887s/iter; left time: 3927.0796s
+2024-08-14 22:49:05,129 P386173 INFO 	speed: 0.0884s/iter; left time: 3902.1368s
+2024-08-14 22:49:13,975 P386173 INFO 	speed: 0.0885s/iter; left time: 3897.2634s
+2024-08-14 22:49:22,819 P386173 INFO 	speed: 0.0884s/iter; left time: 3887.7222s
+2024-08-14 22:49:31,660 P386173 INFO 	speed: 0.0884s/iter; left time: 3877.3918s
+2024-08-14 22:49:40,523 P386173 INFO 	speed: 0.0886s/iter; left time: 3878.0592s
+2024-08-14 22:49:49,359 P386173 INFO 	speed: 0.0884s/iter; left time: 3857.8678s
+2024-08-14 22:49:58,223 P386173 INFO 	speed: 0.0886s/iter; left time: 3860.6792s
+2024-08-14 22:50:06,974 P386173 INFO 	speed: 0.0875s/iter; left time: 3803.0484s
+2024-08-14 22:50:15,842 P386173 INFO 	speed: 0.0887s/iter; left time: 3844.8643s
+2024-08-14 22:50:24,714 P386173 INFO 	speed: 0.0887s/iter; left time: 3837.8478s
+2024-08-14 22:50:33,567 P386173 INFO 	speed: 0.0885s/iter; left time: 3820.8170s
+2024-08-14 22:50:42,420 P386173 INFO 	speed: 0.0885s/iter; left time: 3811.6301s
+2024-08-14 22:50:51,303 P386173 INFO 	speed: 0.0888s/iter; left time: 3815.9297s
+2024-08-14 22:51:00,050 P386173 INFO 	speed: 0.0875s/iter; left time: 3749.0007s
+2024-08-14 22:51:08,674 P386173 INFO 	speed: 0.0862s/iter; left time: 3687.2305s
+2024-08-14 22:51:17,305 P386173 INFO 	speed: 0.0863s/iter; left time: 3681.5496s
+2024-08-14 22:51:26,169 P386173 INFO 	speed: 0.0886s/iter; left time: 3772.6499s
+2024-08-14 22:51:35,012 P386173 INFO 	speed: 0.0884s/iter; left time: 3754.1084s
+2024-08-14 22:51:43,859 P386173 INFO 	speed: 0.0885s/iter; left time: 3747.6946s
+2024-08-14 22:51:52,354 P386173 INFO 	speed: 0.0849s/iter; left time: 3589.6130s
+2024-08-14 22:52:00,957 P386173 INFO 	speed: 0.0860s/iter; left time: 3626.8125s
+2024-08-14 22:52:09,821 P386173 INFO 	speed: 0.0886s/iter; left time: 3727.7688s
+2024-08-14 22:52:18,689 P386173 INFO 	speed: 0.0887s/iter; left time: 3720.7210s
+2024-08-14 22:52:27,532 P386173 INFO 	speed: 0.0884s/iter; left time: 3701.5693s
+2024-08-14 22:52:36,383 P386173 INFO 	speed: 0.0885s/iter; left time: 3696.0527s
+2024-08-14 22:52:45,215 P386173 INFO 	speed: 0.0883s/iter; left time: 3679.1814s
+2024-08-14 22:52:54,071 P386173 INFO 	speed: 0.0886s/iter; left time: 3680.4597s
+2024-08-14 22:53:02,948 P386173 INFO 	speed: 0.0888s/iter; left time: 3680.0626s
+2024-08-14 22:53:11,805 P386173 INFO 	speed: 0.0886s/iter; left time: 3662.8738s
+2024-08-14 22:53:20,665 P386173 INFO 	speed: 0.0886s/iter; left time: 3655.3854s
+2024-08-14 22:53:29,458 P386173 INFO 	speed: 0.0879s/iter; left time: 3618.9129s
+2024-08-14 22:53:34,050 P386173 INFO Epoch: 4 cost time: 609.5120751857758
+2024-08-14 22:53:34,085 P386173 INFO Epoch: 4, Steps: 6851 | Train Loss: -48.2629376 Vali Loss: 0.0000000 
+2024-08-14 22:53:34,085 P386173 INFO Updating learning rate to 1.25e-05
+2024-08-14 22:53:42,905 P386173 INFO 	speed: 0.1345s/iter; left time: 5514.0964s
+2024-08-14 22:53:51,641 P386173 INFO 	speed: 0.0874s/iter; left time: 3573.5948s
+2024-08-14 22:54:00,332 P386173 INFO 	speed: 0.0869s/iter; left time: 3546.4651s
+2024-08-14 22:54:08,865 P386173 INFO 	speed: 0.0853s/iter; left time: 3473.4093s
+2024-08-14 22:54:17,306 P386173 INFO 	speed: 0.0844s/iter; left time: 3427.7694s
+2024-08-14 22:54:26,193 P386173 INFO 	speed: 0.0889s/iter; left time: 3599.5755s
+2024-08-14 22:54:35,034 P386173 INFO 	speed: 0.0884s/iter; left time: 3572.7075s
+2024-08-14 22:54:43,586 P386173 INFO 	speed: 0.0855s/iter; left time: 3446.6502s
+2024-08-14 22:54:52,384 P386173 INFO 	speed: 0.0880s/iter; left time: 3537.4941s
+2024-08-14 22:55:01,145 P386173 INFO 	speed: 0.0876s/iter; left time: 3513.5676s
+2024-08-14 22:55:09,925 P386173 INFO 	speed: 0.0878s/iter; left time: 3512.5274s
+2024-08-14 22:55:18,756 P386173 INFO 	speed: 0.0883s/iter; left time: 3524.2727s
+2024-08-14 22:55:27,584 P386173 INFO 	speed: 0.0883s/iter; left time: 3513.9655s
+2024-08-14 22:55:36,374 P386173 INFO 	speed: 0.0879s/iter; left time: 3490.4039s
+2024-08-14 22:55:45,167 P386173 INFO 	speed: 0.0879s/iter; left time: 3482.3832s
+2024-08-14 22:55:53,966 P386173 INFO 	speed: 0.0880s/iter; left time: 3476.2560s
+2024-08-14 22:56:02,777 P386173 INFO 	speed: 0.0881s/iter; left time: 3472.0457s
+2024-08-14 22:56:11,581 P386173 INFO 	speed: 0.0880s/iter; left time: 3460.7341s
+2024-08-14 22:56:20,305 P386173 INFO 	speed: 0.0872s/iter; left time: 3420.4107s
+2024-08-14 22:56:28,724 P386173 INFO 	speed: 0.0842s/iter; left time: 3292.2012s
+2024-08-14 22:56:37,189 P386173 INFO 	speed: 0.0846s/iter; left time: 3301.8294s
+2024-08-14 22:56:45,717 P386173 INFO 	speed: 0.0853s/iter; left time: 3317.8088s
+2024-08-14 22:56:54,414 P386173 INFO 	speed: 0.0870s/iter; left time: 3375.3424s
+2024-08-14 22:57:03,229 P386173 INFO 	speed: 0.0881s/iter; left time: 3411.7320s
+2024-08-14 22:57:11,956 P386173 INFO 	speed: 0.0873s/iter; left time: 3369.0955s
+2024-08-14 22:57:20,360 P386173 INFO 	speed: 0.0840s/iter; left time: 3236.1259s
+2024-08-14 22:57:28,954 P386173 INFO 	speed: 0.0859s/iter; left time: 3300.5649s
+2024-08-14 22:57:37,789 P386173 INFO 	speed: 0.0883s/iter; left time: 3384.3916s
+2024-08-14 22:57:46,574 P386173 INFO 	speed: 0.0879s/iter; left time: 3356.6207s
+2024-08-14 22:57:55,295 P386173 INFO 	speed: 0.0872s/iter; left time: 3323.2813s
+2024-08-14 22:58:03,852 P386173 INFO 	speed: 0.0856s/iter; left time: 3252.0718s
+2024-08-14 22:58:12,583 P386173 INFO 	speed: 0.0873s/iter; left time: 3309.7635s
+2024-08-14 22:58:21,439 P386173 INFO 	speed: 0.0886s/iter; left time: 3347.8654s
+2024-08-14 22:58:30,263 P386173 INFO 	speed: 0.0882s/iter; left time: 3327.2002s
+2024-08-14 22:58:39,072 P386173 INFO 	speed: 0.0881s/iter; left time: 3312.7376s
+2024-08-14 22:58:47,911 P386173 INFO 	speed: 0.0884s/iter; left time: 3315.3825s
+2024-08-14 22:58:56,730 P386173 INFO 	speed: 0.0882s/iter; left time: 3298.8033s
+2024-08-14 22:59:05,521 P386173 INFO 	speed: 0.0879s/iter; left time: 3279.7700s
+2024-08-14 22:59:14,350 P386173 INFO 	speed: 0.0883s/iter; left time: 3284.7026s
+2024-08-14 22:59:23,180 P386173 INFO 	speed: 0.0883s/iter; left time: 3276.4612s
+2024-08-14 22:59:31,968 P386173 INFO 	speed: 0.0879s/iter; left time: 3252.1859s
+2024-08-14 22:59:40,735 P386173 INFO 	speed: 0.0877s/iter; left time: 3235.7944s
+2024-08-14 22:59:49,661 P386173 INFO 	speed: 0.0893s/iter; left time: 3285.0556s
+2024-08-14 22:59:58,999 P386173 INFO 	speed: 0.0934s/iter; left time: 3427.5676s
+2024-08-14 23:00:08,329 P386173 INFO 	speed: 0.0933s/iter; left time: 3415.4675s
+2024-08-14 23:00:17,365 P386173 INFO 	speed: 0.0904s/iter; left time: 3298.7942s
+2024-08-14 23:00:26,174 P386173 INFO 	speed: 0.0881s/iter; left time: 3206.9567s
+2024-08-14 23:00:34,964 P386173 INFO 	speed: 0.0879s/iter; left time: 3191.2897s
+2024-08-14 23:00:43,616 P386173 INFO 	speed: 0.0865s/iter; left time: 3132.6908s
+2024-08-14 23:00:52,163 P386173 INFO 	speed: 0.0855s/iter; left time: 3086.1118s
+2024-08-14 23:01:00,556 P386173 INFO 	speed: 0.0839s/iter; left time: 3021.9767s
+2024-08-14 23:01:09,265 P386173 INFO 	speed: 0.0871s/iter; left time: 3126.9177s
+2024-08-14 23:01:18,128 P386173 INFO 	speed: 0.0886s/iter; left time: 3173.4065s
+2024-08-14 23:01:26,991 P386173 INFO 	speed: 0.0886s/iter; left time: 3164.7382s
+2024-08-14 23:01:35,833 P386173 INFO 	speed: 0.0884s/iter; left time: 3148.2740s
+2024-08-14 23:01:44,654 P386173 INFO 	speed: 0.0882s/iter; left time: 3132.2417s
+2024-08-14 23:01:53,482 P386173 INFO 	speed: 0.0883s/iter; left time: 3125.5509s
+2024-08-14 23:02:02,326 P386173 INFO 	speed: 0.0884s/iter; left time: 3122.5005s
+2024-08-14 23:02:11,149 P386173 INFO 	speed: 0.0882s/iter; left time: 3106.1950s
+2024-08-14 23:02:19,967 P386173 INFO 	speed: 0.0882s/iter; left time: 3095.9022s
+2024-08-14 23:02:28,609 P386173 INFO 	speed: 0.0864s/iter; left time: 3024.9756s
+2024-08-14 23:02:37,012 P386173 INFO 	speed: 0.0840s/iter; left time: 2933.2660s
+2024-08-14 23:02:45,419 P386173 INFO 	speed: 0.0841s/iter; left time: 2926.1704s
+2024-08-14 23:02:53,814 P386173 INFO 	speed: 0.0839s/iter; left time: 2913.5527s
+2024-08-14 23:03:02,548 P386173 INFO 	speed: 0.0873s/iter; left time: 3022.5703s
+2024-08-14 23:03:11,148 P386173 INFO 	speed: 0.0860s/iter; left time: 2967.6513s
+2024-08-14 23:03:19,691 P386173 INFO 	speed: 0.0854s/iter; left time: 2939.2638s
+2024-08-14 23:03:28,466 P386173 INFO 	speed: 0.0877s/iter; left time: 3010.2566s
+2024-08-14 23:03:33,057 P386173 INFO Epoch: 5 cost time: 598.9718306064606
+2024-08-14 23:03:33,091 P386173 INFO Epoch: 5, Steps: 6851 | Train Loss: -48.2577886 Vali Loss: 0.0000000 
+2024-08-14 23:03:33,091 P386173 INFO Updating learning rate to 6.25e-06
+2024-08-14 23:03:41,944 P386173 INFO 	speed: 0.1348s/iter; left time: 4603.5227s
+2024-08-14 23:03:50,807 P386173 INFO 	speed: 0.0886s/iter; left time: 3018.5542s
+2024-08-14 23:03:59,688 P386173 INFO 	speed: 0.0888s/iter; left time: 3015.5380s
+2024-08-14 23:04:08,562 P386173 INFO 	speed: 0.0887s/iter; left time: 3004.1285s
+2024-08-14 23:04:17,042 P386173 INFO 	speed: 0.0848s/iter; left time: 2862.7023s
+2024-08-14 23:04:25,618 P386173 INFO 	speed: 0.0858s/iter; left time: 2886.0638s
+2024-08-14 23:04:34,490 P386173 INFO 	speed: 0.0887s/iter; left time: 2977.0137s
+2024-08-14 23:04:43,341 P386173 INFO 	speed: 0.0885s/iter; left time: 2961.1367s
+2024-08-14 23:04:51,995 P386173 INFO 	speed: 0.0865s/iter; left time: 2886.5954s
+2024-08-14 23:05:00,866 P386173 INFO 	speed: 0.0887s/iter; left time: 2950.2298s
+2024-08-14 23:05:09,664 P386173 INFO 	speed: 0.0880s/iter; left time: 2916.9227s
+2024-08-14 23:05:18,433 P386173 INFO 	speed: 0.0877s/iter; left time: 2898.6446s
+2024-08-14 23:05:27,111 P386173 INFO 	speed: 0.0868s/iter; left time: 2859.9626s
+2024-08-14 23:05:35,500 P386173 INFO 	speed: 0.0839s/iter; left time: 2756.1127s
+2024-08-14 23:05:43,928 P386173 INFO 	speed: 0.0843s/iter; left time: 2760.7570s
+2024-08-14 23:05:52,541 P386173 INFO 	speed: 0.0861s/iter; left time: 2812.5917s
+2024-08-14 23:06:00,944 P386173 INFO 	speed: 0.0840s/iter; left time: 2735.6360s
+2024-08-14 23:06:09,724 P386173 INFO 	speed: 0.0878s/iter; left time: 2849.6501s
+2024-08-14 23:06:18,584 P386173 INFO 	speed: 0.0886s/iter; left time: 2866.6072s
+2024-08-14 23:06:27,428 P386173 INFO 	speed: 0.0884s/iter; left time: 2852.7629s
+2024-08-14 23:06:36,257 P386173 INFO 	speed: 0.0883s/iter; left time: 2838.8925s
+2024-08-14 23:06:45,086 P386173 INFO 	speed: 0.0883s/iter; left time: 2830.2417s
+2024-08-14 23:06:53,935 P386173 INFO 	speed: 0.0885s/iter; left time: 2827.6955s
+2024-08-14 23:07:02,771 P386173 INFO 	speed: 0.0884s/iter; left time: 2814.7027s
+2024-08-14 23:07:11,610 P386173 INFO 	speed: 0.0884s/iter; left time: 2806.9361s
+2024-08-14 23:07:20,459 P386173 INFO 	speed: 0.0885s/iter; left time: 2801.2522s
+2024-08-14 23:07:29,474 P386173 INFO 	speed: 0.0901s/iter; left time: 2844.7701s
+2024-08-14 23:07:38,241 P386173 INFO 	speed: 0.0877s/iter; left time: 2757.6488s
+2024-08-14 23:07:47,126 P386173 INFO 	speed: 0.0888s/iter; left time: 2785.8944s
+2024-08-14 23:07:55,793 P386173 INFO 	speed: 0.0867s/iter; left time: 2708.8792s
+2024-08-14 23:08:04,234 P386173 INFO 	speed: 0.0844s/iter; left time: 2629.9402s
+2024-08-14 23:08:12,779 P386173 INFO 	speed: 0.0854s/iter; left time: 2653.5557s
+2024-08-14 23:08:21,604 P386173 INFO 	speed: 0.0882s/iter; left time: 2731.7371s
+2024-08-14 23:08:30,279 P386173 INFO 	speed: 0.0868s/iter; left time: 2676.7642s
+2024-08-14 23:08:39,140 P386173 INFO 	speed: 0.0886s/iter; left time: 2725.4009s
+2024-08-14 23:08:47,894 P386173 INFO 	speed: 0.0875s/iter; left time: 2683.3664s
+2024-08-14 23:08:56,333 P386173 INFO 	speed: 0.0844s/iter; left time: 2578.8133s
+2024-08-14 23:09:05,034 P386173 INFO 	speed: 0.0870s/iter; left time: 2649.8724s
+2024-08-14 23:09:13,901 P386173 INFO 	speed: 0.0887s/iter; left time: 2691.6599s
+2024-08-14 23:09:22,495 P386173 INFO 	speed: 0.0859s/iter; left time: 2599.9085s
+2024-08-14 23:09:30,965 P386173 INFO 	speed: 0.0847s/iter; left time: 2554.3185s
+2024-08-14 23:09:39,799 P386173 INFO 	speed: 0.0883s/iter; left time: 2655.1203s
+2024-08-14 23:09:48,644 P386173 INFO 	speed: 0.0885s/iter; left time: 2649.6536s
+2024-08-14 23:09:57,500 P386173 INFO 	speed: 0.0886s/iter; left time: 2644.0147s
+2024-08-14 23:10:06,380 P386173 INFO 	speed: 0.0888s/iter; left time: 2642.2266s
+2024-08-14 23:10:15,213 P386173 INFO 	speed: 0.0883s/iter; left time: 2619.4461s
+2024-08-14 23:10:24,884 P386173 INFO 	speed: 0.0967s/iter; left time: 2858.2210s
+2024-08-14 23:10:33,725 P386173 INFO 	speed: 0.0884s/iter; left time: 2604.2990s
+2024-08-14 23:10:42,594 P386173 INFO 	speed: 0.0887s/iter; left time: 2603.4568s
+2024-08-14 23:10:51,453 P386173 INFO 	speed: 0.0886s/iter; left time: 2591.6991s
+2024-08-14 23:11:00,130 P386173 INFO 	speed: 0.0868s/iter; left time: 2529.9242s
+2024-08-14 23:11:08,945 P386173 INFO 	speed: 0.0881s/iter; left time: 2561.1249s
+2024-08-14 23:11:17,823 P386173 INFO 	speed: 0.0888s/iter; left time: 2570.8438s
+2024-08-14 23:11:26,680 P386173 INFO 	speed: 0.0886s/iter; left time: 2555.6034s
+2024-08-14 23:11:35,542 P386173 INFO 	speed: 0.0886s/iter; left time: 2548.4322s
+2024-08-14 23:11:44,093 P386173 INFO 	speed: 0.0855s/iter; left time: 2450.3367s
+2024-08-14 23:11:52,923 P386173 INFO 	speed: 0.0883s/iter; left time: 2521.3344s
+2024-08-14 23:12:01,765 P386173 INFO 	speed: 0.0884s/iter; left time: 2516.0734s
+2024-08-14 23:12:10,603 P386173 INFO 	speed: 0.0884s/iter; left time: 2506.1204s
+2024-08-14 23:12:19,433 P386173 INFO 	speed: 0.0883s/iter; left time: 2494.9047s
+2024-08-14 23:12:28,260 P386173 INFO 	speed: 0.0883s/iter; left time: 2485.3290s
+2024-08-14 23:12:37,085 P386173 INFO 	speed: 0.0882s/iter; left time: 2475.8339s
+2024-08-14 23:12:45,924 P386173 INFO 	speed: 0.0884s/iter; left time: 2471.0434s
+2024-08-14 23:12:54,725 P386173 INFO 	speed: 0.0880s/iter; left time: 2451.5312s
+2024-08-14 23:13:03,142 P386173 INFO 	speed: 0.0842s/iter; left time: 2336.2055s
+2024-08-14 23:13:11,528 P386173 INFO 	speed: 0.0839s/iter; left time: 2319.0118s
+2024-08-14 23:13:19,927 P386173 INFO 	speed: 0.0840s/iter; left time: 2314.4176s
+2024-08-14 23:13:28,655 P386173 INFO 	speed: 0.0873s/iter; left time: 2396.4065s
+2024-08-14 23:13:33,248 P386173 INFO Epoch: 6 cost time: 600.1561000347137
+2024-08-14 23:13:33,283 P386173 INFO Epoch: 6, Steps: 6851 | Train Loss: -48.2359310 Vali Loss: 0.0000000 
+2024-08-14 23:13:33,284 P386173 INFO Updating learning rate to 3.125e-06
+2024-08-14 23:13:42,314 P386173 INFO 	speed: 0.1366s/iter; left time: 3729.6756s
+2024-08-14 23:13:51,035 P386173 INFO 	speed: 0.0872s/iter; left time: 2372.3008s
+2024-08-14 23:13:59,855 P386173 INFO 	speed: 0.0882s/iter; left time: 2390.6287s
+2024-08-14 23:14:08,674 P386173 INFO 	speed: 0.0882s/iter; left time: 2381.6314s
+2024-08-14 23:14:17,487 P386173 INFO 	speed: 0.0881s/iter; left time: 2370.9926s
+2024-08-14 23:14:26,287 P386173 INFO 	speed: 0.0880s/iter; left time: 2358.8630s
+2024-08-14 23:14:35,135 P386173 INFO 	speed: 0.0885s/iter; left time: 2362.9050s
+2024-08-14 23:14:43,925 P386173 INFO 	speed: 0.0879s/iter; left time: 2338.3235s
+2024-08-14 23:14:52,734 P386173 INFO 	speed: 0.0881s/iter; left time: 2334.8981s
+2024-08-14 23:15:01,571 P386173 INFO 	speed: 0.0884s/iter; left time: 2333.3140s
+2024-08-14 23:15:10,396 P386173 INFO 	speed: 0.0883s/iter; left time: 2321.4348s
+2024-08-14 23:15:20,144 P386173 INFO 	speed: 0.0975s/iter; left time: 2554.5153s
+2024-08-14 23:15:28,941 P386173 INFO 	speed: 0.0880s/iter; left time: 2296.2741s
+2024-08-14 23:15:37,760 P386173 INFO 	speed: 0.0882s/iter; left time: 2293.4188s
+2024-08-14 23:15:46,571 P386173 INFO 	speed: 0.0881s/iter; left time: 2282.3457s
+2024-08-14 23:15:55,328 P386173 INFO 	speed: 0.0876s/iter; left time: 2259.8751s
+2024-08-14 23:16:03,739 P386173 INFO 	speed: 0.0841s/iter; left time: 2161.9910s
+2024-08-14 23:16:12,206 P386173 INFO 	speed: 0.0847s/iter; left time: 2167.7813s
+2024-08-14 23:16:21,035 P386173 INFO 	speed: 0.0883s/iter; left time: 2251.8146s
+2024-08-14 23:16:29,854 P386173 INFO 	speed: 0.0882s/iter; left time: 2240.4211s
+2024-08-14 23:16:38,669 P386173 INFO 	speed: 0.0882s/iter; left time: 2230.7663s
+2024-08-14 23:16:47,511 P386173 INFO 	speed: 0.0884s/iter; left time: 2228.4475s
+2024-08-14 23:16:56,344 P386173 INFO 	speed: 0.0883s/iter; left time: 2217.4553s
+2024-08-14 23:17:05,156 P386173 INFO 	speed: 0.0881s/iter; left time: 2203.4661s
+2024-08-14 23:17:13,993 P386173 INFO 	speed: 0.0884s/iter; left time: 2200.7471s
+2024-08-14 23:17:22,857 P386173 INFO 	speed: 0.0886s/iter; left time: 2198.7001s
+2024-08-14 23:17:31,710 P386173 INFO 	speed: 0.0885s/iter; left time: 2187.1701s
+2024-08-14 23:17:40,297 P386173 INFO 	speed: 0.0859s/iter; left time: 2112.7659s
+2024-08-14 23:17:48,731 P386173 INFO 	speed: 0.0843s/iter; left time: 2066.8032s
+2024-08-14 23:17:57,173 P386173 INFO 	speed: 0.0844s/iter; left time: 2060.2410s
+2024-08-14 23:18:05,671 P386173 INFO 	speed: 0.0850s/iter; left time: 2065.1958s
+2024-08-14 23:18:14,500 P386173 INFO 	speed: 0.0883s/iter; left time: 2137.0665s
+2024-08-14 23:18:22,929 P386173 INFO 	speed: 0.0843s/iter; left time: 2031.7467s
+2024-08-14 23:18:31,561 P386173 INFO 	speed: 0.0863s/iter; left time: 2072.1313s
+2024-08-14 23:18:40,061 P386173 INFO 	speed: 0.0850s/iter; left time: 2031.8000s
+2024-08-14 23:18:48,505 P386173 INFO 	speed: 0.0844s/iter; left time: 2010.0565s
+2024-08-14 23:18:56,907 P386173 INFO 	speed: 0.0840s/iter; left time: 1991.7324s
+2024-08-14 23:19:05,350 P386173 INFO 	speed: 0.0844s/iter; left time: 1992.9965s
+2024-08-14 23:19:13,811 P386173 INFO 	speed: 0.0846s/iter; left time: 1988.6444s
+2024-08-14 23:19:22,405 P386173 INFO 	speed: 0.0859s/iter; left time: 2011.3479s
+2024-08-14 23:19:30,840 P386173 INFO 	speed: 0.0844s/iter; left time: 1965.8377s
+2024-08-14 23:19:39,295 P386173 INFO 	speed: 0.0845s/iter; left time: 1961.9045s
+2024-08-14 23:19:47,820 P386173 INFO 	speed: 0.0853s/iter; left time: 1969.7383s
+2024-08-14 23:19:56,422 P386173 INFO 	speed: 0.0860s/iter; left time: 1978.6748s
+2024-08-14 23:20:04,940 P386173 INFO 	speed: 0.0852s/iter; left time: 1951.0533s
+2024-08-14 23:20:13,278 P386173 INFO 	speed: 0.0834s/iter; left time: 1901.4133s
+2024-08-14 23:20:21,606 P386173 INFO 	speed: 0.0833s/iter; left time: 1890.9125s
+2024-08-14 23:20:30,137 P386173 INFO 	speed: 0.0853s/iter; left time: 1928.4305s
+2024-08-14 23:20:38,548 P386173 INFO 	speed: 0.0841s/iter; left time: 1892.8466s
+2024-08-14 23:20:47,047 P386173 INFO 	speed: 0.0850s/iter; left time: 1904.2416s
+2024-08-14 23:20:55,455 P386173 INFO 	speed: 0.0841s/iter; left time: 1875.3022s
+2024-08-14 23:21:03,927 P386173 INFO 	speed: 0.0847s/iter; left time: 1881.0777s
+2024-08-14 23:21:12,341 P386173 INFO 	speed: 0.0841s/iter; left time: 1859.9281s
+2024-08-14 23:21:20,832 P386173 INFO 	speed: 0.0849s/iter; left time: 1868.4184s
+2024-08-14 23:21:29,335 P386173 INFO 	speed: 0.0850s/iter; left time: 1862.4914s
+2024-08-14 23:21:37,690 P386173 INFO 	speed: 0.0835s/iter; left time: 1821.7602s
+2024-08-14 23:21:46,089 P386173 INFO 	speed: 0.0840s/iter; left time: 1823.0802s
+2024-08-14 23:21:54,556 P386173 INFO 	speed: 0.0847s/iter; left time: 1829.2098s
+2024-08-14 23:22:02,970 P386173 INFO 	speed: 0.0841s/iter; left time: 1809.4991s
+2024-08-14 23:22:11,370 P386173 INFO 	speed: 0.0840s/iter; left time: 1797.8452s
+2024-08-14 23:22:19,712 P386173 INFO 	speed: 0.0834s/iter; left time: 1777.3553s
+2024-08-14 23:22:28,043 P386173 INFO 	speed: 0.0833s/iter; left time: 1766.5095s
+2024-08-14 23:22:36,396 P386173 INFO 	speed: 0.0835s/iter; left time: 1762.7944s
+2024-08-14 23:22:45,139 P386173 INFO 	speed: 0.0874s/iter; left time: 1836.4326s
+2024-08-14 23:22:53,519 P386173 INFO 	speed: 0.0838s/iter; left time: 1751.9028s
+2024-08-14 23:23:02,111 P386173 INFO 	speed: 0.0859s/iter; left time: 1787.5083s
+2024-08-14 23:23:10,973 P386173 INFO 	speed: 0.0886s/iter; left time: 1834.8367s
+2024-08-14 23:23:19,786 P386173 INFO 	speed: 0.0881s/iter; left time: 1815.9428s
+2024-08-14 23:23:24,203 P386173 INFO Epoch: 7 cost time: 590.9187963008881
+2024-08-14 23:23:24,235 P386173 INFO Epoch: 7, Steps: 6851 | Train Loss: -48.2274907 Vali Loss: 0.0000000 
+2024-08-14 23:23:24,236 P386173 INFO Updating learning rate to 1.5625e-06
+2024-08-14 23:23:32,694 P386173 INFO 	speed: 0.1291s/iter; left time: 2640.1483s
+2024-08-14 23:23:41,122 P386173 INFO 	speed: 0.0843s/iter; left time: 1715.3051s
+2024-08-14 23:23:49,999 P386173 INFO 	speed: 0.0888s/iter; left time: 1797.9958s
+2024-08-14 23:23:58,476 P386173 INFO 	speed: 0.0848s/iter; left time: 1708.4330s
+2024-08-14 23:24:06,883 P386173 INFO 	speed: 0.0841s/iter; left time: 1685.9269s
+2024-08-14 23:24:15,293 P386173 INFO 	speed: 0.0841s/iter; left time: 1677.9506s
+2024-08-14 23:24:24,206 P386173 INFO 	speed: 0.0891s/iter; left time: 1769.6907s
+2024-08-14 23:24:33,123 P386173 INFO 	speed: 0.0892s/iter; left time: 1761.3001s
+2024-08-14 23:24:42,040 P386173 INFO 	speed: 0.0892s/iter; left time: 1752.5801s
+2024-08-14 23:24:50,999 P386173 INFO 	speed: 0.0896s/iter; left time: 1751.8139s
+2024-08-14 23:24:59,493 P386173 INFO 	speed: 0.0849s/iter; left time: 1652.3422s
+2024-08-14 23:25:07,904 P386173 INFO 	speed: 0.0841s/iter; left time: 1627.8984s
+2024-08-14 23:25:16,309 P386173 INFO 	speed: 0.0840s/iter; left time: 1618.2215s
+2024-08-14 23:25:24,717 P386173 INFO 	speed: 0.0841s/iter; left time: 1610.5234s
+2024-08-14 23:25:33,137 P386173 INFO 	speed: 0.0842s/iter; left time: 1604.2214s
+2024-08-14 23:25:41,560 P386173 INFO 	speed: 0.0842s/iter; left time: 1596.5832s
+2024-08-14 23:25:49,995 P386173 INFO 	speed: 0.0843s/iter; left time: 1590.1478s
+2024-08-14 23:25:58,555 P386173 INFO 	speed: 0.0856s/iter; left time: 1605.3690s
+2024-08-14 23:26:06,993 P386173 INFO 	speed: 0.0844s/iter; left time: 1574.0277s
+2024-08-14 23:26:15,557 P386173 INFO 	speed: 0.0856s/iter; left time: 1588.8615s
+2024-08-14 23:26:23,977 P386173 INFO 	speed: 0.0842s/iter; left time: 1553.9319s
+2024-08-14 23:26:32,428 P386173 INFO 	speed: 0.0845s/iter; left time: 1551.0566s
+2024-08-14 23:26:40,854 P386173 INFO 	speed: 0.0843s/iter; left time: 1537.9231s
+2024-08-14 23:26:49,289 P386173 INFO 	speed: 0.0843s/iter; left time: 1531.2732s
+2024-08-14 23:26:57,747 P386173 INFO 	speed: 0.0846s/iter; left time: 1527.0689s
+2024-08-14 23:27:06,205 P386173 INFO 	speed: 0.0846s/iter; left time: 1518.4076s
+2024-08-14 23:27:14,703 P386173 INFO 	speed: 0.0850s/iter; left time: 1517.1777s
+2024-08-14 23:27:23,096 P386173 INFO 	speed: 0.0839s/iter; left time: 1490.0824s
+2024-08-14 23:27:31,487 P386173 INFO 	speed: 0.0839s/iter; left time: 1481.4041s
+2024-08-14 23:27:40,151 P386173 INFO 	speed: 0.0866s/iter; left time: 1520.8203s
+2024-08-14 23:27:48,866 P386173 INFO 	speed: 0.0871s/iter; left time: 1521.0116s
+2024-08-14 23:27:57,795 P386173 INFO 	speed: 0.0893s/iter; left time: 1549.5647s
+2024-08-14 23:28:06,778 P386173 INFO 	speed: 0.0898s/iter; left time: 1549.9738s
+2024-08-14 23:28:15,386 P386173 INFO 	speed: 0.0861s/iter; left time: 1476.5735s
+2024-08-14 23:28:23,774 P386173 INFO 	speed: 0.0839s/iter; left time: 1430.4759s
+2024-08-14 23:28:32,228 P386173 INFO 	speed: 0.0845s/iter; left time: 1433.2526s
+2024-08-14 23:28:40,682 P386173 INFO 	speed: 0.0845s/iter; left time: 1424.8521s
+2024-08-14 23:28:49,139 P386173 INFO 	speed: 0.0846s/iter; left time: 1416.8272s
+2024-08-14 23:28:57,634 P386173 INFO 	speed: 0.0849s/iter; left time: 1414.7052s
+2024-08-14 23:29:06,131 P386173 INFO 	speed: 0.0850s/iter; left time: 1406.4842s
+2024-08-14 23:29:14,575 P386173 INFO 	speed: 0.0844s/iter; left time: 1389.4214s
+2024-08-14 23:29:23,045 P386173 INFO 	speed: 0.0847s/iter; left time: 1385.0794s
+2024-08-14 23:29:31,498 P386173 INFO 	speed: 0.0845s/iter; left time: 1374.0184s
+2024-08-14 23:29:39,947 P386173 INFO 	speed: 0.0845s/iter; left time: 1364.7149s
+2024-08-14 23:29:48,393 P386173 INFO 	speed: 0.0845s/iter; left time: 1355.9798s
+2024-08-14 23:29:56,890 P386173 INFO 	speed: 0.0850s/iter; left time: 1355.5983s
+2024-08-14 23:30:05,408 P386173 INFO 	speed: 0.0852s/iter; left time: 1350.3520s
+2024-08-14 23:30:13,920 P386173 INFO 	speed: 0.0851s/iter; left time: 1340.9678s
+2024-08-14 23:30:22,367 P386173 INFO 	speed: 0.0845s/iter; left time: 1322.3647s
+2024-08-14 23:30:30,807 P386173 INFO 	speed: 0.0844s/iter; left time: 1312.7037s
+2024-08-14 23:30:39,297 P386173 INFO 	speed: 0.0849s/iter; left time: 1311.9132s
+2024-08-14 23:30:47,753 P386173 INFO 	speed: 0.0846s/iter; left time: 1298.3283s
+2024-08-14 23:30:56,149 P386173 INFO 	speed: 0.0840s/iter; left time: 1280.8172s
+2024-08-14 23:31:04,543 P386173 INFO 	speed: 0.0839s/iter; left time: 1271.9225s
+2024-08-14 23:31:12,960 P386173 INFO 	speed: 0.0842s/iter; left time: 1267.0733s
+2024-08-14 23:31:21,360 P386173 INFO 	speed: 0.0840s/iter; left time: 1256.1528s
+2024-08-14 23:31:29,767 P386173 INFO 	speed: 0.0841s/iter; left time: 1248.7645s
+2024-08-14 23:31:38,263 P386173 INFO 	speed: 0.0850s/iter; left time: 1253.4594s
+2024-08-14 23:31:46,686 P386173 INFO 	speed: 0.0842s/iter; left time: 1234.2371s
+2024-08-14 23:31:55,189 P386173 INFO 	speed: 0.0850s/iter; left time: 1237.5167s
+2024-08-14 23:32:03,639 P386173 INFO 	speed: 0.0845s/iter; left time: 1221.3919s
+2024-08-14 23:32:12,090 P386173 INFO 	speed: 0.0845s/iter; left time: 1213.0103s
+2024-08-14 23:32:20,640 P386173 INFO 	speed: 0.0855s/iter; left time: 1218.5960s
+2024-08-14 23:32:28,993 P386173 INFO 	speed: 0.0835s/iter; left time: 1182.3616s
+2024-08-14 23:32:37,339 P386173 INFO 	speed: 0.0835s/iter; left time: 1172.8786s
+2024-08-14 23:32:45,688 P386173 INFO 	speed: 0.0835s/iter; left time: 1165.0095s
+2024-08-14 23:32:54,289 P386173 INFO 	speed: 0.0860s/iter; left time: 1191.5866s
+2024-08-14 23:33:02,830 P386173 INFO 	speed: 0.0854s/iter; left time: 1174.6765s
+2024-08-14 23:33:07,467 P386173 INFO Epoch: 8 cost time: 583.2308387756348
+2024-08-14 23:33:07,500 P386173 INFO Epoch: 8, Steps: 6851 | Train Loss: -48.2274074 Vali Loss: 0.0000000 
+2024-08-14 23:33:07,500 P386173 INFO Updating learning rate to 7.8125e-07
+2024-08-14 23:33:16,093 P386173 INFO 	speed: 0.1326s/iter; left time: 1804.0859s
+2024-08-14 23:33:24,862 P386173 INFO 	speed: 0.0877s/iter; left time: 1184.1105s
+2024-08-14 23:33:33,717 P386173 INFO 	speed: 0.0885s/iter; left time: 1186.7806s
+2024-08-14 23:33:42,229 P386173 INFO 	speed: 0.0851s/iter; left time: 1132.4144s
+2024-08-14 23:33:50,632 P386173 INFO 	speed: 0.0840s/iter; left time: 1109.4179s
+2024-08-14 23:33:59,232 P386173 INFO 	speed: 0.0860s/iter; left time: 1126.8403s
+2024-08-14 23:34:08,022 P386173 INFO 	speed: 0.0879s/iter; left time: 1142.9084s
+2024-08-14 23:34:16,862 P386173 INFO 	speed: 0.0884s/iter; left time: 1140.5963s
+2024-08-14 23:34:25,380 P386173 INFO 	speed: 0.0852s/iter; left time: 1090.5419s
+2024-08-14 23:34:34,048 P386173 INFO 	speed: 0.0867s/iter; left time: 1101.0034s
+2024-08-14 23:34:42,603 P386173 INFO 	speed: 0.0856s/iter; left time: 1078.2360s
+2024-08-14 23:34:51,416 P386173 INFO 	speed: 0.0881s/iter; left time: 1101.8652s
+2024-08-14 23:35:00,184 P386173 INFO 	speed: 0.0877s/iter; left time: 1087.4915s
+2024-08-14 23:35:08,920 P386173 INFO 	speed: 0.0874s/iter; left time: 1074.7385s
+2024-08-14 23:35:17,381 P386173 INFO 	speed: 0.0846s/iter; left time: 1032.4877s
+2024-08-14 23:35:25,807 P386173 INFO 	speed: 0.0843s/iter; left time: 1019.7258s
+2024-08-14 23:35:34,208 P386173 INFO 	speed: 0.0840s/iter; left time: 1008.4087s
+2024-08-14 23:35:43,010 P386173 INFO 	speed: 0.0880s/iter; left time: 1047.6647s
+2024-08-14 23:35:51,715 P386173 INFO 	speed: 0.0870s/iter; left time: 1027.4096s
+2024-08-14 23:36:00,480 P386173 INFO 	speed: 0.0876s/iter; left time: 1025.7395s
+2024-08-14 23:36:08,964 P386173 INFO 	speed: 0.0848s/iter; left time: 984.4034s
+2024-08-14 23:36:17,588 P386173 INFO 	speed: 0.0862s/iter; left time: 991.9881s
+2024-08-14 23:36:26,262 P386173 INFO 	speed: 0.0867s/iter; left time: 989.1359s
+2024-08-14 23:36:34,691 P386173 INFO 	speed: 0.0843s/iter; left time: 952.7112s
+2024-08-14 23:36:43,132 P386173 INFO 	speed: 0.0844s/iter; left time: 945.5442s
+2024-08-14 23:36:51,562 P386173 INFO 	speed: 0.0843s/iter; left time: 935.9660s
+2024-08-14 23:37:00,191 P386173 INFO 	speed: 0.0863s/iter; left time: 949.4713s
+2024-08-14 23:37:08,767 P386173 INFO 	speed: 0.0858s/iter; left time: 935.0003s
+2024-08-14 23:37:17,232 P386173 INFO 	speed: 0.0847s/iter; left time: 914.4914s
+2024-08-14 23:37:25,654 P386173 INFO 	speed: 0.0842s/iter; left time: 901.4001s
+2024-08-14 23:37:34,066 P386173 INFO 	speed: 0.0841s/iter; left time: 891.9049s
+2024-08-14 23:37:42,490 P386173 INFO 	speed: 0.0842s/iter; left time: 884.7164s
+2024-08-14 23:37:50,910 P386173 INFO 	speed: 0.0842s/iter; left time: 875.8849s
+2024-08-14 23:37:59,390 P386173 INFO 	speed: 0.0848s/iter; left time: 873.7002s
+2024-08-14 23:38:07,801 P386173 INFO 	speed: 0.0841s/iter; left time: 858.2002s
+2024-08-14 23:38:16,204 P386173 INFO 	speed: 0.0840s/iter; left time: 848.8999s
+2024-08-14 23:38:24,617 P386173 INFO 	speed: 0.0841s/iter; left time: 841.4978s
+2024-08-14 23:38:33,195 P386173 INFO 	speed: 0.0858s/iter; left time: 849.5528s
+2024-08-14 23:38:41,621 P386173 INFO 	speed: 0.0842s/iter; left time: 825.8940s
+2024-08-14 23:38:50,051 P386173 INFO 	speed: 0.0843s/iter; left time: 817.9847s
+2024-08-14 23:38:58,496 P386173 INFO 	speed: 0.0844s/iter; left time: 810.9282s
+2024-08-14 23:39:07,154 P386173 INFO 	speed: 0.0866s/iter; left time: 822.7965s
+2024-08-14 23:39:15,806 P386173 INFO 	speed: 0.0865s/iter; left time: 813.5280s
+2024-08-14 23:39:24,319 P386173 INFO 	speed: 0.0851s/iter; left time: 791.9905s
+2024-08-14 23:39:33,040 P386173 INFO 	speed: 0.0872s/iter; left time: 802.5056s
+2024-08-14 23:39:41,532 P386173 INFO 	speed: 0.0849s/iter; left time: 773.0118s
+2024-08-14 23:39:49,952 P386173 INFO 	speed: 0.0842s/iter; left time: 758.0822s
+2024-08-14 23:39:58,480 P386173 INFO 	speed: 0.0853s/iter; left time: 759.2418s
+2024-08-14 23:40:07,156 P386173 INFO 	speed: 0.0868s/iter; left time: 763.6973s
+2024-08-14 23:40:15,558 P386173 INFO 	speed: 0.0840s/iter; left time: 731.2635s
+2024-08-14 23:40:24,094 P386173 INFO 	speed: 0.0853s/iter; left time: 734.2650s
+2024-08-14 23:40:32,637 P386173 INFO 	speed: 0.0854s/iter; left time: 726.4002s
+2024-08-14 23:40:41,358 P386173 INFO 	speed: 0.0872s/iter; left time: 732.8841s
+2024-08-14 23:40:49,780 P386173 INFO 	speed: 0.0842s/iter; left time: 699.2058s
+2024-08-14 23:40:58,193 P386173 INFO 	speed: 0.0841s/iter; left time: 690.1185s
+2024-08-14 23:41:06,602 P386173 INFO 	speed: 0.0841s/iter; left time: 681.3846s
+2024-08-14 23:41:15,172 P386173 INFO 	speed: 0.0857s/iter; left time: 685.8545s
+2024-08-14 23:41:23,819 P386173 INFO 	speed: 0.0865s/iter; left time: 683.3045s
+2024-08-14 23:41:32,278 P386173 INFO 	speed: 0.0846s/iter; left time: 660.0816s
+2024-08-14 23:41:40,814 P386173 INFO 	speed: 0.0854s/iter; left time: 657.5320s
+2024-08-14 23:41:49,758 P386173 INFO 	speed: 0.0894s/iter; left time: 679.9786s
+2024-08-14 23:41:58,705 P386173 INFO 	speed: 0.0895s/iter; left time: 671.2694s
+2024-08-14 23:42:07,631 P386173 INFO 	speed: 0.0893s/iter; left time: 660.8247s
+2024-08-14 23:42:16,357 P386173 INFO 	speed: 0.0873s/iter; left time: 637.2382s
+2024-08-14 23:42:25,220 P386173 INFO 	speed: 0.0886s/iter; left time: 638.3682s
+2024-08-14 23:42:33,983 P386173 INFO 	speed: 0.0876s/iter; left time: 622.4199s
+2024-08-14 23:42:42,461 P386173 INFO 	speed: 0.0848s/iter; left time: 593.7335s
+2024-08-14 23:42:50,929 P386173 INFO 	speed: 0.0847s/iter; left time: 584.4964s
+2024-08-14 23:42:55,343 P386173 INFO Epoch: 9 cost time: 587.8425726890564
+2024-08-14 23:42:55,375 P386173 INFO Epoch: 9, Steps: 6851 | Train Loss: -48.2273968 Vali Loss: 0.0000000 
+2024-08-14 23:42:55,375 P386173 INFO Updating learning rate to 3.90625e-07
+2024-08-14 23:43:03,875 P386173 INFO 	speed: 0.1295s/iter; left time: 874.0955s
+2024-08-14 23:43:12,474 P386173 INFO 	speed: 0.0860s/iter; left time: 572.0230s
+2024-08-14 23:43:21,430 P386173 INFO 	speed: 0.0896s/iter; left time: 586.7439s
+2024-08-14 23:43:30,016 P386173 INFO 	speed: 0.0859s/iter; left time: 554.0122s
+2024-08-14 23:43:38,482 P386173 INFO 	speed: 0.0847s/iter; left time: 537.7088s
+2024-08-14 23:43:46,905 P386173 INFO 	speed: 0.0842s/iter; left time: 526.5904s
+2024-08-14 23:43:55,319 P386173 INFO 	speed: 0.0841s/iter; left time: 517.6195s
+2024-08-14 23:44:03,734 P386173 INFO 	speed: 0.0842s/iter; left time: 509.2982s
+2024-08-14 23:44:12,156 P386173 INFO 	speed: 0.0842s/iter; left time: 501.2637s
+2024-08-14 23:44:20,569 P386173 INFO 	speed: 0.0841s/iter; left time: 492.2852s
+2024-08-14 23:44:28,974 P386173 INFO 	speed: 0.0841s/iter; left time: 483.4640s
+2024-08-14 23:44:37,414 P386173 INFO 	speed: 0.0844s/iter; left time: 477.0488s
+2024-08-14 23:44:46,017 P386173 INFO 	speed: 0.0860s/iter; left time: 477.5933s
+2024-08-14 23:44:54,422 P386173 INFO 	speed: 0.0841s/iter; left time: 458.2505s
+2024-08-14 23:45:02,890 P386173 INFO 	speed: 0.0847s/iter; left time: 453.2059s
+2024-08-14 23:45:11,297 P386173 INFO 	speed: 0.0841s/iter; left time: 441.5292s
+2024-08-14 23:45:19,698 P386173 INFO 	speed: 0.0840s/iter; left time: 432.8109s
+2024-08-14 23:45:28,081 P386173 INFO 	speed: 0.0838s/iter; left time: 423.4737s
+2024-08-14 23:45:36,469 P386173 INFO 	speed: 0.0839s/iter; left time: 415.3716s
+2024-08-14 23:45:44,816 P386173 INFO 	speed: 0.0835s/iter; left time: 404.9822s
+2024-08-14 23:45:53,175 P386173 INFO 	speed: 0.0836s/iter; left time: 397.2086s
+2024-08-14 23:46:01,522 P386173 INFO 	speed: 0.0835s/iter; left time: 388.3144s
+2024-08-14 23:46:09,867 P386173 INFO 	speed: 0.0834s/iter; left time: 379.8575s
+2024-08-14 23:46:18,210 P386173 INFO 	speed: 0.0834s/iter; left time: 371.4135s
+2024-08-14 23:46:26,619 P386173 INFO 	speed: 0.0841s/iter; left time: 365.9465s
+2024-08-14 23:46:35,029 P386173 INFO 	speed: 0.0841s/iter; left time: 357.5944s
+2024-08-14 23:46:43,674 P386173 INFO 	speed: 0.0864s/iter; left time: 358.9266s
+2024-08-14 23:46:52,519 P386173 INFO 	speed: 0.0885s/iter; left time: 358.4197s
+2024-08-14 23:47:01,243 P386173 INFO 	speed: 0.0872s/iter; left time: 344.7409s
+2024-08-14 23:47:09,993 P386173 INFO 	speed: 0.0875s/iter; left time: 337.0734s
+2024-08-14 23:47:18,838 P386173 INFO 	speed: 0.0884s/iter; left time: 331.8304s
+2024-08-14 23:47:27,695 P386173 INFO 	speed: 0.0886s/iter; left time: 323.4531s
+2024-08-14 23:47:36,499 P386173 INFO 	speed: 0.0880s/iter; left time: 312.7340s
+2024-08-14 23:47:45,342 P386173 INFO 	speed: 0.0884s/iter; left time: 305.2522s
+2024-08-14 23:47:54,164 P386173 INFO 	speed: 0.0882s/iter; left time: 295.7090s
+2024-08-14 23:48:02,983 P386173 INFO 	speed: 0.0882s/iter; left time: 286.7939s
+2024-08-14 23:48:11,795 P386173 INFO 	speed: 0.0881s/iter; left time: 277.7366s
+2024-08-14 23:48:20,617 P386173 INFO 	speed: 0.0882s/iter; left time: 269.2364s
+2024-08-14 23:48:29,407 P386173 INFO 	speed: 0.0879s/iter; left time: 259.4798s
+2024-08-14 23:48:38,228 P386173 INFO 	speed: 0.0882s/iter; left time: 251.5613s
+2024-08-14 23:48:46,943 P386173 INFO 	speed: 0.0872s/iter; left time: 239.8524s
+2024-08-14 23:48:55,522 P386173 INFO 	speed: 0.0858s/iter; left time: 227.4978s
+2024-08-14 23:49:04,315 P386173 INFO 	speed: 0.0879s/iter; left time: 224.3904s
+2024-08-14 23:49:13,127 P386173 INFO 	speed: 0.0881s/iter; left time: 216.0839s
+2024-08-14 23:49:21,930 P386173 INFO 	speed: 0.0880s/iter; left time: 207.0448s
+2024-08-14 23:49:30,747 P386173 INFO 	speed: 0.0882s/iter; left time: 198.5470s
+2024-08-14 23:49:39,550 P386173 INFO 	speed: 0.0880s/iter; left time: 189.4313s
+2024-08-14 23:49:48,349 P386173 INFO 	speed: 0.0880s/iter; left time: 180.5610s
+2024-08-14 23:49:57,166 P386173 INFO 	speed: 0.0882s/iter; left time: 172.0991s
+2024-08-14 23:50:05,986 P386173 INFO 	speed: 0.0882s/iter; left time: 163.3444s
+2024-08-14 23:50:14,811 P386173 INFO 	speed: 0.0882s/iter; left time: 154.6083s
+2024-08-14 23:50:23,644 P386173 INFO 	speed: 0.0883s/iter; left time: 145.9157s
+2024-08-14 23:50:32,466 P386173 INFO 	speed: 0.0882s/iter; left time: 136.9240s
+2024-08-14 23:50:41,275 P386173 INFO 	speed: 0.0881s/iter; left time: 127.9026s
+2024-08-14 23:50:50,084 P386173 INFO 	speed: 0.0881s/iter; left time: 119.0979s
+2024-08-14 23:50:59,080 P386173 INFO 	speed: 0.0900s/iter; left time: 112.6285s
+2024-08-14 23:51:07,955 P386173 INFO 	speed: 0.0887s/iter; left time: 102.2388s
+2024-08-14 23:51:16,834 P386173 INFO 	speed: 0.0888s/iter; left time: 93.3976s
+2024-08-14 23:51:25,689 P386173 INFO 	speed: 0.0886s/iter; left time: 84.3012s
+2024-08-14 23:51:34,571 P386173 INFO 	speed: 0.0888s/iter; left time: 75.6733s
+2024-08-14 23:51:43,453 P386173 INFO 	speed: 0.0888s/iter; left time: 66.7954s
+2024-08-14 23:51:52,336 P386173 INFO 	speed: 0.0888s/iter; left time: 57.9146s
+2024-08-14 23:52:01,282 P386173 INFO 	speed: 0.0895s/iter; left time: 49.3818s
+2024-08-14 23:52:10,157 P386173 INFO 	speed: 0.0888s/iter; left time: 40.1153s
+2024-08-14 23:52:19,027 P386173 INFO 	speed: 0.0887s/iter; left time: 31.2210s
+2024-08-14 23:52:27,889 P386173 INFO 	speed: 0.0886s/iter; left time: 22.3313s
+2024-08-14 23:52:36,776 P386173 INFO 	speed: 0.0889s/iter; left time: 13.5084s
+2024-08-14 23:52:45,697 P386173 INFO 	speed: 0.0892s/iter; left time: 4.6386s
+2024-08-14 23:52:50,364 P386173 INFO Epoch: 10 cost time: 594.9884312152863
+2024-08-14 23:52:50,398 P386173 INFO Epoch: 10, Steps: 6851 | Train Loss: -48.2273948 Vali Loss: 0.0000000 
+2024-08-14 23:52:50,398 P386173 INFO Updating learning rate to 1.953125e-07
+2024-08-14 23:52:50,412 P386173 INFO ======================TEST MODE======================
+2024-08-14 23:53:21,475 P386173 INFO ======================TEST MODE======================
+2024-08-14 23:55:16,387 P386173 INFO Saving hdf5 to ./benchmark_exp_details/F8Stuck/anomaly_transformer/anomaly_transformer_F8Stuck/F8Stuck/score_F8Stuck.hdf5
+2024-08-14 23:55:16,391 P386173 INFO Saving results for F8Stuck done.
+2024-08-14 23:55:16,391 P386173 INFO Loading hdf5 from ./benchmark_exp_details/F8Stuck/anomaly_transformer/anomaly_transformer_F8Stuck/F8Stuck/score_F8Stuck.hdf5
+2024-08-14 23:55:16,393 P386173 INFO Searching for the best threshod..
+2024-08-14 23:55:32,996 P386173 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-14 23:55:32,997 P386173 INFO [POT] Train score max: 0.00010056400060420856, min: 2.826445674730671e-11
+2024-08-14 23:55:32,997 P386173 INFO [POT] Test score max: 8.078737300820649e-05, min: 4.78435173423275e-11
+2024-08-14 23:55:33,002 P386173 INFO n_init: 876915, level: 0.99, level*n_init: 868145
+2024-08-14 23:55:33,031 P386173 INFO Hit level=0.99
+2024-08-14 23:55:33,054 P386173 INFO Searching for the best threshod..
+2024-08-14 23:55:47,371 P386173 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-14 23:55:47,372 P386173 INFO [POT] Train score max: 0.00010056400060420856, min: 2.826445674730671e-11
+2024-08-14 23:55:47,372 P386173 INFO [POT] Test score max: 8.078737300820649e-05, min: 4.78435173423275e-11
+2024-08-14 23:55:47,377 P386173 INFO n_init: 876915, level: 0.99, level*n_init: 868145
+2024-08-14 23:55:47,404 P386173 INFO Hit level=0.99
+2024-08-14 23:55:47,427 P386173 INFO Pred pos 2393/236906, Label pos 22500/236906
+2024-08-14 23:55:47,666 P386173 INFO Pred pos 25364/236906, Label pos 22500/236906
+2024-08-14 23:55:47,905 P386173 INFO Pred pos 21537/236906, Label pos 22500/236906
+2024-08-14 23:55:48,119 P386173 INFO Pred pos 25364/236906, Label pos 22500/236906
+2024-08-14 23:55:48,334 P386173 INFO {
+    "best": "{'length': 236906, 'f1': 0.8261689034221223, 'pc': 0.8084888888888889, 'rc': 0.8446394576774853, 'delay': 0.029462546935897102}",
+    "best_adjusted": "{'length': 236906, 'f1_adjusted': 0.9969868840836583, 'pc_adjusted': 1.0, 'rc_adjusted': 0.9939918713553632, 'delay': 0.11038546762546937}",
+    "dataset_id": "F8Stuck",
+    "exp_id": "anomaly_transformer_F8Stuck",
+    "model_id": "anomaly_transformer",
+    "nb_epoch": "10",
+    "nb_eval_entity": "1",
+    "nb_total_entity": "1",
+    "pot": "{'length': 236906, 'f1': 0.8038609393280963, 'pc': 0.8550222222222222, 'rc': 0.7584765809809179, 'delay': 0.027999132594433627}",
+    "pot_adjusted": "{'length': 236906, 'f1_adjusted': 0.8801783828189179, 'pc_adjusted': 1.0, 'rc_adjusted': 0.7859987424020122, 'delay': 0.027999132594433627}",
+    "test_time": "31.059459924697876",
+    "train_time": "5975.79620051384",
+    "uptime": "20240814-221312"
+}
+2024-08-14 23:55:48,334 P386173 INFO Evaluated 1/1 entities.
+2024-08-14 23:55:48,334 P386173 INFO File ./benchmark_results/F8Stuck/bench_results.csv exists, loading directly.
+2024-08-14 23:55:48,339 P386173 INFO Appended exp results to ./benchmark_results/F8Stuck/bench_results.csv.

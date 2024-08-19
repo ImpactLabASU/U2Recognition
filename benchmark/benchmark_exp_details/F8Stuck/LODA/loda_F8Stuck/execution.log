@@ -1,0 +1,65 @@
+2024-08-15 09:56:33,448 P430688 INFO Using device: cuda: 0
+2024-08-15 09:56:33,448 P430688 INFO {
+    "benchmark_dir": "./benchmark_results",
+    "data_root": "../data/F8Stuck/",
+    "dataset": "F8Stuck",
+    "dataset_id": "F8Stuck",
+    "device": "0",
+    "dim": "4",
+    "entities": "['F8Stuck']",
+    "eval": "{'metrics': ['f1', 'delay'], 'pot_params': {'q': 0.01, 'level': [0.99, 0.98, 0.97, 0.9, 0.8], 'dynamic': False}, 'best_params': {'target_metric': 'f1', 'target_direction': 'max'}, 'thresholding': ['best', 'pot'], 'point_adjustment': [True, False]}",
+    "exp_id": "loda_F8Stuck",
+    "model_id": "LODA",
+    "model_root": "./benchmark_exp_details/F8Stuck/LODA/loda_F8Stuck",
+    "n_bins": "10",
+    "n_random_cuts": "100",
+    "normalize": "minmax",
+    "nrows": "None",
+    "test_label_postfix": "test_label.pkl",
+    "test_postfix": "test.pkl",
+    "train_postfix": "train.pkl",
+    "uptime": "20240815-095633",
+    "valid_ratio": "0"
+}
+2024-08-15 09:56:33,448 P430688 INFO Loading data from ../data/F8Stuck/
+2024-08-15 09:56:33,482 P430688 INFO Loading 1 entities done.
+2024-08-15 09:56:33,482 P430688 INFO Train/Valid/Test: 877015/0/237006 lines.
+2024-08-15 09:56:33,482 P430688 INFO Normalizing data with minmax
+2024-08-15 09:56:33,506 P430688 INFO Fitting dataset: F8Stuck
+2024-08-15 09:56:36,929 P430688 INFO Saving hdf5 to ./benchmark_exp_details/F8Stuck/LODA/loda_F8Stuck/F8Stuck/score_F8Stuck.hdf5
+2024-08-15 09:56:36,937 P430688 INFO Saving results for F8Stuck done.
+2024-08-15 09:56:36,937 P430688 INFO Loading hdf5 from ./benchmark_exp_details/F8Stuck/LODA/loda_F8Stuck/F8Stuck/score_F8Stuck.hdf5
+2024-08-15 09:56:36,940 P430688 INFO Searching for the best threshod..
+2024-08-15 09:56:47,629 P430688 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-15 09:56:47,630 P430688 INFO [POT] Train score max: 0.07639425317575993, min: 0.016020968099888476
+2024-08-15 09:56:47,635 P430688 INFO [POT] Test score max: 0.07639425317575993, min: 0.016020968099888476
+2024-08-15 09:56:47,650 P430688 INFO n_init: 877015, level: 0.99, level*n_init: 868244
+2024-08-15 09:56:47,682 P430688 INFO Hit level=0.99
+2024-08-15 09:56:47,704 P430688 INFO Searching for the best threshod..
+2024-08-15 09:56:56,147 P430688 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-15 09:56:56,148 P430688 INFO [POT] Train score max: 0.07639425317575993, min: 0.016020968099888476
+2024-08-15 09:56:56,148 P430688 INFO [POT] Test score max: 0.07639425317575993, min: 0.016020968099888476
+2024-08-15 09:56:56,161 P430688 INFO n_init: 877015, level: 0.99, level*n_init: 868244
+2024-08-15 09:56:56,192 P430688 INFO Hit level=0.99
+2024-08-15 09:56:56,215 P430688 INFO Pred pos 4814/237006, Label pos 22005/237006
+2024-08-15 09:56:56,706 P430688 INFO Pred pos 27639/237006, Label pos 22005/237006
+2024-08-15 09:56:57,184 P430688 INFO Pred pos 26339/237006, Label pos 22005/237006
+2024-08-15 09:56:57,655 P430688 INFO Pred pos 27639/237006, Label pos 22005/237006
+2024-08-15 09:56:58,104 P430688 INFO {
+    "best": "{'length': 237006, 'f1': 0.7813585967234817, 'pc': 0.8583049306975687, 'rc': 0.7170735411367174, 'delay': 0.12724780013763495}",
+    "best_adjusted": "{'length': 237006, 'f1_adjusted': 0.9126185616520591, 'pc_adjusted': 0.8635764598954783, 'rc_adjusted': 0.9675661914460285, 'delay': 0.39538693938341213}",
+    "dataset_id": "F8Stuck",
+    "exp_id": "loda_F8Stuck",
+    "model_id": "LODA",
+    "nb_epoch": "1",
+    "nb_eval_entity": "1",
+    "nb_total_entity": "1",
+    "pot": "{'length': 237006, 'f1': 0.7791878172588832, 'pc': 0.8789366053169734, 'rc': 0.6997720612178443, 'delay': 0.06565901787216696}",
+    "pot_adjusted": "{'length': 237006, 'f1_adjusted': 0.8413626978664831, 'pc_adjusted': 1.0, 'rc_adjusted': 0.7261657261657262, 'delay': 0.06565901787216696}",
+    "test_time": "0.2938544750213623",
+    "train_time": "2.094648599624634",
+    "uptime": "20240815-095633"
+}
+2024-08-15 09:56:58,104 P430688 INFO Evaluated 1/1 entities.
+2024-08-15 09:56:58,104 P430688 INFO File ./benchmark_results/F8Stuck/bench_results.csv exists, loading directly.
+2024-08-15 09:56:58,108 P430688 INFO Appended exp results to ./benchmark_results/F8Stuck/bench_results.csv.

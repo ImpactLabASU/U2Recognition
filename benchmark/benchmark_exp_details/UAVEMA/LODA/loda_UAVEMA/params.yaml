@@ -1,0 +1,42 @@
+benchmark_dir: ./benchmark_results
+data_root: ../data/UAVEMA/
+dataset: UAVEMA
+dataset_id: UAVEMA
+device: 0
+dim: 3
+entities:
+- UAVEMA
+eval:
+  best_params:
+    target_direction: max
+    target_metric: f1
+  metrics:
+  - f1
+  - delay
+  point_adjustment:
+  - true
+  - false
+  pot_params:
+    dynamic: false
+    level:
+    - 0.99
+    - 0.98
+    - 0.97
+    - 0.9
+    - 0.8
+    q: 0.01
+  thresholding:
+  - best
+  - pot
+exp_id: loda_UAVEMA
+model_id: LODA
+model_root: ./benchmark_exp_details/UAVEMA/LODA/loda_UAVEMA
+n_bins: 10
+n_random_cuts: 100
+normalize: minmax
+nrows: null
+test_label_postfix: test_label.pkl
+test_postfix: test.pkl
+train_postfix: train.pkl
+uptime: 20240819-113947
+valid_ratio: 0

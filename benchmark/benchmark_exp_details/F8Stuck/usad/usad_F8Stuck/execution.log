@@ -1,0 +1,92 @@
+2024-08-14 23:17:29,335 P388352 INFO Using device: cuda: 1
+2024-08-14 23:17:29,335 P388352 INFO {
+    "batch_size": "512",
+    "benchmark_dir": "./benchmark_results",
+    "data_root": "../data/F8Stuck/",
+    "dataset": "F8Stuck",
+    "dataset_id": "F8Stuck",
+    "device": "1",
+    "dim": "4",
+    "entities": "['F8Stuck']",
+    "eval": "{'metrics': ['f1', 'delay'], 'pot_params': {'q': 0.01, 'level': [0.99, 0.98, 0.97, 0.9, 0.8], 'dynamic': False}, 'best_params': {'target_metric': 'f1', 'target_direction': 'max'}, 'thresholding': ['best', 'pot'], 'point_adjustment': [True, False]}",
+    "exp_id": "usad_F8Stuck",
+    "hidden_size": "64",
+    "lr": "0.001",
+    "model_id": "usad",
+    "model_root": "./benchmark_exp_details/F8Stuck/usad/usad_F8Stuck",
+    "nb_epoch": "10",
+    "normalize": "minmax",
+    "nrows": "None",
+    "num_workers": "1",
+    "stride": "1",
+    "test_label_postfix": "test_label.pkl",
+    "test_postfix": "test.pkl",
+    "train_postfix": "train.pkl",
+    "uptime": "20240814-231729",
+    "valid_ratio": "0",
+    "window_size": "1000"
+}
+2024-08-14 23:17:29,335 P388352 INFO Loading data from ../data/F8Stuck/
+2024-08-14 23:17:29,368 P388352 INFO Loading 1 entities done.
+2024-08-14 23:17:29,368 P388352 INFO Train/Valid/Test: 877015/0/237006 lines.
+2024-08-14 23:17:29,368 P388352 INFO Normalizing data with minmax
+2024-08-14 23:17:29,389 P388352 INFO Generating sliding windows (size 1000).
+2024-08-14 23:17:34,776 P388352 INFO Windows for train #: (876015, 1000, 4)
+2024-08-14 23:17:36,435 P388352 INFO Windows for test #: (876015, 1000, 4)
+2024-08-14 23:17:36,435 P388352 INFO Fitting dataset: F8Stuck
+2024-08-14 23:17:38,155 P388352 INFO Training epoch: 0..
+2024-08-14 23:20:17,840 P388352 INFO Training epoch: 0 done.
+2024-08-14 23:20:17,841 P388352 INFO Training epoch: 1..
+2024-08-14 23:23:02,395 P388352 INFO Training epoch: 1 done.
+2024-08-14 23:23:02,395 P388352 INFO Training epoch: 2..
+2024-08-14 23:25:44,130 P388352 INFO Training epoch: 2 done.
+2024-08-14 23:25:44,130 P388352 INFO Training epoch: 3..
+2024-08-14 23:28:25,894 P388352 INFO Training epoch: 3 done.
+2024-08-14 23:28:25,894 P388352 INFO Training epoch: 4..
+2024-08-14 23:31:07,521 P388352 INFO Training epoch: 4 done.
+2024-08-14 23:31:07,521 P388352 INFO Training epoch: 5..
+2024-08-14 23:33:48,879 P388352 INFO Training epoch: 5 done.
+2024-08-14 23:33:48,879 P388352 INFO Training epoch: 6..
+2024-08-14 23:36:30,832 P388352 INFO Training epoch: 6 done.
+2024-08-14 23:36:30,832 P388352 INFO Training epoch: 7..
+2024-08-14 23:39:13,201 P388352 INFO Training epoch: 7 done.
+2024-08-14 23:39:13,201 P388352 INFO Training epoch: 8..
+2024-08-14 23:41:55,009 P388352 INFO Training epoch: 8 done.
+2024-08-14 23:41:55,009 P388352 INFO Training epoch: 9..
+2024-08-14 23:44:36,389 P388352 INFO Training epoch: 9 done.
+2024-08-14 23:45:08,802 P388352 INFO Saving hdf5 to ./benchmark_exp_details/F8Stuck/usad/usad_F8Stuck/F8Stuck/score_F8Stuck.hdf5
+2024-08-14 23:45:08,805 P388352 INFO Saving results for F8Stuck done.
+2024-08-14 23:45:08,806 P388352 INFO Loading hdf5 from ./benchmark_exp_details/F8Stuck/usad/usad_F8Stuck/F8Stuck/score_F8Stuck.hdf5
+2024-08-14 23:45:08,808 P388352 INFO Searching for the best threshod..
+2024-08-14 23:45:28,390 P388352 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-14 23:45:28,391 P388352 INFO [POT] Train score max: 0.11690326035022736, min: 0.006367309484630823
+2024-08-14 23:45:28,391 P388352 INFO [POT] Test score max: 0.1306367814540863, min: 0.017145395278930664
+2024-08-14 23:45:28,396 P388352 INFO n_init: 876015, level: 0.99, level*n_init: 867254
+2024-08-14 23:45:28,428 P388352 INFO Hit level=0.99
+2024-08-14 23:45:28,450 P388352 INFO Searching for the best threshod..
+2024-08-14 23:45:45,790 P388352 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-14 23:45:45,790 P388352 INFO [POT] Train score max: 0.11690326035022736, min: 0.006367309484630823
+2024-08-14 23:45:45,791 P388352 INFO [POT] Test score max: 0.1306367814540863, min: 0.017145395278930664
+2024-08-14 23:45:45,795 P388352 INFO n_init: 876015, level: 0.99, level*n_init: 867254
+2024-08-14 23:45:45,828 P388352 INFO Hit level=0.99
+2024-08-14 23:45:45,852 P388352 INFO Pred pos 9536/236006, Label pos 27000/236006
+2024-08-14 23:45:46,098 P388352 INFO Pred pos 32284/236006, Label pos 27000/236006
+2024-08-14 23:45:46,343 P388352 INFO Pred pos 21456/236006, Label pos 27000/236006
+2024-08-14 23:45:46,569 P388352 INFO Pred pos 32284/236006, Label pos 27000/236006
+2024-08-14 23:45:46,793 P388352 INFO {
+    "best": "{'length': 236006, 'f1': 0.7439326399207529, 'pc': 0.6675555555555556, 'rc': 0.8400447427293065, 'delay': 0.42008319330560223}",
+    "best_adjusted": "{'length': 236006, 'f1_adjusted': 0.9865356157626468, 'pc_adjusted': 1.0, 'rc_adjusted': 0.9734289937628439, 'delay': 0.7129164290278569}",
+    "dataset_id": "F8Stuck",
+    "exp_id": "usad_F8Stuck",
+    "model_id": "usad",
+    "nb_epoch": "10",
+    "nb_eval_entity": "1",
+    "nb_total_entity": "1",
+    "pot": "{'length': 236006, 'f1': 0.7373658997368598, 'pc': 0.8095185185185185, 'rc': 0.6770226737702887, 'delay': 0.26799991066669643}",
+    "pot_adjusted": "{'length': 236006, 'f1_adjusted': 0.8381579151597932, 'pc_adjusted': 1.0, 'rc_adjusted': 0.7214043337697384, 'delay': 0.26799991066669643}",
+    "test_time": "6.9735119342803955",
+    "train_time": "1619.039990901947",
+    "uptime": "20240814-231729"
+}
+2024-08-14 23:45:46,793 P388352 INFO Evaluated 1/1 entities.
+2024-08-14 23:45:46,796 P388352 INFO Appended exp results to ./benchmark_results/F8Stuck/bench_results.csv.

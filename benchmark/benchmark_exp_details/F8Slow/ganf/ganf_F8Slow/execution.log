@@ -1,0 +1,95 @@
+2024-08-15 14:51:24,203 P437616 INFO Using device: cuda: 0
+2024-08-15 14:51:24,203 P437616 INFO {
+    "alpha_init": "0.0",
+    "batch_norm": "False",
+    "batch_size": "512",
+    "benchmark_dir": "./benchmark_results",
+    "data_root": "../data/F8Slow/",
+    "dataset": "F8Slow",
+    "dataset_id": "F8Slow",
+    "device": "0",
+    "dim": "4",
+    "dropout": "0.1",
+    "entities": "['F8Slow']",
+    "eval": "{'metrics': ['f1', 'delay'], 'pot_params': {'q': 0.01, 'level': [0.99, 0.98, 0.97, 0.9, 0.8], 'dynamic': False}, 'best_params': {'target_metric': 'f1', 'target_direction': 'max'}, 'thresholding': ['best', 'pot'], 'point_adjustment': [True, False]}",
+    "exp_id": "ganf_F8Slow",
+    "h_tol": "0.0001",
+    "hidden_size": "32",
+    "input_size": "1",
+    "lambda1": "0.0",
+    "lr": "0.002",
+    "model_id": "ganf",
+    "model_root": "./benchmark_exp_details/F8Slow/ganf/ganf_F8Slow",
+    "n_blocks": "1",
+    "n_hidden": "1",
+    "nb_epoch": "10",
+    "normalize": "minmax",
+    "nrows": "None",
+    "num_workers": "1",
+    "rho_init": "1.0",
+    "rho_max": "1000000",
+    "shuffle": "True",
+    "stride": "1",
+    "test_label_postfix": "test_label.pkl",
+    "test_postfix": "test.pkl",
+    "train_postfix": "train.pkl",
+    "uptime": "20240815-145124",
+    "valid_ratio": "0",
+    "weight_decay": "0.0005",
+    "window_size": "100"
+}
+2024-08-15 14:51:24,203 P437616 INFO Loading data from ../data/F8Slow/
+2024-08-15 14:51:24,252 P437616 INFO Loading 1 entities done.
+2024-08-15 14:51:24,252 P437616 INFO Train/Valid/Test: 877015/0/843016 lines.
+2024-08-15 14:51:24,252 P437616 INFO Normalizing data with minmax
+2024-08-15 14:51:24,286 P437616 INFO Generating sliding windows (size 100).
+2024-08-15 14:51:25,134 P437616 INFO Windows for train #: (876915, 100, 4)
+2024-08-15 14:51:26,270 P437616 INFO Windows for test #: (876915, 100, 4)
+2024-08-15 14:51:26,270 P437616 INFO Fitting dataset: F8Slow
+2024-08-15 14:51:26,532 P437616 INFO Loading dataset
+2024-08-15 14:51:39,002 P437616 INFO Epoch: 1, train loss: -2.78
+2024-08-15 14:51:50,792 P437616 INFO Epoch: 2, train loss: -3.09
+2024-08-15 14:52:02,504 P437616 INFO Epoch: 3, train loss: -3.19
+2024-08-15 14:52:14,221 P437616 INFO Epoch: 4, train loss: -3.29
+2024-08-15 14:52:25,923 P437616 INFO Epoch: 5, train loss: -3.36
+2024-08-15 14:52:37,772 P437616 INFO Epoch: 6, train loss: -3.39
+2024-08-15 14:52:49,581 P437616 INFO Epoch: 7, train loss: -3.41
+2024-08-15 14:53:01,412 P437616 INFO Epoch: 8, train loss: -3.42
+2024-08-15 14:53:13,243 P437616 INFO Epoch: 9, train loss: -3.43
+2024-08-15 14:53:25,125 P437616 INFO Epoch: 10, train loss: -3.44
+2024-08-15 14:53:33,488 P437616 INFO Saving hdf5 to ./benchmark_exp_details/F8Slow/ganf/ganf_F8Slow/F8Slow/score_F8Slow.hdf5
+2024-08-15 14:53:33,495 P437616 INFO Saving results for F8Slow done.
+2024-08-15 14:53:33,495 P437616 INFO Loading hdf5 from ./benchmark_exp_details/F8Slow/ganf/ganf_F8Slow/F8Slow/score_F8Slow.hdf5
+2024-08-15 14:53:33,499 P437616 INFO Searching for the best threshod..
+2024-08-15 14:54:41,497 P437616 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-15 14:54:41,497 P437616 INFO [POT] Train score max: -3.479560136795044, min: -3.6015501022338867
+2024-08-15 14:54:41,498 P437616 INFO [POT] Test score max: -3.4796884059906006, min: -3.5945634841918945
+2024-08-15 14:54:41,503 P437616 INFO n_init: 876915, level: 0.99, level*n_init: 868145
+2024-08-15 14:54:41,600 P437616 INFO Hit level=0.99
+2024-08-15 14:54:41,670 P437616 INFO Searching for the best threshod..
+2024-08-15 14:55:43,627 P437616 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-15 14:55:43,627 P437616 INFO [POT] Train score max: -3.479560136795044, min: -3.6015501022338867
+2024-08-15 14:55:43,628 P437616 INFO [POT] Test score max: -3.4796884059906006, min: -3.5945634841918945
+2024-08-15 14:55:43,632 P437616 INFO n_init: 876915, level: 0.99, level*n_init: 868145
+2024-08-15 14:55:43,734 P437616 INFO Hit level=0.99
+2024-08-15 14:55:43,808 P437616 INFO Pred pos 8522/842916, Label pos 12300/842916
+2024-08-15 14:55:44,792 P437616 INFO Pred pos 9334/842916, Label pos 12300/842916
+2024-08-15 14:55:45,770 P437616 INFO Pred pos 280985/842916, Label pos 12300/842916
+2024-08-15 14:55:46,729 P437616 INFO Pred pos 9334/842916, Label pos 12300/842916
+2024-08-15 14:55:47,654 P437616 INFO {
+    "best": "{'length': 842916, 'f1': 0.06104642242187633, 'pc': 0.7278048780487805, 'rc': 0.0318593519227005, 'delay': 0.019024383902441138}",
+    "best_adjusted": "{'length': 842916, 'f1_adjusted': 0.7517648137395716, 'pc_adjusted': 1.0, 'rc_adjusted': 0.6022621554130148, 'delay': 0.04177384536995504}",
+    "dataset_id": "F8Slow",
+    "exp_id": "ganf_F8Slow",
+    "model_id": "ganf",
+    "nb_epoch": "10",
+    "nb_eval_entity": "1",
+    "nb_total_entity": "1",
+    "pot": "{'length': 842916, 'f1': 0.03688638254599242, 'pc': 0.032439024390243903, 'rc': 0.042746946646668095, 'delay': 0.04177384536995504}",
+    "pot_adjusted": "{'length': 842916, 'f1_adjusted': 0.7335619502012822, 'pc_adjusted': 1.0, 'rc_adjusted': 0.5792323993407111, 'delay': 0.04177384536995504}",
+    "test_time": "4.122092247009277",
+    "train_time": "118.76338863372803",
+    "uptime": "20240815-145124"
+}
+2024-08-15 14:55:47,654 P437616 INFO Evaluated 1/1 entities.
+2024-08-15 14:55:47,657 P437616 INFO Appended exp results to ./benchmark_results/F8Slow/bench_results.csv.

@@ -1,0 +1,38 @@
+2024-08-19 11:39:47,582 P512469 INFO Using device: cuda: 0
+2024-08-19 11:39:47,582 P512469 INFO {
+    "benchmark_dir": "./benchmark_results",
+    "data_root": "../data/UAVEMA/",
+    "dataset": "UAVEMA",
+    "dataset_id": "UAVEMA",
+    "device": "0",
+    "dim": "3",
+    "entities": "['UAVEMA']",
+    "eval": "{'metrics': ['f1', 'delay'], 'pot_params': {'q': 0.01, 'level': [0.99, 0.98, 0.97, 0.9, 0.8], 'dynamic': False}, 'best_params': {'target_metric': 'f1', 'target_direction': 'max'}, 'thresholding': ['best', 'pot'], 'point_adjustment': [True, False]}",
+    "exp_id": "loda_UAVEMA",
+    "model_id": "LODA",
+    "model_root": "./benchmark_exp_details/UAVEMA/LODA/loda_UAVEMA",
+    "n_bins": "10",
+    "n_random_cuts": "100",
+    "normalize": "minmax",
+    "nrows": "None",
+    "test_label_postfix": "test_label.pkl",
+    "test_postfix": "test.pkl",
+    "train_postfix": "train.pkl",
+    "uptime": "20240819-113947",
+    "valid_ratio": "0"
+}
+2024-08-19 11:39:47,582 P512469 INFO Loading data from ../data/UAVEMA/
+2024-08-19 11:39:47,591 P512469 INFO Loading 1 entities done.
+2024-08-19 11:39:47,591 P512469 INFO Train/Valid/Test: 240001/0/242006 lines.
+2024-08-19 11:39:47,591 P512469 INFO Normalizing data with minmax
+2024-08-19 11:39:47,602 P512469 INFO Fitting dataset: UAVEMA
+2024-08-19 11:39:48,551 P512469 INFO Saving hdf5 to ./benchmark_exp_details/UAVEMA/LODA/loda_UAVEMA/UAVEMA/score_UAVEMA.hdf5
+2024-08-19 11:39:48,554 P512469 INFO Saving results for UAVEMA done.
+2024-08-19 11:39:48,554 P512469 INFO Loading hdf5 from ./benchmark_exp_details/UAVEMA/LODA/loda_UAVEMA/UAVEMA/score_UAVEMA.hdf5
+2024-08-19 11:39:48,556 P512469 INFO Searching for the best threshod..
+2024-08-19 11:39:59,285 P512469 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-19 11:39:59,285 P512469 INFO [POT] Train score max: 0.053510447245371226, min: 0.01565115980491024
+2024-08-19 11:39:59,291 P512469 INFO [POT] Test score max: 0.053510447245371226, min: 0.013791073993771368
+2024-08-19 11:39:59,294 P512469 INFO n_init: 240001, level: 0.99, level*n_init: 237600
+2024-08-19 11:39:59,322 P512469 INFO Hit level=0.99
+2024-08-19 11:39:59,348 P512469 INFO Searching for the best threshod..

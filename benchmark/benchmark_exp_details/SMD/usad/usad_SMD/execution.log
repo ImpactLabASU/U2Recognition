@@ -1,0 +1,91 @@
+2024-08-14 23:15:04,535 P387991 INFO Using device: cpu.
+2024-08-14 23:15:04,535 P387991 INFO {
+    "batch_size": "512",
+    "benchmark_dir": "./benchmark_results",
+    "data_root": "../data/SMD/",
+    "dataset": "smd",
+    "dataset_id": "SMD",
+    "device": "-1",
+    "dim": "38",
+    "entities": "['machine-1-1', 'machine-1-2', 'machine-1-3', 'machine-1-4', 'machine-1-5', 'machine-1-6', 'machine-1-7', 'machine-1-8', 'machine-2-1', 'machine-2-2', 'machine-2-3', 'machine-2-4', 'machine-2-5', 'machine-2-6', 'machine-2-7', 'machine-2-8', 'machine-2-9', 'machine-3-1', 'machine-3-2', 'machine-3-3', 'machine-3-4', 'machine-3-5', 'machine-3-6', 'machine-3-7', 'machine-3-8', 'machine-3-9', 'machine-3-10', 'machine-3-11']",
+    "eval": "{'metrics': ['f1', 'delay'], 'pot_params': {'q': 0.01, 'level': [0.99, 0.98, 0.97, 0.9, 0.8], 'dynamic': False}, 'best_params': {'target_metric': 'f1', 'target_direction': 'max'}, 'thresholding': ['best', 'pot'], 'point_adjustment': [True, False]}",
+    "exp_id": "usad_SMD",
+    "hidden_size": "64",
+    "lr": "0.001",
+    "model_id": "usad",
+    "model_root": "./benchmark_exp_details/SMD/usad/usad_SMD",
+    "nb_epoch": "10",
+    "normalize": "minmax",
+    "nrows": "None",
+    "num_workers": "1",
+    "stride": "1",
+    "test_label_postfix": "test_label.pkl",
+    "test_postfix": "test.pkl",
+    "train_postfix": "train.pkl",
+    "uptime": "20240814-231504",
+    "valid_ratio": "0",
+    "window_size": "100"
+}
+2024-08-14 23:15:04,535 P387991 INFO Loading data from ../data/SMD/
+2024-08-14 23:15:04,718 P387991 INFO Loading 28 entities done.
+2024-08-14 23:15:04,718 P387991 INFO Train/Valid/Test: 708405/0/708420 lines.
+2024-08-14 23:15:04,718 P387991 INFO Normalizing data with minmax
+2024-08-14 23:15:04,928 P387991 INFO Generating sliding windows (size 100).
+2024-08-14 23:15:05,002 P387991 INFO Windows for train #: (28379, 100, 38)
+2024-08-14 23:15:05,085 P387991 INFO Windows for test #: (28379, 100, 38)
+2024-08-14 23:15:05,145 P387991 INFO Windows for train #: (23594, 100, 38)
+2024-08-14 23:15:05,212 P387991 INFO Windows for test #: (23594, 100, 38)
+2024-08-14 23:15:05,272 P387991 INFO Windows for train #: (23602, 100, 38)
+2024-08-14 23:15:05,341 P387991 INFO Windows for test #: (23602, 100, 38)
+2024-08-14 23:15:05,401 P387991 INFO Windows for train #: (23606, 100, 38)
+2024-08-14 23:15:05,469 P387991 INFO Windows for test #: (23606, 100, 38)
+2024-08-14 23:15:05,529 P387991 INFO Windows for train #: (23605, 100, 38)
+2024-08-14 23:15:05,598 P387991 INFO Windows for test #: (23605, 100, 38)
+2024-08-14 23:15:05,659 P387991 INFO Windows for train #: (23588, 100, 38)
+2024-08-14 23:15:05,727 P387991 INFO Windows for test #: (23588, 100, 38)
+2024-08-14 23:15:05,788 P387991 INFO Windows for train #: (23597, 100, 38)
+2024-08-14 23:15:05,857 P387991 INFO Windows for test #: (23597, 100, 38)
+2024-08-14 23:15:05,917 P387991 INFO Windows for train #: (23598, 100, 38)
+2024-08-14 23:15:05,986 P387991 INFO Windows for test #: (23598, 100, 38)
+2024-08-14 23:15:06,047 P387991 INFO Windows for train #: (23593, 100, 38)
+2024-08-14 23:15:06,116 P387991 INFO Windows for test #: (23593, 100, 38)
+2024-08-14 23:15:06,177 P387991 INFO Windows for train #: (23599, 100, 38)
+2024-08-14 23:15:06,246 P387991 INFO Windows for test #: (23599, 100, 38)
+2024-08-14 23:15:06,307 P387991 INFO Windows for train #: (23588, 100, 38)
+2024-08-14 23:15:06,376 P387991 INFO Windows for test #: (23588, 100, 38)
+2024-08-14 23:15:06,437 P387991 INFO Windows for train #: (23589, 100, 38)
+2024-08-14 23:15:06,506 P387991 INFO Windows for test #: (23589, 100, 38)
+2024-08-14 23:15:06,568 P387991 INFO Windows for train #: (23588, 100, 38)
+2024-08-14 23:15:06,639 P387991 INFO Windows for test #: (23588, 100, 38)
+2024-08-14 23:15:06,714 P387991 INFO Windows for train #: (28643, 100, 38)
+2024-08-14 23:15:06,798 P387991 INFO Windows for test #: (28643, 100, 38)
+2024-08-14 23:15:06,859 P387991 INFO Windows for train #: (23596, 100, 38)
+2024-08-14 23:15:06,928 P387991 INFO Windows for test #: (23596, 100, 38)
+2024-08-14 23:15:06,990 P387991 INFO Windows for train #: (23602, 100, 38)
+2024-08-14 23:15:07,059 P387991 INFO Windows for test #: (23602, 100, 38)
+2024-08-14 23:15:07,132 P387991 INFO Windows for train #: (28622, 100, 38)
+2024-08-14 23:15:07,215 P387991 INFO Windows for test #: (28622, 100, 38)
+2024-08-14 23:15:07,289 P387991 INFO Windows for train #: (28600, 100, 38)
+2024-08-14 23:15:07,373 P387991 INFO Windows for test #: (28600, 100, 38)
+2024-08-14 23:15:07,434 P387991 INFO Windows for train #: (23602, 100, 38)
+2024-08-14 23:15:07,503 P387991 INFO Windows for test #: (23602, 100, 38)
+2024-08-14 23:15:07,564 P387991 INFO Windows for train #: (23603, 100, 38)
+2024-08-14 23:15:07,633 P387991 INFO Windows for test #: (23603, 100, 38)
+2024-08-14 23:15:07,694 P387991 INFO Windows for train #: (23587, 100, 38)
+2024-08-14 23:15:07,763 P387991 INFO Windows for test #: (23587, 100, 38)
+2024-08-14 23:15:07,824 P387991 INFO Windows for train #: (23590, 100, 38)
+2024-08-14 23:15:07,893 P387991 INFO Windows for test #: (23590, 100, 38)
+2024-08-14 23:15:07,967 P387991 INFO Windows for train #: (28626, 100, 38)
+2024-08-14 23:15:08,051 P387991 INFO Windows for test #: (28626, 100, 38)
+2024-08-14 23:15:08,124 P387991 INFO Windows for train #: (28605, 100, 38)
+2024-08-14 23:15:08,208 P387991 INFO Windows for test #: (28605, 100, 38)
+2024-08-14 23:15:08,282 P387991 INFO Windows for train #: (28603, 100, 38)
+2024-08-14 23:15:08,366 P387991 INFO Windows for test #: (28603, 100, 38)
+2024-08-14 23:15:08,440 P387991 INFO Windows for train #: (28613, 100, 38)
+2024-08-14 23:15:08,524 P387991 INFO Windows for test #: (28613, 100, 38)
+2024-08-14 23:15:08,585 P387991 INFO Windows for train #: (23592, 100, 38)
+2024-08-14 23:15:08,654 P387991 INFO Windows for test #: (23592, 100, 38)
+2024-08-14 23:15:08,729 P387991 INFO Windows for train #: (28595, 100, 38)
+2024-08-14 23:15:08,813 P387991 INFO Windows for test #: (28595, 100, 38)
+2024-08-14 23:15:08,814 P387991 INFO Fitting dataset: machine-1-1
+2024-08-14 23:15:09,515 P387991 INFO Training epoch: 0..

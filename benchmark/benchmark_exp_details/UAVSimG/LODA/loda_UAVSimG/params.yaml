@@ -1,0 +1,42 @@
+benchmark_dir: ./benchmark_results
+data_root: ../data/UAVSimG/
+dataset: UAVSimG
+dataset_id: UAVSimG
+device: 0
+dim: 3
+entities:
+- UAVSimG
+eval:
+  best_params:
+    target_direction: max
+    target_metric: f1
+  metrics:
+  - f1
+  - delay
+  point_adjustment:
+  - true
+  - false
+  pot_params:
+    dynamic: false
+    level:
+    - 0.99
+    - 0.98
+    - 0.97
+    - 0.9
+    - 0.8
+    q: 0.01
+  thresholding:
+  - best
+  - pot
+exp_id: loda_UAVSimG
+model_id: LODA
+model_root: ./benchmark_exp_details/UAVSimG/LODA/loda_UAVSimG
+n_bins: 10
+n_random_cuts: 100
+normalize: minmax
+nrows: null
+test_label_postfix: test_label.pkl
+test_postfix: test.pkl
+train_postfix: train.pkl
+uptime: 20240819-114053
+valid_ratio: 0

@@ -1,0 +1,32 @@
+2024-08-19 11:40:53,292 P512655 INFO Using device: cuda: 0
+2024-08-19 11:40:53,292 P512655 INFO {
+    "benchmark_dir": "./benchmark_results",
+    "data_root": "../data/UAVSimG/",
+    "dataset": "UAVSimG",
+    "dataset_id": "UAVSimG",
+    "device": "0",
+    "dim": "3",
+    "entities": "['UAVSimG']",
+    "eval": "{'metrics': ['f1', 'delay'], 'pot_params': {'q': 0.01, 'level': [0.99, 0.98, 0.97, 0.9, 0.8], 'dynamic': False}, 'best_params': {'target_metric': 'f1', 'target_direction': 'max'}, 'thresholding': ['best', 'pot'], 'point_adjustment': [True, False]}",
+    "exp_id": "loda_UAVSimG",
+    "model_id": "LODA",
+    "model_root": "./benchmark_exp_details/UAVSimG/LODA/loda_UAVSimG",
+    "n_bins": "10",
+    "n_random_cuts": "100",
+    "normalize": "minmax",
+    "nrows": "None",
+    "test_label_postfix": "test_label.pkl",
+    "test_postfix": "test.pkl",
+    "train_postfix": "train.pkl",
+    "uptime": "20240819-114053",
+    "valid_ratio": "0"
+}
+2024-08-19 11:40:53,292 P512655 INFO Loading data from ../data/UAVSimG/
+2024-08-19 11:40:53,302 P512655 INFO Loading 1 entities done.
+2024-08-19 11:40:53,302 P512655 INFO Train/Valid/Test: 240001/0/274006 lines.
+2024-08-19 11:40:53,302 P512655 INFO Normalizing data with minmax
+2024-08-19 11:40:53,311 P512655 INFO Fitting dataset: UAVSimG
+2024-08-19 11:40:54,513 P512655 INFO Saving hdf5 to ./benchmark_exp_details/UAVSimG/LODA/loda_UAVSimG/UAVSimG/score_UAVSimG.hdf5
+2024-08-19 11:40:54,517 P512655 INFO Saving results for UAVSimG done.
+2024-08-19 11:40:54,517 P512655 INFO Loading hdf5 from ./benchmark_exp_details/UAVSimG/LODA/loda_UAVSimG/UAVSimG/score_UAVSimG.hdf5
+2024-08-19 11:40:54,519 P512655 INFO Searching for the best threshod..

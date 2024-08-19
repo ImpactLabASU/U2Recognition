@@ -1,0 +1,608 @@
+2024-08-12 19:54:03,697 P327825 INFO Using device: cpu.
+2024-08-12 19:54:03,697 P327825 INFO {
+    "benchmark_dir": "./benchmark_results",
+    "data_root": "../data/SMD/",
+    "dataset": "smd",
+    "dataset_id": "SMD",
+    "device": "-1",
+    "dim": "38",
+    "entities": "['machine-1-1', 'machine-1-2', 'machine-1-3', 'machine-1-4', 'machine-1-5', 'machine-1-6', 'machine-1-7', 'machine-1-8', 'machine-2-1', 'machine-2-2', 'machine-2-3', 'machine-2-4', 'machine-2-5', 'machine-2-6', 'machine-2-7', 'machine-2-8', 'machine-2-9', 'machine-3-1', 'machine-3-2', 'machine-3-3', 'machine-3-4', 'machine-3-5', 'machine-3-6', 'machine-3-7', 'machine-3-8', 'machine-3-9', 'machine-3-10', 'machine-3-11']",
+    "eval": "{'metrics': ['f1', 'delay'], 'pot_params': {'q': 0.01, 'level': [0.99, 0.98, 0.97, 0.9, 0.8], 'dynamic': False}, 'best_params': {'target_metric': 'f1', 'target_direction': 'max'}, 'thresholding': ['best', 'pot'], 'point_adjustment': [True, False]}",
+    "exp_id": "iforest_SMD",
+    "model_id": "iforest",
+    "model_root": "./benchmark_exp_details/SMD/iforest/iforest_SMD",
+    "n_estimators": "100",
+    "normalize": "minmax",
+    "nrows": "None",
+    "test_label_postfix": "test_label.pkl",
+    "test_postfix": "test.pkl",
+    "train_postfix": "train.pkl",
+    "uptime": "20240812-195403",
+    "valid_ratio": "0"
+}
+2024-08-12 19:54:03,697 P327825 INFO Loading data from ../data/SMD/
+2024-08-12 19:54:03,880 P327825 INFO Loading 28 entities done.
+2024-08-12 19:54:03,880 P327825 INFO Train/Valid/Test: 708405/0/708420 lines.
+2024-08-12 19:54:03,880 P327825 INFO Normalizing data with minmax
+2024-08-12 19:54:04,098 P327825 INFO Fitting dataset: machine-1-1
+2024-08-12 19:54:04,434 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-1-1/score_machine-1-1.hdf5
+2024-08-12 19:54:04,435 P327825 INFO Saving results for machine-1-1 done.
+2024-08-12 19:54:04,435 P327825 INFO Fitting dataset: machine-1-2
+2024-08-12 19:54:04,714 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-1-2/score_machine-1-2.hdf5
+2024-08-12 19:54:04,715 P327825 INFO Saving results for machine-1-2 done.
+2024-08-12 19:54:04,715 P327825 INFO Fitting dataset: machine-1-3
+2024-08-12 19:54:05,016 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-1-3/score_machine-1-3.hdf5
+2024-08-12 19:54:05,017 P327825 INFO Saving results for machine-1-3 done.
+2024-08-12 19:54:05,017 P327825 INFO Fitting dataset: machine-1-4
+2024-08-12 19:54:05,305 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-1-4/score_machine-1-4.hdf5
+2024-08-12 19:54:05,306 P327825 INFO Saving results for machine-1-4 done.
+2024-08-12 19:54:05,306 P327825 INFO Fitting dataset: machine-1-5
+2024-08-12 19:54:05,611 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-1-5/score_machine-1-5.hdf5
+2024-08-12 19:54:05,612 P327825 INFO Saving results for machine-1-5 done.
+2024-08-12 19:54:05,612 P327825 INFO Fitting dataset: machine-1-6
+2024-08-12 19:54:05,906 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-1-6/score_machine-1-6.hdf5
+2024-08-12 19:54:05,906 P327825 INFO Saving results for machine-1-6 done.
+2024-08-12 19:54:05,907 P327825 INFO Fitting dataset: machine-1-7
+2024-08-12 19:54:06,176 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-1-7/score_machine-1-7.hdf5
+2024-08-12 19:54:06,176 P327825 INFO Saving results for machine-1-7 done.
+2024-08-12 19:54:06,176 P327825 INFO Fitting dataset: machine-1-8
+2024-08-12 19:54:06,467 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-1-8/score_machine-1-8.hdf5
+2024-08-12 19:54:06,468 P327825 INFO Saving results for machine-1-8 done.
+2024-08-12 19:54:06,468 P327825 INFO Fitting dataset: machine-2-1
+2024-08-12 19:54:06,783 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-2-1/score_machine-2-1.hdf5
+2024-08-12 19:54:06,784 P327825 INFO Saving results for machine-2-1 done.
+2024-08-12 19:54:06,784 P327825 INFO Fitting dataset: machine-2-2
+2024-08-12 19:54:07,075 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-2-2/score_machine-2-2.hdf5
+2024-08-12 19:54:07,075 P327825 INFO Saving results for machine-2-2 done.
+2024-08-12 19:54:07,075 P327825 INFO Fitting dataset: machine-2-3
+2024-08-12 19:54:07,362 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-2-3/score_machine-2-3.hdf5
+2024-08-12 19:54:07,363 P327825 INFO Saving results for machine-2-3 done.
+2024-08-12 19:54:07,363 P327825 INFO Fitting dataset: machine-2-4
+2024-08-12 19:54:07,660 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-2-4/score_machine-2-4.hdf5
+2024-08-12 19:54:07,661 P327825 INFO Saving results for machine-2-4 done.
+2024-08-12 19:54:07,661 P327825 INFO Fitting dataset: machine-2-5
+2024-08-12 19:54:07,937 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-2-5/score_machine-2-5.hdf5
+2024-08-12 19:54:07,938 P327825 INFO Saving results for machine-2-5 done.
+2024-08-12 19:54:07,938 P327825 INFO Fitting dataset: machine-2-6
+2024-08-12 19:54:08,269 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-2-6/score_machine-2-6.hdf5
+2024-08-12 19:54:08,269 P327825 INFO Saving results for machine-2-6 done.
+2024-08-12 19:54:08,270 P327825 INFO Fitting dataset: machine-2-7
+2024-08-12 19:54:08,537 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-2-7/score_machine-2-7.hdf5
+2024-08-12 19:54:08,537 P327825 INFO Saving results for machine-2-7 done.
+2024-08-12 19:54:08,537 P327825 INFO Fitting dataset: machine-2-8
+2024-08-12 19:54:08,818 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-2-8/score_machine-2-8.hdf5
+2024-08-12 19:54:08,819 P327825 INFO Saving results for machine-2-8 done.
+2024-08-12 19:54:08,819 P327825 INFO Fitting dataset: machine-2-9
+2024-08-12 19:54:09,130 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-2-9/score_machine-2-9.hdf5
+2024-08-12 19:54:09,131 P327825 INFO Saving results for machine-2-9 done.
+2024-08-12 19:54:09,131 P327825 INFO Fitting dataset: machine-3-1
+2024-08-12 19:54:09,458 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-3-1/score_machine-3-1.hdf5
+2024-08-12 19:54:09,458 P327825 INFO Saving results for machine-3-1 done.
+2024-08-12 19:54:09,458 P327825 INFO Fitting dataset: machine-3-2
+2024-08-12 19:54:09,715 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-3-2/score_machine-3-2.hdf5
+2024-08-12 19:54:09,716 P327825 INFO Saving results for machine-3-2 done.
+2024-08-12 19:54:09,716 P327825 INFO Fitting dataset: machine-3-3
+2024-08-12 19:54:09,988 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-3-3/score_machine-3-3.hdf5
+2024-08-12 19:54:09,989 P327825 INFO Saving results for machine-3-3 done.
+2024-08-12 19:54:09,989 P327825 INFO Fitting dataset: machine-3-4
+2024-08-12 19:54:10,317 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-3-4/score_machine-3-4.hdf5
+2024-08-12 19:54:10,318 P327825 INFO Saving results for machine-3-4 done.
+2024-08-12 19:54:10,318 P327825 INFO Fitting dataset: machine-3-5
+2024-08-12 19:54:10,614 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-3-5/score_machine-3-5.hdf5
+2024-08-12 19:54:10,615 P327825 INFO Saving results for machine-3-5 done.
+2024-08-12 19:54:10,615 P327825 INFO Fitting dataset: machine-3-6
+2024-08-12 19:54:10,970 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-3-6/score_machine-3-6.hdf5
+2024-08-12 19:54:10,971 P327825 INFO Saving results for machine-3-6 done.
+2024-08-12 19:54:10,971 P327825 INFO Fitting dataset: machine-3-7
+2024-08-12 19:54:11,271 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-3-7/score_machine-3-7.hdf5
+2024-08-12 19:54:11,271 P327825 INFO Saving results for machine-3-7 done.
+2024-08-12 19:54:11,271 P327825 INFO Fitting dataset: machine-3-8
+2024-08-12 19:54:11,574 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-3-8/score_machine-3-8.hdf5
+2024-08-12 19:54:11,574 P327825 INFO Saving results for machine-3-8 done.
+2024-08-12 19:54:11,575 P327825 INFO Fitting dataset: machine-3-9
+2024-08-12 19:54:11,893 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-3-9/score_machine-3-9.hdf5
+2024-08-12 19:54:11,894 P327825 INFO Saving results for machine-3-9 done.
+2024-08-12 19:54:11,894 P327825 INFO Fitting dataset: machine-3-10
+2024-08-12 19:54:12,156 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-3-10/score_machine-3-10.hdf5
+2024-08-12 19:54:12,157 P327825 INFO Saving results for machine-3-10 done.
+2024-08-12 19:54:12,157 P327825 INFO Fitting dataset: machine-3-11
+2024-08-12 19:54:12,502 P327825 INFO Saving hdf5 to ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-3-11/score_machine-3-11.hdf5
+2024-08-12 19:54:12,503 P327825 INFO Saving results for machine-3-11 done.
+2024-08-12 19:54:12,503 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-1-1/score_machine-1-1.hdf5
+2024-08-12 19:54:12,504 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:14,098 P327825 INFO Pred pos 576/28479, Label pos 2694.0/28479
+2024-08-12 19:54:14,165 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:14,165 P327825 INFO [POT] Train score max: 0.2590486564547433, min: -0.12415646569037647
+2024-08-12 19:54:14,165 P327825 INFO [POT] Test score max: 0.30246762602594013, min: -0.11341075615415652
+2024-08-12 19:54:14,165 P327825 INFO n_init: 28479, level: 0.99, level*n_init: 28194
+2024-08-12 19:54:14,173 P327825 INFO Hit level=0.99
+2024-08-12 19:54:14,175 P327825 INFO Pred pos 3646/28479, Label pos 2694.0/28479
+2024-08-12 19:54:14,241 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:15,612 P327825 INFO Pred pos 2877/28479, Label pos 2694.0/28479
+2024-08-12 19:54:15,676 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:15,676 P327825 INFO [POT] Train score max: 0.2590486564547433, min: -0.12415646569037647
+2024-08-12 19:54:15,676 P327825 INFO [POT] Test score max: 0.30246762602594013, min: -0.11341075615415652
+2024-08-12 19:54:15,676 P327825 INFO n_init: 28479, level: 0.99, level*n_init: 28194
+2024-08-12 19:54:15,683 P327825 INFO Hit level=0.99
+2024-08-12 19:54:15,686 P327825 INFO Pred pos 3646/28479, Label pos 2694.0/28479
+2024-08-12 19:54:15,750 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-1-2/score_machine-1-2.hdf5
+2024-08-12 19:54:15,750 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:17,396 P327825 INFO Pred pos 240/23694, Label pos 542.0/23694
+2024-08-12 19:54:17,452 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:17,452 P327825 INFO [POT] Train score max: 0.28503592113451526, min: -0.1232424999958942
+2024-08-12 19:54:17,452 P327825 INFO [POT] Test score max: 0.2809453677832322, min: -0.12343643139458338
+2024-08-12 19:54:17,452 P327825 INFO n_init: 23694, level: 0.99, level*n_init: 23457
+2024-08-12 19:54:17,464 P327825 INFO Hit level=0.99
+2024-08-12 19:54:17,466 P327825 INFO Pred pos 333/23694, Label pos 542.0/23694
+2024-08-12 19:54:17,523 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:18,969 P327825 INFO Pred pos 479/23694, Label pos 542.0/23694
+2024-08-12 19:54:19,025 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:19,025 P327825 INFO [POT] Train score max: 0.28503592113451526, min: -0.1232424999958942
+2024-08-12 19:54:19,025 P327825 INFO [POT] Test score max: 0.2809453677832322, min: -0.12343643139458338
+2024-08-12 19:54:19,025 P327825 INFO n_init: 23694, level: 0.99, level*n_init: 23457
+2024-08-12 19:54:19,037 P327825 INFO Hit level=0.99
+2024-08-12 19:54:19,039 P327825 INFO Pred pos 333/23694, Label pos 542.0/23694
+2024-08-12 19:54:19,092 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-1-3/score_machine-1-3.hdf5
+2024-08-12 19:54:19,093 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:20,500 P327825 INFO Pred pos 240/23703, Label pos 817.0/23703
+2024-08-12 19:54:20,559 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:20,559 P327825 INFO [POT] Train score max: 0.2698765740404957, min: -0.11892163320061733
+2024-08-12 19:54:20,559 P327825 INFO [POT] Test score max: 0.2863685174922548, min: -0.09209124043746575
+2024-08-12 19:54:20,559 P327825 INFO n_init: 23702, level: 0.99, level*n_init: 23464
+2024-08-12 19:54:20,566 P327825 INFO Hit level=0.99
+2024-08-12 19:54:20,568 P327825 INFO Pred pos 399/23703, Label pos 817.0/23703
+2024-08-12 19:54:20,624 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:21,865 P327825 INFO Pred pos 719/23703, Label pos 817.0/23703
+2024-08-12 19:54:21,922 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:21,922 P327825 INFO [POT] Train score max: 0.2698765740404957, min: -0.11892163320061733
+2024-08-12 19:54:21,922 P327825 INFO [POT] Test score max: 0.2863685174922548, min: -0.09209124043746575
+2024-08-12 19:54:21,922 P327825 INFO n_init: 23702, level: 0.99, level*n_init: 23464
+2024-08-12 19:54:21,930 P327825 INFO Hit level=0.99
+2024-08-12 19:54:21,932 P327825 INFO Pred pos 399/23703, Label pos 817.0/23703
+2024-08-12 19:54:21,988 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-1-4/score_machine-1-4.hdf5
+2024-08-12 19:54:21,988 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:23,583 P327825 INFO Pred pos 240/23707, Label pos 720.0/23707
+2024-08-12 19:54:23,640 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:23,640 P327825 INFO [POT] Train score max: 0.2618439388724434, min: -0.12102841013594978
+2024-08-12 19:54:23,640 P327825 INFO [POT] Test score max: 0.2605639405624094, min: -0.08201573282794644
+2024-08-12 19:54:23,640 P327825 INFO n_init: 23706, level: 0.99, level*n_init: 23468
+2024-08-12 19:54:23,647 P327825 INFO Hit level=0.99
+2024-08-12 19:54:23,649 P327825 INFO Pred pos 365/23707, Label pos 720.0/23707
+2024-08-12 19:54:23,705 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:25,054 P327825 INFO Pred pos 479/23707, Label pos 720.0/23707
+2024-08-12 19:54:25,108 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:25,108 P327825 INFO [POT] Train score max: 0.2618439388724434, min: -0.12102841013594978
+2024-08-12 19:54:25,108 P327825 INFO [POT] Test score max: 0.2605639405624094, min: -0.08201573282794644
+2024-08-12 19:54:25,108 P327825 INFO n_init: 23706, level: 0.99, level*n_init: 23468
+2024-08-12 19:54:25,115 P327825 INFO Hit level=0.99
+2024-08-12 19:54:25,117 P327825 INFO Pred pos 365/23707, Label pos 720.0/23707
+2024-08-12 19:54:25,171 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-1-5/score_machine-1-5.hdf5
+2024-08-12 19:54:25,172 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:26,594 P327825 INFO Pred pos 240/23706, Label pos 100.0/23706
+2024-08-12 19:54:26,651 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:26,651 P327825 INFO [POT] Train score max: 0.2197995889674681, min: -0.15476105806278134
+2024-08-12 19:54:26,651 P327825 INFO [POT] Test score max: 0.23564977915478003, min: -0.15702843499981928
+2024-08-12 19:54:26,651 P327825 INFO n_init: 23705, level: 0.99, level*n_init: 23467
+2024-08-12 19:54:26,660 P327825 INFO Hit level=0.99
+2024-08-12 19:54:26,662 P327825 INFO Pred pos 368/23706, Label pos 100.0/23706
+2024-08-12 19:54:26,717 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:27,928 P327825 INFO Pred pos 240/23706, Label pos 100.0/23706
+2024-08-12 19:54:27,984 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:27,985 P327825 INFO [POT] Train score max: 0.2197995889674681, min: -0.15476105806278134
+2024-08-12 19:54:27,985 P327825 INFO [POT] Test score max: 0.23564977915478003, min: -0.15702843499981928
+2024-08-12 19:54:27,985 P327825 INFO n_init: 23705, level: 0.99, level*n_init: 23467
+2024-08-12 19:54:27,994 P327825 INFO Hit level=0.99
+2024-08-12 19:54:27,996 P327825 INFO Pred pos 368/23706, Label pos 100.0/23706
+2024-08-12 19:54:28,050 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-1-6/score_machine-1-6.hdf5
+2024-08-12 19:54:28,051 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:29,608 P327825 INFO Pred pos 1197/23689, Label pos 3708.0/23689
+2024-08-12 19:54:29,664 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:29,664 P327825 INFO [POT] Train score max: 0.28397259820609455, min: -0.10088211151872911
+2024-08-12 19:54:29,664 P327825 INFO [POT] Test score max: 0.32066887690791157, min: -0.0984021594949544
+2024-08-12 19:54:29,664 P327825 INFO n_init: 23688, level: 0.99, level*n_init: 23451
+2024-08-12 19:54:29,676 P327825 INFO Hit level=0.99
+2024-08-12 19:54:29,678 P327825 INFO Pred pos 17193/23689, Label pos 3708.0/23689
+2024-08-12 19:54:29,728 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:31,043 P327825 INFO Pred pos 7657/23689, Label pos 3708.0/23689
+2024-08-12 19:54:31,098 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:31,098 P327825 INFO [POT] Train score max: 0.28397259820609455, min: -0.10088211151872911
+2024-08-12 19:54:31,098 P327825 INFO [POT] Test score max: 0.32066887690791157, min: -0.0984021594949544
+2024-08-12 19:54:31,098 P327825 INFO n_init: 23688, level: 0.99, level*n_init: 23451
+2024-08-12 19:54:31,110 P327825 INFO Hit level=0.99
+2024-08-12 19:54:31,112 P327825 INFO Pred pos 17193/23689, Label pos 3708.0/23689
+2024-08-12 19:54:31,161 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-1-7/score_machine-1-7.hdf5
+2024-08-12 19:54:31,162 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:32,424 P327825 INFO Pred pos 240/23697, Label pos 2398.0/23697
+2024-08-12 19:54:32,479 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:32,479 P327825 INFO [POT] Train score max: 0.29044572632429655, min: -0.10192188693202048
+2024-08-12 19:54:32,479 P327825 INFO [POT] Test score max: 0.2932483977771362, min: -0.08756345424107886
+2024-08-12 19:54:32,480 P327825 INFO n_init: 23697, level: 0.99, level*n_init: 23460
+2024-08-12 19:54:32,487 P327825 INFO Hit level=0.99
+2024-08-12 19:54:32,490 P327825 INFO Pred pos 270/23697, Label pos 2398.0/23697
+2024-08-12 19:54:32,546 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:33,725 P327825 INFO Pred pos 6942/23697, Label pos 2398.0/23697
+2024-08-12 19:54:33,783 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:33,783 P327825 INFO [POT] Train score max: 0.29044572632429655, min: -0.10192188693202048
+2024-08-12 19:54:33,783 P327825 INFO [POT] Test score max: 0.2932483977771362, min: -0.08756345424107886
+2024-08-12 19:54:33,783 P327825 INFO n_init: 23697, level: 0.99, level*n_init: 23460
+2024-08-12 19:54:33,791 P327825 INFO Hit level=0.99
+2024-08-12 19:54:33,793 P327825 INFO Pred pos 270/23697, Label pos 2398.0/23697
+2024-08-12 19:54:33,847 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-1-8/score_machine-1-8.hdf5
+2024-08-12 19:54:33,848 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:35,294 P327825 INFO Pred pos 958/23699, Label pos 763.0/23699
+2024-08-12 19:54:35,351 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:35,351 P327825 INFO [POT] Train score max: 0.185641588952767, min: -0.1350449932626699
+2024-08-12 19:54:35,351 P327825 INFO [POT] Test score max: 0.23077860398500488, min: -0.1262089782793197
+2024-08-12 19:54:35,351 P327825 INFO n_init: 23698, level: 0.99, level*n_init: 23461
+2024-08-12 19:54:35,357 P327825 INFO Hit level=0.99
+2024-08-12 19:54:35,359 P327825 INFO Pred pos 1070/23699, Label pos 763.0/23699
+2024-08-12 19:54:35,414 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:36,628 P327825 INFO Pred pos 479/23699, Label pos 763.0/23699
+2024-08-12 19:54:36,683 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:36,683 P327825 INFO [POT] Train score max: 0.185641588952767, min: -0.1350449932626699
+2024-08-12 19:54:36,683 P327825 INFO [POT] Test score max: 0.23077860398500488, min: -0.1262089782793197
+2024-08-12 19:54:36,683 P327825 INFO n_init: 23698, level: 0.99, level*n_init: 23461
+2024-08-12 19:54:36,689 P327825 INFO Hit level=0.99
+2024-08-12 19:54:36,691 P327825 INFO Pred pos 1070/23699, Label pos 763.0/23699
+2024-08-12 19:54:36,748 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-2-1/score_machine-2-1.hdf5
+2024-08-12 19:54:36,749 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:38,210 P327825 INFO Pred pos 240/23694, Label pos 1170.0/23694
+2024-08-12 19:54:38,266 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:38,266 P327825 INFO [POT] Train score max: 0.25459297339916986, min: -0.11765202349214615
+2024-08-12 19:54:38,266 P327825 INFO [POT] Test score max: 0.2855566679864614, min: -0.11545957646499144
+2024-08-12 19:54:38,266 P327825 INFO n_init: 23693, level: 0.99, level*n_init: 23456
+2024-08-12 19:54:38,272 P327825 INFO Hit level=0.99
+2024-08-12 19:54:38,274 P327825 INFO Pred pos 379/23694, Label pos 1170.0/23694
+2024-08-12 19:54:38,329 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:39,571 P327825 INFO Pred pos 1197/23694, Label pos 1170.0/23694
+2024-08-12 19:54:39,626 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:39,626 P327825 INFO [POT] Train score max: 0.25459297339916986, min: -0.11765202349214615
+2024-08-12 19:54:39,626 P327825 INFO [POT] Test score max: 0.2855566679864614, min: -0.11545957646499144
+2024-08-12 19:54:39,627 P327825 INFO n_init: 23693, level: 0.99, level*n_init: 23456
+2024-08-12 19:54:39,633 P327825 INFO Hit level=0.99
+2024-08-12 19:54:39,635 P327825 INFO Pred pos 379/23694, Label pos 1170.0/23694
+2024-08-12 19:54:39,690 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-2-2/score_machine-2-2.hdf5
+2024-08-12 19:54:39,690 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:41,113 P327825 INFO Pred pos 240/23700, Label pos 2833.0/23700
+2024-08-12 19:54:41,169 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:41,169 P327825 INFO [POT] Train score max: 0.22165696744439117, min: -0.15838315936286607
+2024-08-12 19:54:41,169 P327825 INFO [POT] Test score max: 0.24132377343764194, min: -0.1571975577021832
+2024-08-12 19:54:41,169 P327825 INFO n_init: 23699, level: 0.99, level*n_init: 23462
+2024-08-12 19:54:41,179 P327825 INFO Hit level=0.99
+2024-08-12 19:54:41,181 P327825 INFO Pred pos 418/23700, Label pos 2833.0/23700
+2024-08-12 19:54:41,237 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:42,504 P327825 INFO Pred pos 9336/23700, Label pos 2833.0/23700
+2024-08-12 19:54:42,555 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:42,555 P327825 INFO [POT] Train score max: 0.22165696744439117, min: -0.15838315936286607
+2024-08-12 19:54:42,555 P327825 INFO [POT] Test score max: 0.24132377343764194, min: -0.1571975577021832
+2024-08-12 19:54:42,555 P327825 INFO n_init: 23699, level: 0.99, level*n_init: 23462
+2024-08-12 19:54:42,565 P327825 INFO Hit level=0.99
+2024-08-12 19:54:42,567 P327825 INFO Pred pos 418/23700, Label pos 2833.0/23700
+2024-08-12 19:54:42,621 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-2-3/score_machine-2-3.hdf5
+2024-08-12 19:54:42,621 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:43,875 P327825 INFO Pred pos 240/23689, Label pos 269.0/23689
+2024-08-12 19:54:43,931 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:43,931 P327825 INFO [POT] Train score max: 0.33395967961869394, min: -0.10947687680649043
+2024-08-12 19:54:43,931 P327825 INFO [POT] Test score max: 0.3382746527512058, min: -0.10624950647888848
+2024-08-12 19:54:43,931 P327825 INFO n_init: 23688, level: 0.99, level*n_init: 23451
+2024-08-12 19:54:43,938 P327825 INFO Hit level=0.99
+2024-08-12 19:54:43,941 P327825 INFO Pred pos 358/23689, Label pos 269.0/23689
+2024-08-12 19:54:43,997 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:45,026 P327825 INFO Pred pos 240/23689, Label pos 269.0/23689
+2024-08-12 19:54:45,083 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:45,083 P327825 INFO [POT] Train score max: 0.33395967961869394, min: -0.10947687680649043
+2024-08-12 19:54:45,083 P327825 INFO [POT] Test score max: 0.3382746527512058, min: -0.10624950647888848
+2024-08-12 19:54:45,083 P327825 INFO n_init: 23688, level: 0.99, level*n_init: 23451
+2024-08-12 19:54:45,090 P327825 INFO Hit level=0.99
+2024-08-12 19:54:45,092 P327825 INFO Pred pos 358/23689, Label pos 269.0/23689
+2024-08-12 19:54:45,145 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-2-4/score_machine-2-4.hdf5
+2024-08-12 19:54:45,146 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:46,702 P327825 INFO Pred pos 718/23689, Label pos 1694.0/23689
+2024-08-12 19:54:46,757 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:46,757 P327825 INFO [POT] Train score max: 0.20859622692251129, min: -0.13479349882613278
+2024-08-12 19:54:46,757 P327825 INFO [POT] Test score max: 0.23875627852169318, min: -0.1330958033394108
+2024-08-12 19:54:46,757 P327825 INFO n_init: 23689, level: 0.99, level*n_init: 23452
+2024-08-12 19:54:46,768 P327825 INFO Hit level=0.99
+2024-08-12 19:54:46,770 P327825 INFO Pred pos 496/23689, Label pos 1694.0/23689
+2024-08-12 19:54:46,826 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:48,175 P327825 INFO Pred pos 2872/23689, Label pos 1694.0/23689
+2024-08-12 19:54:48,229 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:48,229 P327825 INFO [POT] Train score max: 0.20859622692251129, min: -0.13479349882613278
+2024-08-12 19:54:48,229 P327825 INFO [POT] Test score max: 0.23875627852169318, min: -0.1330958033394108
+2024-08-12 19:54:48,230 P327825 INFO n_init: 23689, level: 0.99, level*n_init: 23452
+2024-08-12 19:54:48,240 P327825 INFO Hit level=0.99
+2024-08-12 19:54:48,243 P327825 INFO Pred pos 496/23689, Label pos 1694.0/23689
+2024-08-12 19:54:48,297 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-2-5/score_machine-2-5.hdf5
+2024-08-12 19:54:48,298 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:49,964 P327825 INFO Pred pos 718/23689, Label pos 980.0/23689
+2024-08-12 19:54:50,018 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:50,018 P327825 INFO [POT] Train score max: 0.21105968393657515, min: -0.13520839869343126
+2024-08-12 19:54:50,018 P327825 INFO [POT] Test score max: 0.26442478990252705, min: -0.13289995895195333
+2024-08-12 19:54:50,018 P327825 INFO n_init: 23688, level: 0.99, level*n_init: 23451
+2024-08-12 19:54:50,025 P327825 INFO Hit level=0.99
+2024-08-12 19:54:50,027 P327825 INFO Pred pos 661/23689, Label pos 980.0/23689
+2024-08-12 19:54:50,082 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:51,550 P327825 INFO Pred pos 3350/23689, Label pos 980.0/23689
+2024-08-12 19:54:51,604 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:51,604 P327825 INFO [POT] Train score max: 0.21105968393657515, min: -0.13520839869343126
+2024-08-12 19:54:51,604 P327825 INFO [POT] Test score max: 0.26442478990252705, min: -0.13289995895195333
+2024-08-12 19:54:51,604 P327825 INFO n_init: 23688, level: 0.99, level*n_init: 23451
+2024-08-12 19:54:51,611 P327825 INFO Hit level=0.99
+2024-08-12 19:54:51,613 P327825 INFO Pred pos 661/23689, Label pos 980.0/23689
+2024-08-12 19:54:51,668 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-2-6/score_machine-2-6.hdf5
+2024-08-12 19:54:51,668 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:53,361 P327825 INFO Pred pos 291/28743, Label pos 424.0/28743
+2024-08-12 19:54:53,428 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:53,428 P327825 INFO [POT] Train score max: 0.2103742214465084, min: -0.13656393665135003
+2024-08-12 19:54:53,429 P327825 INFO [POT] Test score max: 0.23661881482560398, min: -0.13219361338376395
+2024-08-12 19:54:53,429 P327825 INFO n_init: 28743, level: 0.99, level*n_init: 28455
+2024-08-12 19:54:53,436 P327825 INFO Hit level=0.99
+2024-08-12 19:54:53,439 P327825 INFO Pred pos 590/28743, Label pos 424.0/28743
+2024-08-12 19:54:53,508 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:54,951 P327825 INFO Pred pos 291/28743, Label pos 424.0/28743
+2024-08-12 19:54:55,018 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:55,018 P327825 INFO [POT] Train score max: 0.2103742214465084, min: -0.13656393665135003
+2024-08-12 19:54:55,018 P327825 INFO [POT] Test score max: 0.23661881482560398, min: -0.13219361338376395
+2024-08-12 19:54:55,018 P327825 INFO n_init: 28743, level: 0.99, level*n_init: 28455
+2024-08-12 19:54:55,026 P327825 INFO Hit level=0.99
+2024-08-12 19:54:55,028 P327825 INFO Pred pos 590/28743, Label pos 424.0/28743
+2024-08-12 19:54:55,092 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-2-7/score_machine-2-7.hdf5
+2024-08-12 19:54:55,093 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:56,743 P327825 INFO Pred pos 1/23696, Label pos 417.0/23696
+2024-08-12 19:54:56,802 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:56,802 P327825 INFO [POT] Train score max: 0.20275357916063275, min: -0.1412062635694895
+2024-08-12 19:54:56,802 P327825 INFO [POT] Test score max: 0.28189596361829905, min: -0.13926809932747652
+2024-08-12 19:54:56,802 P327825 INFO n_init: 23696, level: 0.99, level*n_init: 23459
+2024-08-12 19:54:56,808 P327825 INFO Hit level=0.99
+2024-08-12 19:54:56,811 P327825 INFO Pred pos 595/23696, Label pos 417.0/23696
+2024-08-12 19:54:56,866 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:58,327 P327825 INFO Pred pos 240/23696, Label pos 417.0/23696
+2024-08-12 19:54:58,382 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:58,382 P327825 INFO [POT] Train score max: 0.20275357916063275, min: -0.1412062635694895
+2024-08-12 19:54:58,382 P327825 INFO [POT] Test score max: 0.28189596361829905, min: -0.13926809932747652
+2024-08-12 19:54:58,382 P327825 INFO n_init: 23696, level: 0.99, level*n_init: 23459
+2024-08-12 19:54:58,389 P327825 INFO Hit level=0.99
+2024-08-12 19:54:58,391 P327825 INFO Pred pos 595/23696, Label pos 417.0/23696
+2024-08-12 19:54:58,445 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-2-8/score_machine-2-8.hdf5
+2024-08-12 19:54:58,445 P327825 INFO Searching for the best threshod..
+2024-08-12 19:54:59,762 P327825 INFO Pred pos 2/23703, Label pos 161.0/23703
+2024-08-12 19:54:59,817 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:54:59,817 P327825 INFO [POT] Train score max: 0.28735759624430063, min: -0.11598118617436037
+2024-08-12 19:54:59,817 P327825 INFO [POT] Test score max: 0.32983687875723383, min: -0.0978787342340805
+2024-08-12 19:54:59,818 P327825 INFO n_init: 23702, level: 0.99, level*n_init: 23464
+2024-08-12 19:54:59,824 P327825 INFO Hit level=0.99
+2024-08-12 19:54:59,826 P327825 INFO Pred pos 2192/23703, Label pos 161.0/23703
+2024-08-12 19:54:59,885 P327825 INFO Searching for the best threshod..
+2024-08-12 19:55:01,030 P327825 INFO Pred pos 240/23703, Label pos 161.0/23703
+2024-08-12 19:55:01,082 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:55:01,082 P327825 INFO [POT] Train score max: 0.28735759624430063, min: -0.11598118617436037
+2024-08-12 19:55:01,082 P327825 INFO [POT] Test score max: 0.32983687875723383, min: -0.0978787342340805
+2024-08-12 19:55:01,083 P327825 INFO n_init: 23702, level: 0.99, level*n_init: 23464
+2024-08-12 19:55:01,089 P327825 INFO Hit level=0.99
+2024-08-12 19:55:01,091 P327825 INFO Pred pos 2192/23703, Label pos 161.0/23703
+2024-08-12 19:55:01,146 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-2-9/score_machine-2-9.hdf5
+2024-08-12 19:55:01,147 P327825 INFO Searching for the best threshod..
+2024-08-12 19:55:02,747 P327825 INFO Pred pos 2902/28722, Label pos 1755.0/28722
+2024-08-12 19:55:02,817 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:55:02,817 P327825 INFO [POT] Train score max: 0.2714268435979715, min: -0.13147813508675021
+2024-08-12 19:55:02,817 P327825 INFO [POT] Test score max: 0.2976521855433582, min: -0.12231456664775692
+2024-08-12 19:55:02,817 P327825 INFO n_init: 28722, level: 0.99, level*n_init: 28434
+2024-08-12 19:55:02,823 P327825 INFO Hit level=0.99
+2024-08-12 19:55:02,826 P327825 INFO Pred pos 1708/28722, Label pos 1755.0/28722
+2024-08-12 19:55:02,895 P327825 INFO Searching for the best threshod..
+2024-08-12 19:55:04,301 P327825 INFO Pred pos 5803/28722, Label pos 1755.0/28722
+2024-08-12 19:55:04,366 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:55:04,366 P327825 INFO [POT] Train score max: 0.2714268435979715, min: -0.13147813508675021
+2024-08-12 19:55:04,366 P327825 INFO [POT] Test score max: 0.2976521855433582, min: -0.12231456664775692
+2024-08-12 19:55:04,366 P327825 INFO n_init: 28722, level: 0.99, level*n_init: 28434
+2024-08-12 19:55:04,373 P327825 INFO Hit level=0.99
+2024-08-12 19:55:04,375 P327825 INFO Pred pos 1708/28722, Label pos 1755.0/28722
+2024-08-12 19:55:04,441 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-3-1/score_machine-3-1.hdf5
+2024-08-12 19:55:04,442 P327825 INFO Searching for the best threshod..
+2024-08-12 19:55:06,190 P327825 INFO Pred pos 290/28700, Label pos 308.0/28700
+2024-08-12 19:55:06,257 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:55:06,257 P327825 INFO [POT] Train score max: 0.16788740239893352, min: -0.15886438581349516
+2024-08-12 19:55:06,257 P327825 INFO [POT] Test score max: 0.2299111628757332, min: -0.15588951603998763
+2024-08-12 19:55:06,257 P327825 INFO n_init: 28700, level: 0.99, level*n_init: 28413
+2024-08-12 19:55:06,264 P327825 INFO Hit level=0.99
+2024-08-12 19:55:06,266 P327825 INFO Pred pos 11169/28700, Label pos 308.0/28700
+2024-08-12 19:55:06,328 P327825 INFO Searching for the best threshod..
+2024-08-12 19:55:07,804 P327825 INFO Pred pos 580/28700, Label pos 308.0/28700
+2024-08-12 19:55:07,868 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:55:07,868 P327825 INFO [POT] Train score max: 0.16788740239893352, min: -0.15886438581349516
+2024-08-12 19:55:07,868 P327825 INFO [POT] Test score max: 0.2299111628757332, min: -0.15588951603998763
+2024-08-12 19:55:07,868 P327825 INFO n_init: 28700, level: 0.99, level*n_init: 28413
+2024-08-12 19:55:07,875 P327825 INFO Hit level=0.99
+2024-08-12 19:55:07,878 P327825 INFO Pred pos 11169/28700, Label pos 308.0/28700
+2024-08-12 19:55:07,939 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-3-2/score_machine-3-2.hdf5
+2024-08-12 19:55:07,939 P327825 INFO Searching for the best threshod..
+2024-08-12 19:55:09,518 P327825 INFO Pred pos 240/23703, Label pos 1109.0/23703
+2024-08-12 19:55:09,574 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:55:09,574 P327825 INFO [POT] Train score max: 0.3235563989007877, min: -0.139499956697672
+2024-08-12 19:55:09,574 P327825 INFO [POT] Test score max: 0.3028137877100593, min: -0.1147760632386437
+2024-08-12 19:55:09,574 P327825 INFO n_init: 23702, level: 0.99, level*n_init: 23464
+2024-08-12 19:55:09,580 P327825 INFO Hit level=0.99
+2024-08-12 19:55:09,582 P327825 INFO Pred pos 185/23703, Label pos 1109.0/23703
+2024-08-12 19:55:09,637 P327825 INFO Searching for the best threshod..
+2024-08-12 19:55:10,998 P327825 INFO Pred pos 10535/23703, Label pos 1109.0/23703
+2024-08-12 19:55:11,048 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:55:11,048 P327825 INFO [POT] Train score max: 0.3235563989007877, min: -0.139499956697672
+2024-08-12 19:55:11,048 P327825 INFO [POT] Test score max: 0.3028137877100593, min: -0.1147760632386437
+2024-08-12 19:55:11,049 P327825 INFO n_init: 23702, level: 0.99, level*n_init: 23464
+2024-08-12 19:55:11,055 P327825 INFO Hit level=0.99
+2024-08-12 19:55:11,057 P327825 INFO Pred pos 185/23703, Label pos 1109.0/23703
+2024-08-12 19:55:11,110 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-3-3/score_machine-3-3.hdf5
+2024-08-12 19:55:11,111 P327825 INFO Searching for the best threshod..
+2024-08-12 19:55:12,524 P327825 INFO Pred pos 240/23703, Label pos 632.0/23703
+2024-08-12 19:55:12,580 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:55:12,580 P327825 INFO [POT] Train score max: 0.20689991418286402, min: -0.12975867747197545
+2024-08-12 19:55:12,580 P327825 INFO [POT] Test score max: 0.19736471110294018, min: -0.13111599262739848
+2024-08-12 19:55:12,580 P327825 INFO n_init: 23703, level: 0.99, level*n_init: 23465
+2024-08-12 19:55:12,587 P327825 INFO Hit level=0.99
+2024-08-12 19:55:12,589 P327825 INFO Pred pos 206/23703, Label pos 632.0/23703
+2024-08-12 19:55:12,645 P327825 INFO Searching for the best threshod..
+2024-08-12 19:55:13,887 P327825 INFO Pred pos 1676/23703, Label pos 632.0/23703
+2024-08-12 19:55:13,940 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:55:13,940 P327825 INFO [POT] Train score max: 0.20689991418286402, min: -0.12975867747197545
+2024-08-12 19:55:13,940 P327825 INFO [POT] Test score max: 0.19736471110294018, min: -0.13111599262739848
+2024-08-12 19:55:13,940 P327825 INFO n_init: 23703, level: 0.99, level*n_init: 23465
+2024-08-12 19:55:13,946 P327825 INFO Hit level=0.99
+2024-08-12 19:55:13,948 P327825 INFO Pred pos 206/23703, Label pos 632.0/23703
+2024-08-12 19:55:14,005 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-3-4/score_machine-3-4.hdf5
+2024-08-12 19:55:14,005 P327825 INFO Searching for the best threshod..
+2024-08-12 19:55:15,518 P327825 INFO Pred pos 240/23687, Label pos 977.0/23687
+2024-08-12 19:55:15,577 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:55:15,577 P327825 INFO [POT] Train score max: 0.1768358715737693, min: -0.12163383622768303
+2024-08-12 19:55:15,577 P327825 INFO [POT] Test score max: 0.21643480712609314, min: -0.11001483960296743
+2024-08-12 19:55:15,577 P327825 INFO n_init: 23687, level: 0.99, level*n_init: 23450
+2024-08-12 19:55:15,584 P327825 INFO Hit level=0.99
+2024-08-12 19:55:15,586 P327825 INFO Pred pos 753/23687, Label pos 977.0/23687
+2024-08-12 19:55:15,644 P327825 INFO Searching for the best threshod..
+2024-08-12 19:55:16,946 P327825 INFO Pred pos 479/23687, Label pos 977.0/23687
+2024-08-12 19:55:17,002 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:55:17,002 P327825 INFO [POT] Train score max: 0.1768358715737693, min: -0.12163383622768303
+2024-08-12 19:55:17,002 P327825 INFO [POT] Test score max: 0.21643480712609314, min: -0.11001483960296743
+2024-08-12 19:55:17,002 P327825 INFO n_init: 23687, level: 0.99, level*n_init: 23450
+2024-08-12 19:55:17,008 P327825 INFO Hit level=0.99
+2024-08-12 19:55:17,011 P327825 INFO Pred pos 753/23687, Label pos 977.0/23687
+2024-08-12 19:55:17,066 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-3-5/score_machine-3-5.hdf5
+2024-08-12 19:55:17,067 P327825 INFO Searching for the best threshod..
+2024-08-12 19:55:18,700 P327825 INFO Pred pos 1/23691, Label pos 426.0/23691
+2024-08-12 19:55:18,756 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:55:18,756 P327825 INFO [POT] Train score max: 0.18045192396285564, min: -0.1338275179616184
+2024-08-12 19:55:18,756 P327825 INFO [POT] Test score max: 0.2753183000609252, min: -0.12475497556525772
+2024-08-12 19:55:18,757 P327825 INFO n_init: 23690, level: 0.99, level*n_init: 23453
+2024-08-12 19:55:18,767 P327825 INFO Hit level=0.99
+2024-08-12 19:55:18,769 P327825 INFO Pred pos 6458/23691, Label pos 426.0/23691
+2024-08-12 19:55:18,828 P327825 INFO Searching for the best threshod..
+2024-08-12 19:55:20,387 P327825 INFO Pred pos 240/23691, Label pos 426.0/23691
+2024-08-12 19:55:20,441 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:55:20,441 P327825 INFO [POT] Train score max: 0.18045192396285564, min: -0.1338275179616184
+2024-08-12 19:55:20,441 P327825 INFO [POT] Test score max: 0.2753183000609252, min: -0.12475497556525772
+2024-08-12 19:55:20,441 P327825 INFO n_init: 23690, level: 0.99, level*n_init: 23453
+2024-08-12 19:55:20,451 P327825 INFO Hit level=0.99
+2024-08-12 19:55:20,454 P327825 INFO Pred pos 6458/23691, Label pos 426.0/23691
+2024-08-12 19:55:20,508 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-3-6/score_machine-3-6.hdf5
+2024-08-12 19:55:20,509 P327825 INFO Searching for the best threshod..
+2024-08-12 19:55:22,038 P327825 INFO Pred pos 291/28726, Label pos 1194.0/28726
+2024-08-12 19:55:22,105 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:55:22,105 P327825 INFO [POT] Train score max: 0.17422611493184093, min: -0.13918126418713928
+2024-08-12 19:55:22,105 P327825 INFO [POT] Test score max: 0.2321102584922774, min: -0.1290044627162597
+2024-08-12 19:55:22,105 P327825 INFO n_init: 28726, level: 0.99, level*n_init: 28438
+2024-08-12 19:55:22,112 P327825 INFO Hit level=0.99
+2024-08-12 19:55:22,115 P327825 INFO Pred pos 1902/28726, Label pos 1194.0/28726
+2024-08-12 19:55:22,181 P327825 INFO Searching for the best threshod..
+2024-08-12 19:55:23,412 P327825 INFO Pred pos 1451/28726, Label pos 1194.0/28726
+2024-08-12 19:55:23,478 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:55:23,478 P327825 INFO [POT] Train score max: 0.17422611493184093, min: -0.13918126418713928
+2024-08-12 19:55:23,478 P327825 INFO [POT] Test score max: 0.2321102584922774, min: -0.1290044627162597
+2024-08-12 19:55:23,478 P327825 INFO n_init: 28726, level: 0.99, level*n_init: 28438
+2024-08-12 19:55:23,485 P327825 INFO Hit level=0.99
+2024-08-12 19:55:23,487 P327825 INFO Pred pos 1902/28726, Label pos 1194.0/28726
+2024-08-12 19:55:23,554 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-3-7/score_machine-3-7.hdf5
+2024-08-12 19:55:23,555 P327825 INFO Searching for the best threshod..
+2024-08-12 19:55:25,069 P327825 INFO Pred pos 1/28705, Label pos 434.0/28705
+2024-08-12 19:55:25,136 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:55:25,136 P327825 INFO [POT] Train score max: 0.21964893093203253, min: -0.1411840090406613
+2024-08-12 19:55:25,136 P327825 INFO [POT] Test score max: 0.27901795973014853, min: -0.13659446552965504
+2024-08-12 19:55:25,136 P327825 INFO n_init: 28705, level: 0.99, level*n_init: 28417
+2024-08-12 19:55:25,145 P327825 INFO Hit level=0.99
+2024-08-12 19:55:25,147 P327825 INFO Pred pos 590/28705, Label pos 434.0/28705
+2024-08-12 19:55:25,215 P327825 INFO Searching for the best threshod..
+2024-08-12 19:55:26,479 P327825 INFO Pred pos 290/28705, Label pos 434.0/28705
+2024-08-12 19:55:26,544 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:55:26,544 P327825 INFO [POT] Train score max: 0.21964893093203253, min: -0.1411840090406613
+2024-08-12 19:55:26,544 P327825 INFO [POT] Test score max: 0.27901795973014853, min: -0.13659446552965504
+2024-08-12 19:55:26,544 P327825 INFO n_init: 28705, level: 0.99, level*n_init: 28417
+2024-08-12 19:55:26,553 P327825 INFO Hit level=0.99
+2024-08-12 19:55:26,555 P327825 INFO Pred pos 590/28705, Label pos 434.0/28705
+2024-08-12 19:55:26,621 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-3-8/score_machine-3-8.hdf5
+2024-08-12 19:55:26,622 P327825 INFO Searching for the best threshod..
+2024-08-12 19:55:28,227 P327825 INFO Pred pos 290/28704, Label pos 1371.0/28704
+2024-08-12 19:55:28,295 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:55:28,295 P327825 INFO [POT] Train score max: 0.2605060979916661, min: -0.14343734827486748
+2024-08-12 19:55:28,295 P327825 INFO [POT] Test score max: 0.2841359757511192, min: -0.13607295984681578
+2024-08-12 19:55:28,295 P327825 INFO n_init: 28703, level: 0.99, level*n_init: 28415
+2024-08-12 19:55:28,303 P327825 INFO Hit level=0.99
+2024-08-12 19:55:28,306 P327825 INFO Pred pos 1958/28704, Label pos 1371.0/28704
+2024-08-12 19:55:28,373 P327825 INFO Searching for the best threshod..
+2024-08-12 19:55:29,736 P327825 INFO Pred pos 1450/28704, Label pos 1371.0/28704
+2024-08-12 19:55:29,802 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:55:29,802 P327825 INFO [POT] Train score max: 0.2605060979916661, min: -0.14343734827486748
+2024-08-12 19:55:29,802 P327825 INFO [POT] Test score max: 0.2841359757511192, min: -0.13607295984681578
+2024-08-12 19:55:29,803 P327825 INFO n_init: 28703, level: 0.99, level*n_init: 28415
+2024-08-12 19:55:29,810 P327825 INFO Hit level=0.99
+2024-08-12 19:55:29,813 P327825 INFO Pred pos 1958/28704, Label pos 1371.0/28704
+2024-08-12 19:55:29,878 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-3-9/score_machine-3-9.hdf5
+2024-08-12 19:55:29,879 P327825 INFO Searching for the best threshod..
+2024-08-12 19:55:31,725 P327825 INFO Pred pos 291/28713, Label pos 303.0/28713
+2024-08-12 19:55:31,792 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:55:31,792 P327825 INFO [POT] Train score max: 0.14556419017211208, min: -0.16455692121083415
+2024-08-12 19:55:31,792 P327825 INFO [POT] Test score max: 0.17861968315175347, min: -0.1614783150755083
+2024-08-12 19:55:31,792 P327825 INFO n_init: 28713, level: 0.99, level*n_init: 28425
+2024-08-12 19:55:31,801 P327825 INFO Hit level=0.99
+2024-08-12 19:55:31,804 P327825 INFO Pred pos 7712/28713, Label pos 303.0/28713
+2024-08-12 19:55:31,873 P327825 INFO Searching for the best threshod..
+2024-08-12 19:55:33,464 P327825 INFO Pred pos 1451/28713, Label pos 303.0/28713
+2024-08-12 19:55:33,532 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:55:33,532 P327825 INFO [POT] Train score max: 0.14556419017211208, min: -0.16455692121083415
+2024-08-12 19:55:33,532 P327825 INFO [POT] Test score max: 0.17861968315175347, min: -0.1614783150755083
+2024-08-12 19:55:33,533 P327825 INFO n_init: 28713, level: 0.99, level*n_init: 28425
+2024-08-12 19:55:33,542 P327825 INFO Hit level=0.99
+2024-08-12 19:55:33,544 P327825 INFO Pred pos 7712/28713, Label pos 303.0/28713
+2024-08-12 19:55:33,610 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-3-10/score_machine-3-10.hdf5
+2024-08-12 19:55:33,611 P327825 INFO Searching for the best threshod..
+2024-08-12 19:55:34,982 P327825 INFO Pred pos 479/23693, Label pos 1047.0/23693
+2024-08-12 19:55:35,040 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:55:35,040 P327825 INFO [POT] Train score max: 0.196825924483512, min: -0.10882507447038642
+2024-08-12 19:55:35,040 P327825 INFO [POT] Test score max: 0.24157639207241055, min: -0.10053575909166762
+2024-08-12 19:55:35,040 P327825 INFO n_init: 23692, level: 0.99, level*n_init: 23455
+2024-08-12 19:55:35,051 P327825 INFO Hit level=0.99
+2024-08-12 19:55:35,053 P327825 INFO Pred pos 1168/23693, Label pos 1047.0/23693
+2024-08-12 19:55:35,109 P327825 INFO Searching for the best threshod..
+2024-08-12 19:55:36,266 P327825 INFO Pred pos 718/23693, Label pos 1047.0/23693
+2024-08-12 19:55:36,320 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:55:36,320 P327825 INFO [POT] Train score max: 0.196825924483512, min: -0.10882507447038642
+2024-08-12 19:55:36,320 P327825 INFO [POT] Test score max: 0.24157639207241055, min: -0.10053575909166762
+2024-08-12 19:55:36,320 P327825 INFO n_init: 23692, level: 0.99, level*n_init: 23455
+2024-08-12 19:55:36,331 P327825 INFO Hit level=0.99
+2024-08-12 19:55:36,333 P327825 INFO Pred pos 1168/23693, Label pos 1047.0/23693
+2024-08-12 19:55:36,386 P327825 INFO Loading hdf5 from ./benchmark_exp_details/SMD/iforest/iforest_SMD/machine-3-11/score_machine-3-11.hdf5
+2024-08-12 19:55:36,387 P327825 INFO Searching for the best threshod..
+2024-08-12 19:55:38,090 P327825 INFO Pred pos 1/28696, Label pos 198.0/28696
+2024-08-12 19:55:38,158 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:55:38,158 P327825 INFO [POT] Train score max: 0.1251251041613446, min: -0.12975003001123048
+2024-08-12 19:55:38,158 P327825 INFO [POT] Test score max: 0.18727143538901092, min: -0.10899157241289958
+2024-08-12 19:55:38,158 P327825 INFO n_init: 28695, level: 0.99, level*n_init: 28408
+2024-08-12 19:55:38,165 P327825 INFO Hit level=0.99
+2024-08-12 19:55:38,168 P327825 INFO Pred pos 1902/28696, Label pos 198.0/28696
+2024-08-12 19:55:38,236 P327825 INFO Searching for the best threshod..
+2024-08-12 19:55:39,668 P327825 INFO Pred pos 290/28696, Label pos 198.0/28696
+2024-08-12 19:55:39,733 P327825 INFO Computing the threshold using POT with q=0.01, level=[0.99, 0.98, 0.97, 0.9, 0.8]...
+2024-08-12 19:55:39,733 P327825 INFO [POT] Train score max: 0.1251251041613446, min: -0.12975003001123048
+2024-08-12 19:55:39,733 P327825 INFO [POT] Test score max: 0.18727143538901092, min: -0.10899157241289958
+2024-08-12 19:55:39,733 P327825 INFO n_init: 28695, level: 0.99, level*n_init: 28408
+2024-08-12 19:55:39,740 P327825 INFO Hit level=0.99
+2024-08-12 19:55:39,743 P327825 INFO Pred pos 1902/28696, Label pos 198.0/28696
+2024-08-12 19:55:39,812 P327825 INFO Pred pos 11647/708420, Label pos 29444.0/708420
+2024-08-12 19:55:41,666 P327825 INFO Pred pos 65044/708420, Label pos 29444.0/708420
+2024-08-12 19:55:43,545 P327825 INFO Pred pos 62601/708420, Label pos 29444.0/708420
+2024-08-12 19:55:45,349 P327825 INFO Pred pos 65044/708420, Label pos 29444.0/708420
+2024-08-12 19:55:47,161 P327825 INFO {
+    "best": "{'length': 708420, 'f1': 0.3222336900429138, 'pc': 0.5036679798940361, 'rc': 0.23689717416654685, 'delay': 0.08696608395253845}",
+    "best_adjusted": "{'length': 708420, 'f1_adjusted': 0.864529376079145, 'pc_adjusted': 0.9437916044015758, 'rc_adjusted': 0.7975490055391327, 'delay': 0.19185392543208007}",
+    "dataset_id": "SMD",
+    "exp_id": "iforest_SMD",
+    "model_id": "iforest",
+    "nb_epoch": "28",
+    "nb_eval_entity": "28",
+    "nb_total_entity": "28",
+    "pot": "{'length': 708420, 'f1': 0.21996443992887985, 'pc': 0.35294117647058826, 'rc': 0.15976877190824673, 'delay': 0.1400692118656668}",
+    "pot_adjusted": "{'length': 708420, 'f1_adjusted': 0.4900483889791631, 'pc_adjusted': 0.9269460671104469, 'rc_adjusted': 0.3330648605772164, 'delay': 0.1400692118656668}",
+    "test_time": "1.41502046585083",
+    "train_time": "5.406001567840576",
+    "uptime": "20240812-195403"
+}
+2024-08-12 19:55:47,161 P327825 INFO Evaluated 28/28 entities.
+2024-08-12 19:55:47,161 P327825 INFO File ./benchmark_results/SMD/bench_results.csv exists, loading directly.
+2024-08-12 19:55:47,165 P327825 INFO Appended exp results to ./benchmark_results/SMD/bench_results.csv.
