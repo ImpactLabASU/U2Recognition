@@ -17,4 +17,6 @@ To run benchmark examples on our dataset kindly select a benchmark method, say L
 
 #### Running the code for the SpyU2.
 
+To run the code for SpyU2S that uses SindyMPC as the model recovery process, one needs to use Matlab 2022b or later versions. 
 
+First the git repository https://github.com/eurika-kaiser/SINDY-MPC needs to be compied in the local matlab workspace folder. Then one can go to the U2Detect folder and run the corresponding matlab files. Make sure to add all folders with subfolders in your matlab path. 
