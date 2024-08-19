@@ -1,4 +1,4 @@
-%% Lotka Anomaly Detection
+%% UAV Anomaly Detection
 
 clc
 clear all
