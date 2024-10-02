@@ -15,9 +15,9 @@ The data for AIDPhantom and AIDCartridge are too big to be uploaded in github as
 
 To run benchmark examples on our dataset kindly select a benchmark method, say LODA_benchmark.py in the benchmark example and change line number 23 to "loda_F8Stuck" for example. Then follow the instructions in https://github.com/OpsPAI/MTAD  README.md file to run the benchmark.
 
-#### Running the code for the SpyU2.
+#### Running the code for the SPIE-AD.
 
-To run the code for SpyU2S that uses SindyMPC as the model recovery process, one needs to use Matlab 2022b or later versions. 
+To run the code for SPIE-ADS that uses SindyMPC as the model recovery process, one needs to use Matlab 2022b or later versions. 
 
 First the git repository https://github.com/eurika-kaiser/SINDY-MPC needs to be compied in the local matlab workspace folder. Then one can go to the U2Detect folder and run the corresponding matlab files. Make sure to add all folders with subfolders in your matlab path.
 
