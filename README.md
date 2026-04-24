@@ -159,7 +159,7 @@ Any algorithm parameter — threshold, window size, sigma multiplier, or any oth
 
 **If any part of your algorithm configuration depends on test data, your method is wrong and your results are meaningless.** This is the most basic principle of machine learning evaluation: you cannot use the test set to configure your algorithm and then report performance on that same test set. Doing so is equivalent to looking up the answers before reporting your score.
 
-A concrete example of this failure: applying `movmean(signal, 500) > (mean(signal) + std(signal))` with a 1-sigma threshold chosen after inspecting the test signal achieves apparent 100% region detection via Point Adjustment, while flagging only 2.62% of actual anomaly points — and the threshold has no principled justification derivable from training data alone. This is not a result. It is circular reasoning.
+<!-- A concrete example of this failure: applying `movmean(signal, 500) > (mean(signal) + std(signal))` with a 1-sigma threshold chosen after inspecting the test signal achieves apparent 100% region detection via Point Adjustment, while flagging only 2.62% of actual anomaly points — and the threshold has no principled justification derivable from training data alone. This is not a result. It is circular reasoning. -->
 
 ### ✅ Valid evaluation protocol
 
