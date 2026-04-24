@@ -69,13 +69,8 @@ Six new datasets are introduced in this work. Four are available in this reposit
 | **AIDPhantom** | ❌ Too large | Automated Insulin Delivery — phantom meal anomaly |
 | **AIDCartridge** | ❌ Too large | Automated Insulin Delivery — cartridge fault |
 
-> AIDPhantom and AIDCartridge will be hosted at an institutional link upon paper acceptance.
+> AIDPhantom and AIDCartridge will be hosted at an institutional link.
 
-### UAVSimG (`testDataG.mat`)
-
-A 274,006 × 3 multivariate time series from a simulated UAV platform. The signal is oscillatory with a characteristic period of approximately 76 samples. U2 events appear as a shift in the **amplitude envelope** of the oscillation — not as isolated point spikes — making them invisible to point-anomaly detectors.
-
----
 
 ## Methods
 
